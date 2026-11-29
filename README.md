@@ -34,6 +34,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | Day 9 | Array Interview Problems | Two Sum, Sort 0s/1s/2s, Majority Element, Stock Buy & Sell, Leaders in Array |
 | Day 10 | Advanced Array Problems | 3Sum, Container With Most Water, Next Permutation, Maximum Product Subarray, Subarray Sum Equals K |
 | Day 11 | Binary Search | Binary Search, First & Last Occurrence, Search Insert Position, Floor & Ceil, Count Occurrences |
+| Day 12 | Binary Search Advanced | Search in Rotated Array, Find Minimum, Peak Element, Single Element, Search in Rotated Array II |
 
 ---
 
@@ -59,12 +60,20 @@ DSA-Journey-/
 │   │   ├── SubarraySumEqualsK.java
 │   │   └── README.md
 │   │
-│   └── 05-Binary-Search/
-│       ├── BinarySearch.java
-│       ├── FirstLastOccurrence.java
-│       ├── SearchInsertPosition.java
-│       ├── FloorCeil.java
-│       ├── CountOccurrences.java
+│   ├── 05-Binary-Search/
+│   │   ├── BinarySearch.java
+│   │   ├── FirstLastOccurrence.java
+│   │   ├── SearchInsertPosition.java
+│   │   ├── FloorCeil.java
+│   │   ├── CountOccurrences.java
+│   │   └── README.md
+│   │
+│   └── 06-Binary-Search-Advanced/
+│       ├── BinarySearchInRotatedArray.java
+│       ├── FindMinimumInRotatedArray.java
+│       ├── PeakElement.java
+│       ├── SingleElementInSortedArray.java
+│       ├── SearchInRotatedArrayII.java
 │       └── README.md
 │
 ├── 04-Strings/
@@ -97,7 +106,6 @@ DSA-Journey-/
 ---
 
 ## 🧠 Topics Practiced
-
 - Java Fundamentals
 - Variables & Data Types
 - Conditional Statements
@@ -108,6 +116,9 @@ DSA-Journey-/
 - Arrays
 - Strings
 - Searching & Sorting
+- Binary Search
+- Modified Binary Search
+- Searching in Rotated Arrays
 - Two Pointer Technique
 - Hashing
 - Prefix Sum
@@ -136,7 +147,7 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**11 Days of DSA Practice Completed! 🎯**
+**12 Days of DSA Practice Completed! 🎯**
 
 Currently focusing on strengthening array problem-solving skills, mastering Binary Search, and learning optimized approaches for coding interviews.
 
