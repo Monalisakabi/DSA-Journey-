@@ -35,6 +35,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | Day 10 | Advanced Array Problems | 3Sum, Container With Most Water, Next Permutation, Maximum Product Subarray, Subarray Sum Equals K |
 | Day 11 | Binary Search | Binary Search, First & Last Occurrence, Search Insert Position, Floor & Ceil, Count Occurrences |
 | Day 12 | Binary Search Advanced | Search in Rotated Array, Find Minimum, Peak Element, Single Element, Search in Rotated Array II |
+| Day 13 | Binary Search on Answer | Square Root, Nth Root, Koko Eating Bananas, Minimum Days to Make Bouquets, Aggressive Cows |
 
 ---
 
@@ -68,12 +69,20 @@ DSA-Journey-/
 │   │   ├── CountOccurrences.java
 │   │   └── README.md
 │   │
-│   └── 06-Binary-Search-Advanced/
-│       ├── BinarySearchInRotatedArray.java
-│       ├── FindMinimumInRotatedArray.java
-│       ├── PeakElement.java
-│       ├── SingleElementInSortedArray.java
-│       ├── SearchInRotatedArrayII.java
+│   ├── 06-Binary-Search-Advanced/
+│   │   ├── BinarySearchInRotatedArray.java
+│   │   ├── FindMinimumInRotatedArray.java
+│   │   ├── PeakElement.java
+│   │   ├── SingleElementInSortedArray.java
+│   │   ├── SearchInRotatedArrayII.java
+│   │   └── README.md
+│   │
+│   └── 07-Binary-Search-On-Answer/
+│       ├── SquareRoot.java
+│       ├── NthRoot.java
+│       ├── KokoEatingBananas.java
+│       ├── MinimumDaysToMakeBouquets.java
+│       ├── AggressiveCows.java
 │       └── README.md
 │
 ├── 04-Strings/
@@ -106,6 +115,7 @@ DSA-Journey-/
 ---
 
 ## 🧠 Topics Practiced
+
 - Java Fundamentals
 - Variables & Data Types
 - Conditional Statements
@@ -119,11 +129,14 @@ DSA-Journey-/
 - Binary Search
 - Modified Binary Search
 - Searching in Rotated Arrays
+- Binary Search on Answer
 - Two Pointer Technique
 - Hashing
 - Prefix Sum
 - Greedy Algorithms
 - Array Optimization
+- Feasibility Checking
+- Answer Space Optimization
 
 ---
 
@@ -147,9 +160,9 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**12 Days of DSA Practice Completed! 🎯**
+**13 Days of DSA Practice Completed! 🎯**
 
-Currently focusing on strengthening array problem-solving skills, mastering Binary Search, and learning optimized approaches for coding interviews.
+Currently focusing on strengthening array problem-solving skills, mastering Binary Search variations, and learning optimized approaches such as Binary Search on Answer for coding interviews.
 
 ---
 
