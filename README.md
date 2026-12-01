@@ -36,6 +36,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | Day 11 | Binary Search | Binary Search, First & Last Occurrence, Search Insert Position, Floor & Ceil, Count Occurrences |
 | Day 12 | Binary Search Advanced | Search in Rotated Array, Find Minimum, Peak Element, Single Element, Search in Rotated Array II |
 | Day 13 | Binary Search on Answer | Square Root, Nth Root, Koko Eating Bananas, Minimum Days to Make Bouquets, Aggressive Cows |
+| Day 14 | Binary Search in 2D Arrays | Search in 2D Matrix, Staircase Search, Row with Maximum Ones, 2D Peak Element, Median of Row-Wise Sorted Matrix |
 
 ---
 
@@ -77,12 +78,20 @@ DSA-Journey-/
 │   │   ├── SearchInRotatedArrayII.java
 │   │   └── README.md
 │   │
-│   └── 07-Binary-Search-On-Answer/
-│       ├── SquareRoot.java
-│       ├── NthRoot.java
-│       ├── KokoEatingBananas.java
-│       ├── MinimumDaysToMakeBouquets.java
-│       ├── AggressiveCows.java
+│   ├── 07-Binary-Search-On-Answer/
+│   │   ├── SquareRoot.java
+│   │   ├── NthRoot.java
+│   │   ├── KokoEatingBananas.java
+│   │   ├── MinimumDaysToMakeBouquets.java
+│   │   ├── AggressiveCows.java
+│   │   └── README.md
+│   │
+│   └── 08-Binary-Search-2D-Arrays/
+│       ├── SearchIn2DMatrix.java
+│       ├── SearchInRowColumnSortedMatrix.java
+│       ├── RowWithMaximumOnes.java
+│       ├── FindPeakElement2D.java
+│       ├── MedianOfRowWiseSortedMatrix.java
 │       └── README.md
 │
 ├── 04-Strings/
@@ -130,6 +139,8 @@ DSA-Journey-/
 - Modified Binary Search
 - Searching in Rotated Arrays
 - Binary Search on Answer
+- Binary Search in 2D Arrays
+- Staircase Search
 - Two Pointer Technique
 - Hashing
 - Prefix Sum
@@ -137,6 +148,7 @@ DSA-Journey-/
 - Array Optimization
 - Feasibility Checking
 - Answer Space Optimization
+- Matrix Searching
 
 ---
 
@@ -160,9 +172,9 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**13 Days of DSA Practice Completed! 🎯**
+**14 Days of DSA Practice Completed! 🎯**
 
-Currently focusing on strengthening array problem-solving skills, mastering Binary Search variations, and learning optimized approaches such as Binary Search on Answer for coding interviews.
+Currently focusing on strengthening array problem-solving skills, mastering Binary Search variations, and exploring advanced matrix searching techniques for coding interviews.
 
 ---
 
