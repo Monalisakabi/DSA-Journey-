@@ -37,6 +37,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | Day 12 | Binary Search Advanced | Search in Rotated Array, Find Minimum, Peak Element, Single Element, Search in Rotated Array II |
 | Day 13 | Binary Search on Answer | Square Root, Nth Root, Koko Eating Bananas, Minimum Days to Make Bouquets, Aggressive Cows |
 | Day 14 | Binary Search in 2D Arrays | Search in 2D Matrix, Staircase Search, Row with Maximum Ones, 2D Peak Element, Median of Row-Wise Sorted Matrix |
+| Day 15 | Matrix Problems | Set Matrix Zeroes, Rotate Image, Spiral Matrix, Wave Print Matrix, Search in Sorted Matrix |
 
 ---
 
@@ -86,12 +87,20 @@ DSA-Journey-/
 │   │   ├── AggressiveCows.java
 │   │   └── README.md
 │   │
-│   └── 08-Binary-Search-2D-Arrays/
-│       ├── SearchIn2DMatrix.java
-│       ├── SearchInRowColumnSortedMatrix.java
-│       ├── RowWithMaximumOnes.java
-│       ├── FindPeakElement2D.java
-│       ├── MedianOfRowWiseSortedMatrix.java
+│   ├── 08-Binary-Search-2D-Arrays/
+│   │   ├── SearchIn2DMatrix.java
+│   │   ├── SearchInRowColumnSortedMatrix.java
+│   │   ├── RowWithMaximumOnes.java
+│   │   ├── FindPeakElement2D.java
+│   │   ├── MedianOfRowWiseSortedMatrix.java
+│   │   └── README.md
+│   │
+│   └── 09-Matrix-Problems/
+│       ├── SetMatrixZeroes.java
+│       ├── RotateImage.java
+│       ├── SpiralMatrix.java
+│       ├── WavePrintMatrix.java
+│       ├── SearchSortedMatrix.java
 │       └── README.md
 │
 ├── 04-Strings/
@@ -141,6 +150,10 @@ DSA-Journey-/
 - Binary Search on Answer
 - Binary Search in 2D Arrays
 - Staircase Search
+- Matrix Traversal
+- Matrix Rotation
+- Spiral Traversal
+- Wave Traversal
 - Two Pointer Technique
 - Hashing
 - Prefix Sum
@@ -172,9 +185,9 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**14 Days of DSA Practice Completed! 🎯**
+**15 Days of DSA Practice Completed! 🎯**
 
-Currently focusing on strengthening array problem-solving skills, mastering Binary Search variations, and exploring advanced matrix searching techniques for coding interviews.
+Currently focusing on strengthening array problem-solving skills, mastering Binary Search variations, and exploring advanced matrix traversal, rotation, and searching techniques for coding interviews.
 
 ---
 
