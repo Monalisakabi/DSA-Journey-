@@ -198,3 +198,16 @@ Currently strengthening problem-solving skills and preparing for more advanced D
 ## 🌟 Keep Learning. Keep Coding. Keep Growing.
 
 ⭐ If you're following a similar journey, let's learn together!
+
+
+---
+
+## 🤝 Contribution Guidelines
+
+- Practice problems regularly.
+- Write clean and readable Java code.
+- Include optimized solutions wherever possible.
+- Mention time and space complexity.
+- Follow the existing folder structure.
+
+Happy Coding! 🚀
