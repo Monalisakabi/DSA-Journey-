@@ -31,6 +31,7 @@ I am practicing array problems step-by-step, focusing on optimized solutions, lo
 | 7 | Binary Search on Answer | ✅ Completed |
 | 8 | Binary Search in 2D Arrays | ✅ Completed |
 | 9 | Matrix Problems | ✅ Completed |
+| 10 | Advanced Array Interview Problems | ✅ Completed |
 
 ---
 
@@ -93,7 +94,13 @@ I am practicing array problems step-by-step, focusing on optimized solutions, lo
 │   ├── SearchSortedMatrix.java
 │   └── README.md
 │
-└── README.md
+└── 10-Advanced-Array-Interview-Problems/
+    ├── LongestConsecutiveSequence.java
+    ├── MergeIntervals.java
+    ├── InsertInterval.java
+    ├── CountInversions.java
+    ├── ReversePairs.java
+    └── README.md
 ```
 
 ---
@@ -150,6 +157,13 @@ I am practicing array problems step-by-step, focusing on optimized solutions, lo
 - Spiral Matrix
 - Wave Print Matrix
 
+### Advanced Array Interview Problems
+- Longest Consecutive Sequence
+- Merge Intervals
+- Insert Interval
+- Count Inversions using Merge Sort
+- Reverse Pairs using Modified Merge Sort
+
 ---
 
 ## 🛠️ Language & Tools
@@ -163,9 +177,9 @@ I am practicing array problems step-by-step, focusing on optimized solutions, lo
 
 ## 📈 Learning Progress
 
-**15 Days of DSA Practice Completed! 🎯**
+**16 Days of DSA Practice Completed! 🎯**
 
-Completed array fundamentals, advanced array problems, Binary Search variations, 2D Binary Search, and matrix problems.
+Completed array fundamentals, advanced array problems, Binary Search variations, 2D Binary Search, matrix problems, and advanced array interview problems.
 
 Continuing to improve problem-solving skills through consistent Java practice and optimized coding approaches.
 
