@@ -211,3 +211,21 @@ Currently strengthening problem-solving skills and preparing for more advanced D
 - Follow the existing folder structure.
 
 Happy Coding! 🚀
+
+
+---
+
+## 📌 DSA Learning Checklist
+
+- [x] Java Basics
+- [x] Arrays
+- [x] Strings
+- [x] Binary Search
+- [x] Matrix Problems
+- [ ] Linked List
+- [ ] Stack and Queue
+- [ ] Trees and BST
+- [ ] Graphs
+- [ ] Dynamic Programming
+
+More topics coming soon! 🚀
