@@ -38,6 +38,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | Day 13 | Binary Search on Answer | Square Root, Nth Root, Koko Eating Bananas, Minimum Days to Make Bouquets, Aggressive Cows |
 | Day 14 | Binary Search in 2D Arrays | Search in 2D Matrix, Staircase Search, Row with Maximum Ones, 2D Peak Element, Median of Row-Wise Sorted Matrix |
 | Day 15 | Matrix Problems | Set Matrix Zeroes, Rotate Image, Spiral Matrix, Wave Print Matrix, Search in Sorted Matrix |
+| Day 16 | Advanced Array Interview Problems | Longest Consecutive Sequence, Merge Intervals, Insert Interval, Count Inversions, Reverse Pairs |
 
 ---
 
@@ -47,7 +48,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 DSA-Journey-/
 │
 ├── 01-Java-Basics/
-│   ├── 05-Arrays/
+│   └── 05-Arrays/
 │
 ├── 02-Time-Space-Complexity/
 │
@@ -95,36 +96,33 @@ DSA-Journey-/
 │   │   ├── MedianOfRowWiseSortedMatrix.java
 │   │   └── README.md
 │   │
-│   └── 09-Matrix-Problems/
-│       ├── SetMatrixZeroes.java
-│       ├── RotateImage.java
-│       ├── SpiralMatrix.java
-│       ├── WavePrintMatrix.java
-│       ├── SearchSortedMatrix.java
+│   ├── 09-Matrix-Problems/
+│   │   ├── SetMatrixZeroes.java
+│   │   ├── RotateImage.java
+│   │   ├── SpiralMatrix.java
+│   │   ├── WavePrintMatrix.java
+│   │   ├── SearchSortedMatrix.java
+│   │   └── README.md
+│   │
+│   └── 10-Advanced-Array-Interview-Problems/
+│       ├── LongestConsecutiveSequence.java
+│       ├── MergeIntervals.java
+│       ├── InsertInterval.java
+│       ├── CountInversions.java
+│       ├── ReversePairs.java
 │       └── README.md
 │
 ├── 04-Strings/
-│
 ├── 05-Searching-Sorting/
-│
 ├── 06-Recursion-Backtracking/
-│
 ├── 07-LinkedList/
-│
 ├── 08-Stack-Queue/
-│
 ├── 09-Hashing/
-│
 ├── 10-Trees-BST/
-│
 ├── 11-Heap-PriorityQueue/
-│
 ├── 12-Greedy/
-│
 ├── 13-Dynamic-Programming/
-│
 ├── 14-Graphs/
-│
 ├── 15-Bit-Manipulation/
 │
 └── README.md
@@ -162,6 +160,10 @@ DSA-Journey-/
 - Feasibility Checking
 - Answer Space Optimization
 - Matrix Searching
+- Merge Sort
+- Inversion Counting
+- Interval Problems
+- Advanced Array Problems
 
 ---
 
@@ -185,9 +187,11 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**15 Days of DSA Practice Completed! 🎯**
+**16 Days of DSA Practice Completed! 🎯**
 
-Currently focusing on strengthening array problem-solving skills, mastering Binary Search variations, and exploring advanced matrix traversal, rotation, and searching techniques for coding interviews.
+Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, and Advanced Array Interview Problems.
+
+Currently strengthening problem-solving skills and preparing for more advanced DSA concepts.
 
 ---
 
