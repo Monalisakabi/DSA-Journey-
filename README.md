@@ -39,6 +39,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | Day 14 | Binary Search in 2D Arrays | Search in 2D Matrix, Staircase Search, Row with Maximum Ones, 2D Peak Element, Median of Row-Wise Sorted Matrix |
 | Day 15 | Matrix Problems | Set Matrix Zeroes, Rotate Image, Spiral Matrix, Wave Print Matrix, Search in Sorted Matrix |
 | Day 16 | Advanced Array Interview Problems | Longest Consecutive Sequence, Merge Intervals, Insert Interval, Count Inversions, Reverse Pairs |
+| Day 17 | Advanced Two Pointers & Sliding Window | Longest Substring Without Repeating Characters, Maximum Points from Cards, Longest Repeating Character Replacement, Minimum Window Substring, Subarray Product Less Than K |
 
 ---
 
@@ -125,6 +126,14 @@ DSA-Journey-/
 ├── 14-Graphs/
 ├── 15-Bit-Manipulation/
 │
+├── 16-Two-Pointers-Sliding-Window/
+│   ├── LongestSubstringWithoutRepeatingCharacters.java
+│   ├── MaximumPointsFromCards.java
+│   ├── LongestRepeatingCharacterReplacement.java
+│   ├── MinimumWindowSubstring.java
+│   ├── SubarrayProductLessThanK.java
+│   └── README.md
+│
 └── README.md
 ```
 
@@ -153,6 +162,11 @@ DSA-Journey-/
 - Spiral Traversal
 - Wave Traversal
 - Two Pointer Technique
+- Sliding Window Technique
+- Fixed-Size Sliding Window
+- Variable-Size Sliding Window
+- HashSet and HashMap
+- Frequency Array
 - Hashing
 - Prefix Sum
 - Greedy Algorithms
@@ -187,9 +201,9 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**16 Days of DSA Practice Completed! 🎯**
+**17 Days of DSA Practice Completed! 🎯**
 
-Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, and Advanced Array Interview Problems.
+Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, and Two Pointers & Sliding Window techniques.
 
 Currently strengthening problem-solving skills and preparing for more advanced DSA concepts.
 
@@ -198,7 +212,6 @@ Currently strengthening problem-solving skills and preparing for more advanced D
 ## 🌟 Keep Learning. Keep Coding. Keep Growing.
 
 ⭐ If you're following a similar journey, let's learn together!
-
 
 ---
 
@@ -212,7 +225,6 @@ Currently strengthening problem-solving skills and preparing for more advanced D
 
 Happy Coding! 🚀
 
-
 ---
 
 ## 📌 DSA Learning Checklist
@@ -222,6 +234,7 @@ Happy Coding! 🚀
 - [x] Strings
 - [x] Binary Search
 - [x] Matrix Problems
+- [x] Two Pointers & Sliding Window
 - [ ] Linked List
 - [ ] Stack and Queue
 - [ ] Trees and BST
