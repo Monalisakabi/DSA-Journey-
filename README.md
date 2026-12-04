@@ -241,4 +241,17 @@ Happy Coding! 🚀
 - [ ] Graphs
 - [ ] Dynamic Programming
 
+
+## 📚 Day 17 – Revision Resources
+
+Additional learning materials created:
+
+- `SlidingWindowRevisionNotes.md` – Two Pointers and Sliding Window concepts.
+- `SlidingWindowPatternCheatSheet.md` – Common patterns and interview tips.
+
+**Problems completed:** 5
+
+**Key concepts:** Two Pointers, Fixed-Size Sliding Window, Variable-Size Sliding Window, HashSet, HashMap and Frequency Array.
+
+
 More topics coming soon! 🚀
