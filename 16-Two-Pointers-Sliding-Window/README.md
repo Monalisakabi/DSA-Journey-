@@ -114,3 +114,57 @@ Learn to expand, shrink, and maintain a window efficiently to solve complex subs
 - Use a frequency array for uppercase character problems.
 - Expand and shrink windows to optimize substring problems.
 - Use two pointers to avoid unnecessary nested loops.
+
+## 🧪 Test Cases & Edge Cases
+
+### 1. Longest Substring Without Repeating Characters
+
+| Input | Expected Output |
+|---|---:|
+| `"abcabcbb"` | 3 |
+| `"bbbbb"` | 1 |
+| `"pwwkew"` | 3 |
+| `""` | 0 |
+
+### 2. Maximum Points You Can Obtain from Cards
+
+| Input | Expected Output |
+|---|---:|
+| Cards: [1,2,3,4,5,6,1], k = 3 | 12 |
+| Cards: [2,2,2], k = 2 | 4 |
+| Cards: [9,7,7,9,7,7,9], k = 7 | 55 |
+
+### 3. Longest Repeating Character Replacement
+
+| Input | Expected Output |
+|---|---:|
+| s = "ABAB", k = 2 | 4 |
+| s = "AABABBA", k = 1 | 4 |
+| s = "AAAA", k = 2 | 4 |
+
+### 4. Minimum Window Substring
+
+| Input | Expected Output |
+|---|---|
+| s = "ADOBECODEBANC", t = "ABC" | "BANC" |
+| s = "a", t = "a" | "a" |
+| s = "a", t = "aa" | "" |
+
+### 5. Subarray Product Less Than K
+
+| Input | Expected Output |
+|---|---:|
+| nums = [10,5,2,6], k = 100 | 8 |
+| nums = [1,2,3], k = 0 | 0 |
+| nums = [1,1,1], k = 2 | 6 |
+
+### Important Edge Cases
+
+- Empty strings.
+- Single-character strings.
+- All characters are identical.
+- Duplicate characters.
+- No valid minimum window.
+- Selecting all cards.
+- Product threshold less than or equal to 1.
+- Windows that expand and shrink multiple times.
