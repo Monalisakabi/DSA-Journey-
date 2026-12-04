@@ -77,3 +77,40 @@ Practiced advanced Sliding Window and Two Pointers techniques through five inter
 Learn to expand, shrink, and maintain a window efficiently to solve complex substring and subarray problems.
 
 **Keep Learning. Keep Coding. Keep Growing!**
+
+## 🔍 Detailed Problem Analysis
+
+### 1. Longest Substring Without Repeating Characters
+- Approach: Sliding Window + HashSet
+- Time Complexity: O(n)
+- Space Complexity: O(min(n, k))
+
+### 2. Maximum Points You Can Obtain from Cards
+- Approach: Sliding Window + Two Pointers
+- Time Complexity: O(k)
+- Space Complexity: O(1)
+
+### 3. Longest Repeating Character Replacement
+- Approach: Sliding Window + Frequency Array
+- Time Complexity: O(n)
+- Space Complexity: O(1)
+
+### 4. Minimum Window Substring
+- Approach: Sliding Window + HashMap
+- Time Complexity: O(n + m)
+- Space Complexity: O(k)
+
+### 5. Subarray Product Less Than K
+- Approach: Sliding Window + Two Pointers
+- Time Complexity: O(n)
+- Space Complexity: O(1)
+
+---
+
+## 💡 Key Learning
+
+- Use HashSet to track unique characters.
+- Use HashMap to track character frequencies.
+- Use a frequency array for uppercase character problems.
+- Expand and shrink windows to optimize substring problems.
+- Use two pointers to avoid unnecessary nested loops.
