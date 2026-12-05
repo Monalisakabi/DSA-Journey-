@@ -40,6 +40,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | Day 15 | Matrix Problems | Set Matrix Zeroes, Rotate Image, Spiral Matrix, Wave Print Matrix, Search in Sorted Matrix |
 | Day 16 | Advanced Array Interview Problems | Longest Consecutive Sequence, Merge Intervals, Insert Interval, Count Inversions, Reverse Pairs |
 | Day 17 | Advanced Two Pointers & Sliding Window | Longest Substring Without Repeating Characters, Maximum Points from Cards, Longest Repeating Character Replacement, Minimum Window Substring, Subarray Product Less Than K |
+| Day 18 | Linked List Basics | Traversal, Insertion, Deletion, Searching, Length, Reversal, Middle Element, Cycle Detection |
 
 ---
 
@@ -58,65 +59,33 @@ DSA-Journey-/
 │   ├── 02-Array-Problem-Solving/
 │   ├── 03-Array-Interview-Problems/
 │   ├── 04-Array-Advanced-Problems/
-│   │   ├── 3Sum.java
-│   │   ├── ContainerWithMostWater.java
-│   │   ├── NextPermutation.java
-│   │   ├── MaximumProductSubarray.java
-│   │   ├── SubarraySumEqualsK.java
-│   │   └── README.md
-│   │
 │   ├── 05-Binary-Search/
-│   │   ├── BinarySearch.java
-│   │   ├── FirstLastOccurrence.java
-│   │   ├── SearchInsertPosition.java
-│   │   ├── FloorCeil.java
-│   │   ├── CountOccurrences.java
-│   │   └── README.md
-│   │
 │   ├── 06-Binary-Search-Advanced/
-│   │   ├── BinarySearchInRotatedArray.java
-│   │   ├── FindMinimumInRotatedArray.java
-│   │   ├── PeakElement.java
-│   │   ├── SingleElementInSortedArray.java
-│   │   ├── SearchInRotatedArrayII.java
-│   │   └── README.md
-│   │
 │   ├── 07-Binary-Search-On-Answer/
-│   │   ├── SquareRoot.java
-│   │   ├── NthRoot.java
-│   │   ├── KokoEatingBananas.java
-│   │   ├── MinimumDaysToMakeBouquets.java
-│   │   ├── AggressiveCows.java
-│   │   └── README.md
-│   │
 │   ├── 08-Binary-Search-2D-Arrays/
-│   │   ├── SearchIn2DMatrix.java
-│   │   ├── SearchInRowColumnSortedMatrix.java
-│   │   ├── RowWithMaximumOnes.java
-│   │   ├── FindPeakElement2D.java
-│   │   ├── MedianOfRowWiseSortedMatrix.java
-│   │   └── README.md
-│   │
 │   ├── 09-Matrix-Problems/
-│   │   ├── SetMatrixZeroes.java
-│   │   ├── RotateImage.java
-│   │   ├── SpiralMatrix.java
-│   │   ├── WavePrintMatrix.java
-│   │   ├── SearchSortedMatrix.java
-│   │   └── README.md
-│   │
 │   └── 10-Advanced-Array-Interview-Problems/
-│       ├── LongestConsecutiveSequence.java
-│       ├── MergeIntervals.java
-│       ├── InsertInterval.java
-│       ├── CountInversions.java
-│       ├── ReversePairs.java
-│       └── README.md
 │
 ├── 04-Strings/
 ├── 05-Searching-Sorting/
 ├── 06-Recursion-Backtracking/
+│
 ├── 07-LinkedList/
+│   └── 01-LinkedList-Basics/
+│       ├── LinkedListTraversal.java
+│       ├── InsertAtBeginning.java
+│       ├── InsertAtEnd.java
+│       ├── InsertAtPosition.java
+│       ├── DeleteFromBeginning.java
+│       ├── DeleteFromEnd.java
+│       ├── DeleteByValue.java
+│       ├── SearchInLinkedList.java
+│       ├── FindLengthOfLinkedList.java
+│       ├── ReverseLinkedList.java
+│       ├── MiddleOfLinkedList.java
+│       ├── DetectCycleInLinkedList.java
+│       └── README.md
+│
 ├── 08-Stack-Queue/
 ├── 09-Hashing/
 ├── 10-Trees-BST/
@@ -132,6 +101,9 @@ DSA-Journey-/
 │   ├── LongestRepeatingCharacterReplacement.java
 │   ├── MinimumWindowSubstring.java
 │   ├── SubarrayProductLessThanK.java
+│   ├── SlidingWindowRevisionNotes.md
+│   ├── SlidingWindowPatternCheatSheet.md
+│   ├── Day17PracticeChecklist.md
 │   └── README.md
 │
 └── README.md
@@ -156,7 +128,6 @@ DSA-Journey-/
 - Searching in Rotated Arrays
 - Binary Search on Answer
 - Binary Search in 2D Arrays
-- Staircase Search
 - Matrix Traversal
 - Matrix Rotation
 - Spiral Traversal
@@ -167,17 +138,19 @@ DSA-Journey-/
 - Variable-Size Sliding Window
 - HashSet and HashMap
 - Frequency Array
-- Hashing
 - Prefix Sum
 - Greedy Algorithms
 - Array Optimization
-- Feasibility Checking
-- Answer Space Optimization
-- Matrix Searching
 - Merge Sort
 - Inversion Counting
 - Interval Problems
-- Advanced Array Problems
+- Singly Linked List
+- Linked List Traversal
+- Linked List Insertion and Deletion
+- Linked List Searching
+- Linked List Reversal
+- Slow and Fast Pointer Technique
+- Floyd's Cycle Detection Algorithm
 
 ---
 
@@ -201,9 +174,11 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**17 Days of DSA Practice Completed! 🎯**
+**18 Days of DSA Practice Completed! 🎯**
 
-Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, and Two Pointers & Sliding Window techniques.
+Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, and Linked List Basics.
+
+Solved 12 Linked List problems on Day 18 and practiced fundamental singly linked list operations using Java.
 
 Currently strengthening problem-solving skills and preparing for more advanced DSA concepts.
 
@@ -235,12 +210,14 @@ Happy Coding! 🚀
 - [x] Binary Search
 - [x] Matrix Problems
 - [x] Two Pointers & Sliding Window
-- [ ] Linked List
+- [x] Linked List Basics
+- [ ] Advanced Linked List
 - [ ] Stack and Queue
 - [ ] Trees and BST
 - [ ] Graphs
 - [ ] Dynamic Programming
 
+---
 
 ## 📚 Day 17 – Revision Resources
 
@@ -248,10 +225,34 @@ Additional learning materials created:
 
 - `SlidingWindowRevisionNotes.md` – Two Pointers and Sliding Window concepts.
 - `SlidingWindowPatternCheatSheet.md` – Common patterns and interview tips.
+- `Day17PracticeChecklist.md` – Day 17 practice checklist.
 
 **Problems completed:** 5
 
 **Key concepts:** Two Pointers, Fixed-Size Sliding Window, Variable-Size Sliding Window, HashSet, HashMap and Frequency Array.
 
+---
+
+## 📚 Day 18 – Linked List Resources
+
+**Folder:** `07-LinkedList/01-LinkedList-Basics/`
+
+**Problems completed:** 12
+
+**Topics covered:**
+- Linked List Traversal
+- Insertion at Beginning, End and Position
+- Deletion from Beginning, End and by Value
+- Searching in Linked List
+- Finding Length
+- Reversing Linked List
+- Finding Middle Element
+- Cycle Detection
+
+**Key concepts:** Nodes, Pointers, Head Reference, Traversal, Slow and Fast Pointers, Floyd's Cycle Detection Algorithm.
+
+**Status:** Day 18 Completed ✅
+
+---
 
 More topics coming soon! 🚀
