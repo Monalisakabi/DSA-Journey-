@@ -41,6 +41,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | Day 16 | Advanced Array Interview Problems | Longest Consecutive Sequence, Merge Intervals, Insert Interval, Count Inversions, Reverse Pairs |
 | Day 17 | Advanced Two Pointers & Sliding Window | Longest Substring Without Repeating Characters, Maximum Points from Cards, Longest Repeating Character Replacement, Minimum Window Substring, Subarray Product Less Than K |
 | Day 18 | Linked List Basics | Traversal, Insertion, Deletion, Searching, Length, Reversal, Middle Element, Cycle Detection |
+| Day 19 | Advanced Singly Linked List | Remove Nth Node From End, Intersection, Cycle Operations, Palindrome, Add Two Numbers, Odd-Even List, Merge Sort, Merge Lists, Rotation, Flatten List, Swap Nodes in Pairs |
 
 ---
 
@@ -71,19 +72,35 @@ DSA-Journey-/
 ├── 06-Recursion-Backtracking/
 │
 ├── 07-LinkedList/
-│   └── 01-LinkedList-Basics/
-│       ├── LinkedListTraversal.java
-│       ├── InsertAtBeginning.java
-│       ├── InsertAtEnd.java
-│       ├── InsertAtPosition.java
-│       ├── DeleteFromBeginning.java
-│       ├── DeleteFromEnd.java
-│       ├── DeleteByValue.java
-│       ├── SearchInLinkedList.java
-│       ├── FindLengthOfLinkedList.java
-│       ├── ReverseLinkedList.java
-│       ├── MiddleOfLinkedList.java
-│       ├── DetectCycleInLinkedList.java
+│   │
+│   ├── 01-LinkedList-Basics/
+│   │   ├── LinkedListTraversal.java
+│   │   ├── InsertAtBeginning.java
+│   │   ├── InsertAtEnd.java
+│   │   ├── InsertAtPosition.java
+│   │   ├── DeleteFromBeginning.java
+│   │   ├── DeleteFromEnd.java
+│   │   ├── DeleteByValue.java
+│   │   ├── SearchInLinkedList.java
+│   │   ├── FindLengthOfLinkedList.java
+│   │   ├── ReverseLinkedList.java
+│   │   ├── MiddleOfLinkedList.java
+│   │   ├── DetectCycleInLinkedList.java
+│   │   └── README.md
+│   │
+│   └── 02-LinkedList-Advanced/
+│       ├── RemoveNthNodeFromEnd.java
+│       ├── FindIntersectionOfTwoLinkedLists.java
+│       ├── FindStartingPointOfCycle.java
+│       ├── RemoveCycleInLinkedList.java
+│       ├── PalindromeLinkedList.java
+│       ├── AddTwoNumbers.java
+│       ├── OddEvenLinkedList.java
+│       ├── SortLinkedList.java
+│       ├── MergeTwoSortedLinkedLists.java
+│       ├── RotateLinkedList.java
+│       ├── FlattenLinkedList.java
+│       ├── SwapNodesInPairs.java
 │       └── README.md
 │
 ├── 08-Stack-Queue/
@@ -151,6 +168,15 @@ DSA-Journey-/
 - Linked List Reversal
 - Slow and Fast Pointer Technique
 - Floyd's Cycle Detection Algorithm
+- Linked List Intersection
+- Palindrome Linked List
+- Add Two Numbers
+- Odd-Even Linked List
+- Merge Two Sorted Linked Lists
+- Linked List Sorting
+- Linked List Rotation
+- Flatten Linked List
+- Swap Nodes in Pairs
 
 ---
 
@@ -174,11 +200,13 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**18 Days of DSA Practice Completed! 🎯**
+**19 Days of DSA Practice Completed! 🎯**
 
-Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, and Linked List Basics.
+Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, and Linked List concepts.
 
-Solved 12 Linked List problems on Day 18 and practiced fundamental singly linked list operations using Java.
+- Day 18: Solved 12 Linked List Basics problems.
+- Day 19: Solved 12 Advanced Singly Linked List problems.
+- Practiced pointer manipulation, cycle detection, linked list reversal, merging, sorting, and other interview-focused problems.
 
 Currently strengthening problem-solving skills and preparing for more advanced DSA concepts.
 
@@ -211,7 +239,7 @@ Happy Coding! 🚀
 - [x] Matrix Problems
 - [x] Two Pointers & Sliding Window
 - [x] Linked List Basics
-- [ ] Advanced Linked List
+- [x] Advanced Linked List
 - [ ] Stack and Queue
 - [ ] Trees and BST
 - [ ] Graphs
@@ -252,6 +280,34 @@ Additional learning materials created:
 **Key concepts:** Nodes, Pointers, Head Reference, Traversal, Slow and Fast Pointers, Floyd's Cycle Detection Algorithm.
 
 **Status:** Day 18 Completed ✅
+
+---
+
+## 📚 Day 19 – Advanced Singly Linked List Resources
+
+**Folder:** `07-LinkedList/02-LinkedList-Advanced/`
+
+**Problems completed:** 12
+
+**Problems solved:**
+1. Remove Nth Node From End
+2. Find Intersection of Two Linked Lists
+3. Find Starting Point of Cycle
+4. Remove Cycle in Linked List
+5. Palindrome Linked List
+6. Add Two Numbers
+7. Odd-Even Linked List
+8. Sort Linked List
+9. Merge Two Sorted Linked Lists
+10. Rotate Linked List
+11. Flatten Linked List
+12. Swap Nodes in Pairs
+
+**Key concepts:** Two Pointers, Floyd's Cycle Detection, Merge Sort, Recursion, Dummy Node Technique, Pointer Manipulation and Linked List Reversal.
+
+**GitHub Progress:** 14 commits and pushes completed.
+
+**Status:** Day 19 Completed ✅
 
 ---
 
