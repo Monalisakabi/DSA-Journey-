@@ -42,6 +42,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | Day 17 | Advanced Two Pointers & Sliding Window | Longest Substring Without Repeating Characters, Maximum Points from Cards, Longest Repeating Character Replacement, Minimum Window Substring, Subarray Product Less Than K |
 | Day 18 | Linked List Basics | Traversal, Insertion, Deletion, Searching, Length, Reversal, Middle Element, Cycle Detection |
 | Day 19 | Advanced Singly Linked List | Remove Nth Node From End, Intersection, Cycle Operations, Palindrome, Add Two Numbers, Odd-Even List, Merge Sort, Merge Lists, Rotation, Flatten List, Swap Nodes in Pairs |
+| **Day 20** | **Advanced Linked List Interview Problems** | **Remove Duplicates, Reverse Linked List II, Reorder List, Partition List, Copy Random Pointer, Reverse K-Group, Merge K Lists, Split List, Delete Node, Zero Sum Nodes, Next Greater Node** |
 
 ---
 
@@ -88,19 +89,34 @@ DSA-Journey-/
 │   │   ├── DetectCycleInLinkedList.java
 │   │   └── README.md
 │   │
-│   └── 02-LinkedList-Advanced/
-│       ├── RemoveNthNodeFromEnd.java
-│       ├── FindIntersectionOfTwoLinkedLists.java
-│       ├── FindStartingPointOfCycle.java
-│       ├── RemoveCycleInLinkedList.java
-│       ├── PalindromeLinkedList.java
-│       ├── AddTwoNumbers.java
-│       ├── OddEvenLinkedList.java
-│       ├── SortLinkedList.java
-│       ├── MergeTwoSortedLinkedLists.java
-│       ├── RotateLinkedList.java
-│       ├── FlattenLinkedList.java
-│       ├── SwapNodesInPairs.java
+│   ├── 02-LinkedList-Advanced/
+│   │   ├── RemoveNthNodeFromEnd.java
+│   │   ├── FindIntersectionOfTwoLinkedLists.java
+│   │   ├── FindStartingPointOfCycle.java
+│   │   ├── RemoveCycleInLinkedList.java
+│   │   ├── PalindromeLinkedList.java
+│   │   ├── AddTwoNumbers.java
+│   │   ├── OddEvenLinkedList.java
+│   │   ├── SortLinkedList.java
+│   │   ├── MergeTwoSortedLinkedLists.java
+│   │   ├── RotateLinkedList.java
+│   │   ├── FlattenLinkedList.java
+│   │   ├── SwapNodesInPairs.java
+│   │   └── README.md
+│   │
+│   └── 03-LinkedList-Interview-Problems/
+│       ├── RemoveDuplicatesFromSortedList.java
+│       ├── RemoveDuplicatesFromSortedListII.java
+│       ├── ReverseLinkedListII.java
+│       ├── ReorderList.java
+│       ├── PartitionList.java
+│       ├── CopyListWithRandomPointer.java
+│       ├── ReverseNodesInKGroup.java
+│       ├── MergeKSortedLists.java
+│       ├── SplitLinkedListIntoParts.java
+│       ├── DeleteNodeInLinkedList.java
+│       ├── RemoveZeroSumConsecutiveNodes.java
+│       ├── NextGreaterNodeInLinkedList.java
 │       └── README.md
 │
 ├── 08-Stack-Queue/
@@ -177,6 +193,16 @@ DSA-Journey-/
 - Linked List Rotation
 - Flatten Linked List
 - Swap Nodes in Pairs
+- Advanced Pointer Manipulation
+- Reverse Linked List in K Groups
+- Linked List Partitioning
+- Random Pointer Cloning
+- Priority Queue and Min Heap
+- Merge K Sorted Lists
+- Prefix Sum with HashMap
+- Monotonic Stack
+- Next Greater Element
+- Dummy Node Technique
 
 ---
 
@@ -200,13 +226,14 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**19 Days of DSA Practice Completed! 🎯**
+**20 Days of DSA Practice Completed! 🎯**
 
-Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, and Linked List concepts.
+Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, and three stages of Linked List practice.
 
 - Day 18: Solved 12 Linked List Basics problems.
 - Day 19: Solved 12 Advanced Singly Linked List problems.
-- Practiced pointer manipulation, cycle detection, linked list reversal, merging, sorting, and other interview-focused problems.
+- Day 20: Solved 12 Advanced Linked List Interview Problems.
+- Practiced pointer manipulation, cycle detection, linked list reversal, merging, sorting, HashMap, Priority Queue, Prefix Sum, and Stack techniques.
 
 Currently strengthening problem-solving skills and preparing for more advanced DSA concepts.
 
@@ -240,6 +267,7 @@ Happy Coding! 🚀
 - [x] Two Pointers & Sliding Window
 - [x] Linked List Basics
 - [x] Advanced Linked List
+- [x] Advanced Linked List Interview Problems
 - [ ] Stack and Queue
 - [ ] Trees and BST
 - [ ] Graphs
@@ -308,6 +336,43 @@ Additional learning materials created:
 **GitHub Progress:** 14 commits and pushes completed.
 
 **Status:** Day 19 Completed ✅
+
+---
+
+## 📚 Day 20 – Advanced Linked List Interview Problems
+
+**Folder:** `07-LinkedList/03-LinkedList-Interview-Problems/`
+
+**Problems completed:** 12
+
+**Problems solved:**
+1. Remove Duplicates from Sorted List
+2. Remove Duplicates from Sorted List II
+3. Reverse Linked List II
+4. Reorder List
+5. Partition List
+6. Copy List with Random Pointer
+7. Reverse Nodes in K-Group
+8. Merge K Sorted Lists
+9. Split Linked List into Parts
+10. Delete Node in a Linked List
+11. Remove Zero Sum Consecutive Nodes
+12. Next Greater Node in Linked List
+
+**Key concepts:**
+- Advanced Pointer Manipulation
+- Dummy Node Technique
+- HashMap
+- Priority Queue (Min Heap)
+- Prefix Sum
+- Monotonic Stack
+- Linked List Reversal
+- Slow and Fast Pointers
+- Time and Space Complexity Analysis
+
+**GitHub Progress:** 12 problem solutions and Day 20 documentation completed.
+
+**Status:** Day 20 Completed ✅
 
 ---
 
