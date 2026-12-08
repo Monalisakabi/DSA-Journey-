@@ -43,6 +43,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | Day 18 | Linked List Basics | Traversal, Insertion, Deletion, Searching, Length, Reversal, Middle Element, Cycle Detection |
 | Day 19 | Advanced Singly Linked List | Remove Nth Node From End, Intersection, Cycle Operations, Palindrome, Add Two Numbers, Odd-Even List, Merge Sort, Merge Lists, Rotation, Flatten List, Swap Nodes in Pairs |
 | **Day 20** | **Advanced Linked List Interview Problems** | **Remove Duplicates, Reverse Linked List II, Reorder List, Partition List, Copy Random Pointer, Reverse K-Group, Merge K Lists, Split List, Delete Node, Zero Sum Nodes, Next Greater Node** |
+| **Day 21** | **Stack Basics** | **Stack Using Array, Stack Using Linked List, Java Collections, Push, Pop, Peek, Empty Check, Full Check, Reverse Stack, Sort Stack, Balanced Parentheses, Infix to Postfix** |
 
 ---
 
@@ -73,53 +74,26 @@ DSA-Journey-/
 ├── 06-Recursion-Backtracking/
 │
 ├── 07-LinkedList/
-│   │
 │   ├── 01-LinkedList-Basics/
-│   │   ├── LinkedListTraversal.java
-│   │   ├── InsertAtBeginning.java
-│   │   ├── InsertAtEnd.java
-│   │   ├── InsertAtPosition.java
-│   │   ├── DeleteFromBeginning.java
-│   │   ├── DeleteFromEnd.java
-│   │   ├── DeleteByValue.java
-│   │   ├── SearchInLinkedList.java
-│   │   ├── FindLengthOfLinkedList.java
-│   │   ├── ReverseLinkedList.java
-│   │   ├── MiddleOfLinkedList.java
-│   │   ├── DetectCycleInLinkedList.java
-│   │   └── README.md
-│   │
 │   ├── 02-LinkedList-Advanced/
-│   │   ├── RemoveNthNodeFromEnd.java
-│   │   ├── FindIntersectionOfTwoLinkedLists.java
-│   │   ├── FindStartingPointOfCycle.java
-│   │   ├── RemoveCycleInLinkedList.java
-│   │   ├── PalindromeLinkedList.java
-│   │   ├── AddTwoNumbers.java
-│   │   ├── OddEvenLinkedList.java
-│   │   ├── SortLinkedList.java
-│   │   ├── MergeTwoSortedLinkedLists.java
-│   │   ├── RotateLinkedList.java
-│   │   ├── FlattenLinkedList.java
-│   │   ├── SwapNodesInPairs.java
-│   │   └── README.md
-│   │
 │   └── 03-LinkedList-Interview-Problems/
-│       ├── RemoveDuplicatesFromSortedList.java
-│       ├── RemoveDuplicatesFromSortedListII.java
-│       ├── ReverseLinkedListII.java
-│       ├── ReorderList.java
-│       ├── PartitionList.java
-│       ├── CopyListWithRandomPointer.java
-│       ├── ReverseNodesInKGroup.java
-│       ├── MergeKSortedLists.java
-│       ├── SplitLinkedListIntoParts.java
-│       ├── DeleteNodeInLinkedList.java
-│       ├── RemoveZeroSumConsecutiveNodes.java
-│       ├── NextGreaterNodeInLinkedList.java
-│       └── README.md
 │
 ├── 08-Stack-Queue/
+│   └── 01-Stack-Basics/
+│       ├── StackUsingArray.java
+│       ├── StackUsingLinkedList.java
+│       ├── StackUsingCollections.java
+│       ├── PushOperation.java
+│       ├── PopOperation.java
+│       ├── PeekOperation.java
+│       ├── IsStackEmpty.java
+│       ├── IsStackFull.java
+│       ├── ReverseStack.java
+│       ├── SortStack.java
+│       ├── BalancedParentheses.java
+│       ├── InfixToPostfix.java
+│       └── README.md
+│
 ├── 09-Hashing/
 ├── 10-Trees-BST/
 ├── 11-Heap-PriorityQueue/
@@ -203,6 +177,16 @@ DSA-Journey-/
 - Monotonic Stack
 - Next Greater Element
 - Dummy Node Technique
+- Stack Implementation Using Arrays
+- Stack Implementation Using Linked Lists
+- Java Collections Stack
+- LIFO (Last In, First Out)
+- Push, Pop and Peek Operations
+- Stack Overflow and Underflow
+- Stack Reversal
+- Stack Sorting
+- Balanced Parentheses
+- Infix to Postfix Conversion
 
 ---
 
@@ -226,14 +210,16 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**20 Days of DSA Practice Completed! 🎯**
+**21 Days of DSA Practice Completed! 🎯**
 
-Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, and three stages of Linked List practice.
+Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, and Stack Basics.
 
 - Day 18: Solved 12 Linked List Basics problems.
 - Day 19: Solved 12 Advanced Singly Linked List problems.
 - Day 20: Solved 12 Advanced Linked List Interview Problems.
-- Practiced pointer manipulation, cycle detection, linked list reversal, merging, sorting, HashMap, Priority Queue, Prefix Sum, and Stack techniques.
+- Day 21: Solved 12 Stack Basics problems.
+
+Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, and bracket matching.
 
 Currently strengthening problem-solving skills and preparing for more advanced DSA concepts.
 
@@ -268,7 +254,8 @@ Happy Coding! 🚀
 - [x] Linked List Basics
 - [x] Advanced Linked List
 - [x] Advanced Linked List Interview Problems
-- [ ] Stack and Queue
+- [x] Stack Basics
+- [ ] Queue
 - [ ] Trees and BST
 - [ ] Graphs
 - [ ] Dynamic Programming
@@ -373,6 +360,42 @@ Additional learning materials created:
 **GitHub Progress:** 12 problem solutions and Day 20 documentation completed.
 
 **Status:** Day 20 Completed ✅
+
+---
+
+## 📚 Day 21 – Stack Basics
+
+**Folder:** `08-Stack-Queue/01-Stack-Basics/`
+
+**Problems completed:** 12
+
+**Problems solved:**
+1. Stack Using Array
+2. Stack Using Linked List
+3. Stack Using Collections
+4. Push Operation
+5. Pop Operation
+6. Peek Operation
+7. Check if Stack Is Empty
+8. Check if Stack Is Full
+9. Reverse Stack
+10. Sort Stack
+11. Balanced Parentheses
+12. Infix to Postfix Conversion
+
+**Key concepts:**
+- LIFO (Last In, First Out)
+- Stack Implementation Using Arrays
+- Stack Implementation Using Linked Lists
+- Java Collections Framework
+- Push, Pop and Peek Operations
+- Stack Overflow and Underflow
+- Stack Reversal and Sorting
+- Balanced Parentheses
+- Infix to Postfix Conversion
+- Time and Space Complexity Analysis
+
+**Status:** Day 21 Completed ✅
 
 ---
 
