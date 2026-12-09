@@ -42,8 +42,9 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | Day 17 | Advanced Two Pointers & Sliding Window | Longest Substring Without Repeating Characters, Maximum Points from Cards, Longest Repeating Character Replacement, Minimum Window Substring, Subarray Product Less Than K |
 | Day 18 | Linked List Basics | Traversal, Insertion, Deletion, Searching, Length, Reversal, Middle Element, Cycle Detection |
 | Day 19 | Advanced Singly Linked List | Remove Nth Node From End, Intersection, Cycle Operations, Palindrome, Add Two Numbers, Odd-Even List, Merge Sort, Merge Lists, Rotation, Flatten List, Swap Nodes in Pairs |
-| **Day 20** | **Advanced Linked List Interview Problems** | **Remove Duplicates, Reverse Linked List II, Reorder List, Partition List, Copy Random Pointer, Reverse K-Group, Merge K Lists, Split List, Delete Node, Zero Sum Nodes, Next Greater Node** |
+| Day 20 | Advanced Linked List Interview Problems | Remove Duplicates, Reverse Linked List II, Reorder List, Partition List, Copy Random Pointer, Reverse K-Group, Merge K Lists, Split List, Delete Node, Zero Sum Nodes, Next Greater Node |
 | **Day 21** | **Stack Basics** | **Stack Using Array, Stack Using Linked List, Java Collections, Push, Pop, Peek, Empty Check, Full Check, Reverse Stack, Sort Stack, Balanced Parentheses, Infix to Postfix** |
+| **Day 22** | **Stack Advanced Problems** | **Next Greater Element, Next Smaller Element, Previous Greater Element, Previous Smaller Element, Stock Span, Daily Temperatures, Largest Rectangle in Histogram, Maximal Rectangle, Trapping Rain Water, Asteroid Collision, Sum of Subarray Minimums, Online Stock Span** |
 
 ---
 
@@ -79,19 +80,20 @@ DSA-Journey-/
 │   └── 03-LinkedList-Interview-Problems/
 │
 ├── 08-Stack-Queue/
-│   └── 01-Stack-Basics/
-│       ├── StackUsingArray.java
-│       ├── StackUsingLinkedList.java
-│       ├── StackUsingCollections.java
-│       ├── PushOperation.java
-│       ├── PopOperation.java
-│       ├── PeekOperation.java
-│       ├── IsStackEmpty.java
-│       ├── IsStackFull.java
-│       ├── ReverseStack.java
-│       ├── SortStack.java
-│       ├── BalancedParentheses.java
-│       ├── InfixToPostfix.java
+│   ├── 01-Stack-Basics/
+│   └── 02-Stack-Advanced/
+│       ├── NextGreaterElement.java
+│       ├── NextSmallerElement.java
+│       ├── PreviousGreaterElement.java
+│       ├── PreviousSmallerElement.java
+│       ├── StockSpanProblem.java
+│       ├── DailyTemperatures.java
+│       ├── LargestRectangleInHistogram.java
+│       ├── MaximalRectangle.java
+│       ├── TrappingRainWater.java
+│       ├── AsteroidCollision.java
+│       ├── SumOfSubarrayMinimums.java
+│       ├── OnlineStockSpan.java
 │       └── README.md
 │
 ├── 09-Hashing/
@@ -174,9 +176,6 @@ DSA-Journey-/
 - Priority Queue and Min Heap
 - Merge K Sorted Lists
 - Prefix Sum with HashMap
-- Monotonic Stack
-- Next Greater Element
-- Dummy Node Technique
 - Stack Implementation Using Arrays
 - Stack Implementation Using Linked Lists
 - Java Collections Stack
@@ -187,6 +186,21 @@ DSA-Journey-/
 - Stack Sorting
 - Balanced Parentheses
 - Infix to Postfix Conversion
+- Monotonic Stack
+- Monotonic Increasing Stack
+- Monotonic Decreasing Stack
+- Next Greater Element
+- Next Smaller Element
+- Previous Greater Element
+- Previous Smaller Element
+- Stock Span Problem
+- Daily Temperatures
+- Largest Rectangle in Histogram
+- Maximal Rectangle
+- Trapping Rain Water
+- Asteroid Collision
+- Sum of Subarray Minimums
+- Online Stock Span
 
 ---
 
@@ -210,16 +224,17 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**21 Days of DSA Practice Completed! 🎯**
+**22 Days of DSA Practice Completed! 🎯**
 
-Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, and Stack Basics.
+Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, and Advanced Stack problems.
 
 - Day 18: Solved 12 Linked List Basics problems.
 - Day 19: Solved 12 Advanced Singly Linked List problems.
 - Day 20: Solved 12 Advanced Linked List Interview Problems.
 - Day 21: Solved 12 Stack Basics problems.
+- Day 22: Solved 12 Stack Advanced problems.
 
-Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, and bracket matching.
+Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, bracket matching, monotonic stack patterns, and histogram problems.
 
 Currently strengthening problem-solving skills and preparing for more advanced DSA concepts.
 
@@ -255,6 +270,7 @@ Happy Coding! 🚀
 - [x] Advanced Linked List
 - [x] Advanced Linked List Interview Problems
 - [x] Stack Basics
+- [x] Advanced Stack Problems
 - [ ] Queue
 - [ ] Trees and BST
 - [ ] Graphs
@@ -357,8 +373,6 @@ Additional learning materials created:
 - Slow and Fast Pointers
 - Time and Space Complexity Analysis
 
-**GitHub Progress:** 12 problem solutions and Day 20 documentation completed.
-
 **Status:** Day 20 Completed ✅
 
 ---
@@ -396,6 +410,43 @@ Additional learning materials created:
 - Time and Space Complexity Analysis
 
 **Status:** Day 21 Completed ✅
+
+---
+
+## 📚 Day 22 – Stack Advanced Problems
+
+**Folder:** `08-Stack-Queue/02-Stack-Advanced/`
+
+**Problems completed:** 12
+
+**Problems solved:**
+1. Next Greater Element
+2. Next Smaller Element
+3. Previous Greater Element
+4. Previous Smaller Element
+5. Stock Span Problem
+6. Daily Temperatures
+7. Largest Rectangle in Histogram
+8. Maximal Rectangle
+9. Trapping Rain Water
+10. Asteroid Collision
+11. Sum of Subarray Minimums
+12. Online Stock Span
+
+**Key concepts:**
+- Monotonic Increasing Stack
+- Monotonic Decreasing Stack
+- Next Greater and Smaller Elements
+- Previous Greater and Smaller Elements
+- Stock Span Technique
+- Histogram-based Problems
+- Stack Simulation
+- Previous/Next Smaller Element Contribution Technique
+- Time and Space Complexity Analysis
+
+**GitHub Progress:** 12 problem solutions and Day 22 documentation completed.
+
+**Status:** Day 22 Completed ✅
 
 ---
 
