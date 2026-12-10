@@ -45,6 +45,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | Day 20 | Advanced Linked List Interview Problems | Remove Duplicates, Reverse Linked List II, Reorder List, Partition List, Copy Random Pointer, Reverse K-Group, Merge K Lists, Split List, Delete Node, Zero Sum Nodes, Next Greater Node |
 | **Day 21** | **Stack Basics** | **Stack Using Array, Stack Using Linked List, Java Collections, Push, Pop, Peek, Empty Check, Full Check, Reverse Stack, Sort Stack, Balanced Parentheses, Infix to Postfix** |
 | **Day 22** | **Stack Advanced Problems** | **Next Greater Element, Next Smaller Element, Previous Greater Element, Previous Smaller Element, Stock Span, Daily Temperatures, Largest Rectangle in Histogram, Maximal Rectangle, Trapping Rain Water, Asteroid Collision, Sum of Subarray Minimums, Online Stock Span** |
+| **Day 23** | **Queue Basics** | **Queue Using Array, Queue Using Linked List, Java Collections, Enqueue, Dequeue, Peek, Empty Check, Full Check, Circular Queue, Deque, Reverse Queue, Generate Binary Numbers** |
 
 ---
 
@@ -81,19 +82,20 @@ DSA-Journey-/
 │
 ├── 08-Stack-Queue/
 │   ├── 01-Stack-Basics/
-│   └── 02-Stack-Advanced/
-│       ├── NextGreaterElement.java
-│       ├── NextSmallerElement.java
-│       ├── PreviousGreaterElement.java
-│       ├── PreviousSmallerElement.java
-│       ├── StockSpanProblem.java
-│       ├── DailyTemperatures.java
-│       ├── LargestRectangleInHistogram.java
-│       ├── MaximalRectangle.java
-│       ├── TrappingRainWater.java
-│       ├── AsteroidCollision.java
-│       ├── SumOfSubarrayMinimums.java
-│       ├── OnlineStockSpan.java
+│   ├── 02-Stack-Advanced/
+│   └── 03-Queue-Basics/
+│       ├── QueueUsingArray.java
+│       ├── QueueUsingLinkedList.java
+│       ├── QueueUsingCollections.java
+│       ├── EnqueueOperation.java
+│       ├── DequeueOperation.java
+│       ├── PeekOperation.java
+│       ├── IsQueueEmpty.java
+│       ├── IsQueueFull.java
+│       ├── CircularQueue.java
+│       ├── DequeImplementation.java
+│       ├── ReverseQueue.java
+│       ├── GenerateBinaryNumbersUsingQueue.java
 │       └── README.md
 │
 ├── 09-Hashing/
@@ -201,6 +203,17 @@ DSA-Journey-/
 - Asteroid Collision
 - Sum of Subarray Minimums
 - Online Stock Span
+- Queue Implementation Using Arrays
+- Queue Implementation Using Linked Lists
+- Java Queue Collections
+- FIFO (First In, First Out)
+- Enqueue and Dequeue Operations
+- Peek Operation
+- Queue Empty and Full Conditions
+- Circular Queue
+- Deque (Double-Ended Queue)
+- Queue Reversal Using Stack
+- Binary Number Generation Using Queue
 
 ---
 
@@ -224,17 +237,18 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**22 Days of DSA Practice Completed! 🎯**
+**23 Days of DSA Practice Completed! 🎯**
 
-Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, and Advanced Stack problems.
+Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, and Queue Basics.
 
 - Day 18: Solved 12 Linked List Basics problems.
 - Day 19: Solved 12 Advanced Singly Linked List problems.
 - Day 20: Solved 12 Advanced Linked List Interview Problems.
 - Day 21: Solved 12 Stack Basics problems.
 - Day 22: Solved 12 Stack Advanced problems.
+- Day 23: Solved 12 Queue Basics problems.
 
-Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, bracket matching, monotonic stack patterns, and histogram problems.
+Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, bracket matching, monotonic stack patterns, histogram problems, queue operations, circular queue, deque, and BFS-related foundations.
 
 Currently strengthening problem-solving skills and preparing for more advanced DSA concepts.
 
@@ -271,7 +285,8 @@ Happy Coding! 🚀
 - [x] Advanced Linked List Interview Problems
 - [x] Stack Basics
 - [x] Advanced Stack Problems
-- [ ] Queue
+- [x] Queue Basics
+- [ ] Advanced Queue Problems
 - [ ] Trees and BST
 - [ ] Graphs
 - [ ] Dynamic Programming
@@ -447,6 +462,46 @@ Additional learning materials created:
 **GitHub Progress:** 12 problem solutions and Day 22 documentation completed.
 
 **Status:** Day 22 Completed ✅
+
+---
+
+## 📚 Day 23 – Queue Basics
+
+**Folder:** `08-Stack-Queue/03-Queue-Basics/`
+
+**Problems completed:** 12
+
+**Problems solved:**
+1. Queue Using Array
+2. Queue Using Linked List
+3. Queue Using Collections
+4. Enqueue Operation
+5. Dequeue Operation
+6. Peek Operation
+7. Check if Queue Is Empty
+8. Check if Queue Is Full
+9. Circular Queue
+10. Deque Implementation
+11. Reverse a Queue
+12. Generate Binary Numbers Using Queue
+
+**Key concepts:**
+- FIFO (First In, First Out)
+- Queue Implementation Using Arrays
+- Queue Implementation Using Linked Lists
+- Java Queue Interface and LinkedList
+- Enqueue and Dequeue Operations
+- Peek Operation
+- Queue Empty and Full Conditions
+- Circular Queue
+- Deque (Double-Ended Queue)
+- Queue Reversal Using Stack
+- Binary Number Generation Using Queue
+- Time and Space Complexity Analysis
+
+**GitHub Progress:** 14 commits and pushes completed.
+
+**Status:** Day 23 Completed ✅
 
 ---
 
