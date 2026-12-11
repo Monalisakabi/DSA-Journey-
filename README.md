@@ -46,6 +46,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | **Day 21** | **Stack Basics** | **Stack Using Array, Stack Using Linked List, Java Collections, Push, Pop, Peek, Empty Check, Full Check, Reverse Stack, Sort Stack, Balanced Parentheses, Infix to Postfix** |
 | **Day 22** | **Stack Advanced Problems** | **Next Greater Element, Next Smaller Element, Previous Greater Element, Previous Smaller Element, Stock Span, Daily Temperatures, Largest Rectangle in Histogram, Maximal Rectangle, Trapping Rain Water, Asteroid Collision, Sum of Subarray Minimums, Online Stock Span** |
 | **Day 23** | **Queue Basics** | **Queue Using Array, Queue Using Linked List, Java Collections, Enqueue, Dequeue, Peek, Empty Check, Full Check, Circular Queue, Deque, Reverse Queue, Generate Binary Numbers** |
+| **Day 24** | **Queue Advanced Problems** | **Stack Using Queue, Queue Using Stack, First Non-Repeating Character in a Stream, Sliding Window Maximum, Rotten Oranges, Number of Islands, Binary Tree Traversals, Minimum Knight Moves, Shortest Path in Binary Matrix, LRU Cache, Circular Deque** |
 
 ---
 
@@ -83,19 +84,20 @@ DSA-Journey-/
 ├── 08-Stack-Queue/
 │   ├── 01-Stack-Basics/
 │   ├── 02-Stack-Advanced/
-│   └── 03-Queue-Basics/
-│       ├── QueueUsingArray.java
-│       ├── QueueUsingLinkedList.java
-│       ├── QueueUsingCollections.java
-│       ├── EnqueueOperation.java
-│       ├── DequeueOperation.java
-│       ├── PeekOperation.java
-│       ├── IsQueueEmpty.java
-│       ├── IsQueueFull.java
-│       ├── CircularQueue.java
-│       ├── DequeImplementation.java
-│       ├── ReverseQueue.java
-│       ├── GenerateBinaryNumbersUsingQueue.java
+│   ├── 03-Queue-Basics/
+│   └── 04-Queue-Advanced/
+│       ├── StackUsingQueue.java
+│       ├── QueueUsingStack.java
+│       ├── FirstNonRepeatingCharacterInStream.java
+│       ├── SlidingWindowMaximum.java
+│       ├── RottenOranges.java
+│       ├── NumberOfIslands.java
+│       ├── BinaryTreeLevelOrderTraversal.java
+│       ├── ZigzagLevelOrderTraversal.java
+│       ├── MinimumKnightMoves.java
+│       ├── ShortestPathInBinaryMatrix.java
+│       ├── LRUCache.java
+│       ├── DesignCircularDeque.java
 │       └── README.md
 │
 ├── 09-Hashing/
@@ -214,6 +216,19 @@ DSA-Journey-/
 - Deque (Double-Ended Queue)
 - Queue Reversal Using Stack
 - Binary Number Generation Using Queue
+- Stack Implementation Using Queue
+- Queue Implementation Using Two Stacks
+- First Non-Repeating Character in a Stream
+- Sliding Window Maximum
+- Breadth-First Search (BFS)
+- Rotten Oranges Problem
+- Number of Islands
+- Binary Tree Level Order Traversal
+- Zigzag Level Order Traversal
+- Minimum Knight Moves
+- Shortest Path in Binary Matrix
+- Least Recently Used (LRU) Cache
+- Circular Deque Implementation
 
 ---
 
@@ -237,9 +252,9 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**23 Days of DSA Practice Completed! 🎯**
+**24 Days of DSA Practice Completed! 🎯**
 
-Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, and Queue Basics.
+Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, Queue Basics, and Queue Advanced Problems.
 
 - Day 18: Solved 12 Linked List Basics problems.
 - Day 19: Solved 12 Advanced Singly Linked List problems.
@@ -247,8 +262,9 @@ Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, M
 - Day 21: Solved 12 Stack Basics problems.
 - Day 22: Solved 12 Stack Advanced problems.
 - Day 23: Solved 12 Queue Basics problems.
+- Day 24: Solved 12 Queue Advanced problems.
 
-Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, bracket matching, monotonic stack patterns, histogram problems, queue operations, circular queue, deque, and BFS-related foundations.
+Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, bracket matching, monotonic stack patterns, histogram problems, queue operations, circular queue, deque, BFS, matrix traversal, shortest path problems, binary tree level-order traversal, and LRU cache design.
 
 Currently strengthening problem-solving skills and preparing for more advanced DSA concepts.
 
@@ -286,7 +302,7 @@ Happy Coding! 🚀
 - [x] Stack Basics
 - [x] Advanced Stack Problems
 - [x] Queue Basics
-- [ ] Advanced Queue Problems
+- [x] Advanced Queue Problems
 - [ ] Trees and BST
 - [ ] Graphs
 - [ ] Dynamic Programming
@@ -502,6 +518,46 @@ Additional learning materials created:
 **GitHub Progress:** 14 commits and pushes completed.
 
 **Status:** Day 23 Completed ✅
+
+---
+
+## 📚 Day 24 – Queue Advanced Problems
+
+**Folder:** `08-Stack-Queue/04-Queue-Advanced/`
+
+**Problems completed:** 12
+
+**Problems solved:**
+1. Stack Using Queue
+2. Queue Using Stack
+3. First Non-Repeating Character in a Stream
+4. Sliding Window Maximum
+5. Rotten Oranges
+6. Number of Islands
+7. Binary Tree Level Order Traversal
+8. Zigzag Level Order Traversal
+9. Minimum Knight Moves
+10. Shortest Path in Binary Matrix
+11. LRU Cache
+12. Design Circular Deque
+
+**Key concepts:**
+- Stack and Queue Implementation Techniques
+- Queue and Frequency Counting
+- Sliding Window and Deque
+- Breadth-First Search (BFS)
+- Matrix and Grid Traversal
+- Shortest Path in an Unweighted Grid
+- Binary Tree Level Order Traversal
+- Zigzag Level Order Traversal
+- HashMap and Doubly Linked List
+- LRU Cache Design
+- Circular Deque Operations
+- Time and Space Complexity Analysis
+
+**GitHub Progress:** 12 problem solutions completed, along with the Day 24 folder structure and documentation.
+
+**Status:** Day 24 Completed ✅
 
 ---
 
