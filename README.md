@@ -48,6 +48,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | **Day 23** | **Queue Basics** | **Queue Using Array, Queue Using Linked List, Java Collections, Enqueue, Dequeue, Peek, Empty Check, Full Check, Circular Queue, Deque, Reverse Queue, Generate Binary Numbers** |
 | **Day 24** | **Queue Advanced Problems** | **Stack Using Queue, Queue Using Stack, First Non-Repeating Character in a Stream, Sliding Window Maximum, Rotten Oranges, Number of Islands, Binary Tree Traversals, Minimum Knight Moves, Shortest Path in Binary Matrix, LRU Cache, Circular Deque** |
 | **Day 25** | **Binary Tree Basics** | **Node Creation, Preorder, Inorder, Postorder, Level Order Traversal, Count Nodes, Sum of Nodes, Maximum, Minimum, Height, Count Leaf Nodes, Search in Binary Tree** |
+| **Day 26** | **Binary Tree Advanced Problems** | **Binary Tree Diameter, Balanced Binary Tree, Identical Trees, Symmetric Tree, Boundary Traversal, Vertical Order Traversal, Top View, Bottom View, Right View, Left View, Root to Node Path, Lowest Common Ancestor** |
 
 ---
 
@@ -91,19 +92,34 @@ DSA-Journey-/
 ├── 09-Hashing/
 │
 ├── 10-Trees-BST/
-│   └── 01-Binary-Tree-Basics/
-│       ├── BinaryTreeNodeCreation.java
-│       ├── PreorderTraversal.java
-│       ├── InorderTraversal.java
-│       ├── PostorderTraversal.java
-│       ├── LevelOrderTraversal.java
-│       ├── CountNodes.java
-│       ├── SumOfNodes.java
-│       ├── FindMaximumInBinaryTree.java
-│       ├── FindMinimumInBinaryTree.java
-│       ├── HeightOfBinaryTree.java
-│       ├── CountLeafNodes.java
-│       ├── SearchInBinaryTree.java
+│   ├── 01-Binary-Tree-Basics/
+│   │   ├── BinaryTreeNodeCreation.java
+│   │   ├── PreorderTraversal.java
+│   │   ├── InorderTraversal.java
+│   │   ├── PostorderTraversal.java
+│   │   ├── LevelOrderTraversal.java
+│   │   ├── CountNodes.java
+│   │   ├── SumOfNodes.java
+│   │   ├── FindMaximumInBinaryTree.java
+│   │   ├── FindMinimumInBinaryTree.java
+│   │   ├── HeightOfBinaryTree.java
+│   │   ├── CountLeafNodes.java
+│   │   ├── SearchInBinaryTree.java
+│   │   └── README.md
+│   │
+│   └── 02-Binary-Tree-Advanced/
+│       ├── BinaryTreeDiameter.java
+│       ├── CheckBalancedBinaryTree.java
+│       ├── CheckIdenticalTrees.java
+│       ├── SymmetricBinaryTree.java
+│       ├── BoundaryTraversal.java
+│       ├── VerticalOrderTraversal.java
+│       ├── TopViewOfBinaryTree.java
+│       ├── BottomViewOfBinaryTree.java
+│       ├── RightViewOfBinaryTree.java
+│       ├── LeftViewOfBinaryTree.java
+│       ├── RootToNodePath.java
+│       ├── LowestCommonAncestor.java
 │       └── README.md
 │
 ├── 11-Heap-PriorityQueue/
@@ -200,12 +216,9 @@ DSA-Journey-/
 - Balanced Parentheses
 - Infix to Postfix Conversion
 - Monotonic Stack
-- Monotonic Increasing Stack
-- Monotonic Decreasing Stack
-- Next Greater Element
-- Next Smaller Element
-- Previous Greater Element
-- Previous Smaller Element
+- Monotonic Increasing and Decreasing Stack
+- Next Greater and Smaller Elements
+- Previous Greater and Smaller Elements
 - Stock Span Problem
 - Daily Temperatures
 - Largest Rectangle in Histogram
@@ -231,6 +244,8 @@ DSA-Journey-/
 - Queue Implementation Using Two Stacks
 - First Non-Repeating Character in a Stream
 - Sliding Window Maximum
+- Breadth-First Search
+- Shortest Path Problems
 
 ### Binary Trees
 - Binary Tree Structure
@@ -243,19 +258,35 @@ DSA-Journey-/
 - Level Order Traversal
 - Depth-First Search (DFS)
 - Breadth-First Search (BFS)
-- Count Nodes in a Binary Tree
-- Sum of Nodes
-- Find Maximum and Minimum Values
+- Count and Sum of Nodes
+- Maximum and Minimum Values
 - Height of a Binary Tree
 - Count Leaf Nodes
 - Search in a Binary Tree
+
+### Advanced Binary Trees
+- Binary Tree Diameter
+- Balanced Binary Tree
+- Identical Binary Trees
+- Symmetric Binary Tree
+- Boundary Traversal
+- Vertical Order Traversal
+- Top View of Binary Tree
+- Bottom View of Binary Tree
+- Right View of Binary Tree
+- Left View of Binary Tree
+- Root to Node Path
+- Lowest Common Ancestor (LCA)
+- Recursive Tree Algorithms
+- Tree Views and Horizontal Distance
+- DFS and BFS
+- Backtracking
 
 ### Other Practiced Concepts
 - Priority Queue and Min Heap
 - Merge K Sorted Lists
 - Prefix Sum with HashMap
 - Greedy Algorithms
-- Breadth-First Search (BFS)
 - Matrix and Grid Traversal
 - Shortest Path Problems
 - Least Recently Used (LRU) Cache
@@ -283,9 +314,9 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**25 Days of DSA Practice Completed! 🎯**
+**26 Days of DSA Practice Completed! 🎯**
 
-Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, Queue Basics, Queue Advanced Problems, and Binary Tree Basics.
+Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, Queue Basics, Queue Advanced Problems, Binary Tree Basics, and Advanced Binary Tree Problems.
 
 - Day 18: Solved 12 Linked List Basics problems.
 - Day 19: Solved 12 Advanced Singly Linked List problems.
@@ -295,8 +326,9 @@ Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, M
 - Day 23: Solved 12 Queue Basics problems.
 - Day 24: Solved 12 Queue Advanced problems.
 - Day 25: Solved 12 Binary Tree Basics problems.
+- Day 26: Solved 12 Binary Tree Advanced problems.
 
-Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, bracket matching, monotonic stack patterns, histogram problems, queue operations, circular queue, deque, BFS, matrix traversal, shortest path problems, binary tree creation, tree traversals, recursive tree operations, and binary tree searching.
+Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, monotonic stack patterns, queue operations, circular queue, deque, BFS, shortest path problems, binary tree creation, tree traversals, tree views, recursive tree operations, and advanced binary tree algorithms.
 
 Currently strengthening problem-solving skills and preparing for more advanced DSA concepts.
 
@@ -336,7 +368,7 @@ Happy Coding! 🚀
 - [x] Queue Basics
 - [x] Advanced Queue Problems
 - [x] Binary Tree Basics
-- [ ] Advanced Binary Trees
+- [x] Advanced Binary Trees
 - [ ] Binary Search Trees (BST)
 - [ ] Graphs
 - [ ] Dynamic Programming
@@ -631,6 +663,45 @@ Additional learning materials created:
 - Time and Space Complexity Analysis
 
 **Status:** Day 25 Completed ✅
+
+---
+
+## 📚 Day 26 – Binary Tree Advanced Problems
+
+**Folder:** `10-Trees-BST/02-Binary-Tree-Advanced/`
+
+**Problems completed:** 12
+
+**Problems solved:**
+1. Binary Tree Diameter
+2. Check Balanced Binary Tree
+3. Check Identical Trees
+4. Symmetric Binary Tree
+5. Boundary Traversal
+6. Vertical Order Traversal
+7. Top View of Binary Tree
+8. Bottom View of Binary Tree
+9. Right View of Binary Tree
+10. Left View of Binary Tree
+11. Root to Node Path
+12. Lowest Common Ancestor
+
+**Key concepts:**
+- Binary Tree Diameter
+- Height and Balanced Tree Checking
+- Identical and Symmetric Trees
+- Boundary Traversal
+- Vertical Order Traversal
+- Top View and Bottom View
+- Left View and Right View
+- Horizontal Distance
+- DFS and BFS
+- Root to Node Path
+- Recursion and Backtracking
+- Lowest Common Ancestor (LCA)
+- Time and Space Complexity Analysis
+
+**Status:** Day 26 Completed ✅
 
 ---
 
