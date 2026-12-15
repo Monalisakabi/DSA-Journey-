@@ -50,6 +50,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | **Day 25** | **Binary Tree Basics** | **Node Creation, Preorder, Inorder, Postorder, Level Order Traversal, Count Nodes, Sum of Nodes, Maximum, Minimum, Height, Count Leaf Nodes, Search in Binary Tree** |
 | **Day 26** | **Binary Tree Advanced Problems** | **Binary Tree Diameter, Balanced Binary Tree, Identical Trees, Symmetric Tree, Boundary Traversal, Vertical Order Traversal, Top View, Bottom View, Right View, Left View, Root to Node Path, Lowest Common Ancestor** |
 | **Day 27** | **Binary Search Tree (BST) Basics** | **BST Node Creation, Search, Insertion, Minimum, Maximum, Deletion, BST Validation, Floor, Ceil, Inorder Successor, Inorder Predecessor, Kth Smallest Element** |
+| **Day 28** | **Binary Search Tree Advanced Problems** | **Kth Largest Element, Recover BST, Two Sum in BST, Convert Sorted Array to BST, Balance BST, BST Iterator, Merge Two BSTs, Largest BST, Construct BST from Preorder, Greater Sum Tree, Trim BST, Range Sum of BST** |
 
 ---
 
@@ -123,19 +124,34 @@ DSA-Journey-/
 │   │   ├── LowestCommonAncestor.java
 │   │   └── README.md
 │   │
-│   └── 03-Binary-Search-Tree-Basics/
-│       ├── BSTNodeCreation.java
-│       ├── SearchInBST.java
-│       ├── InsertIntoBST.java
-│       ├── FindMinimumInBST.java
-│       ├── FindMaximumInBST.java
-│       ├── DeleteNodeInBST.java
-│       ├── ValidateBinarySearchTree.java
-│       ├── FindFloorInBST.java
-│       ├── FindCeilInBST.java
-│       ├── InorderSuccessorInBST.java
-│       ├── InorderPredecessorInBST.java
-│       ├── KthSmallestElementInBST.java
+│   ├── 03-Binary-Search-Tree-Basics/
+│   │   ├── BSTNodeCreation.java
+│   │   ├── SearchInBST.java
+│   │   ├── InsertIntoBST.java
+│   │   ├── FindMinimumInBST.java
+│   │   ├── FindMaximumInBST.java
+│   │   ├── DeleteNodeInBST.java
+│   │   ├── ValidateBinarySearchTree.java
+│   │   ├── FindFloorInBST.java
+│   │   ├── FindCeilInBST.java
+│   │   ├── InorderSuccessorInBST.java
+│   │   ├── InorderPredecessorInBST.java
+│   │   ├── KthSmallestElementInBST.java
+│   │   └── README.md
+│   │
+│   └── 04-Binary-Search-Tree-Advanced/
+│       ├── KthLargestElementInBST.java
+│       ├── RecoverBinarySearchTree.java
+│       ├── TwoSumInBST.java
+│       ├── ConvertSortedArrayToBST.java
+│       ├── BalanceBinarySearchTree.java
+│       ├── BSTIterator.java
+│       ├── MergeTwoBSTs.java
+│       ├── LargestBSTInBinaryTree.java
+│       ├── ConstructBSTFromPreorder.java
+│       ├── BSTToGreaterSumTree.java
+│       ├── TrimBST.java
+│       ├── RangeSumOfBST.java
 │       └── README.md
 │
 ├── 11-Heap-PriorityQueue/
@@ -313,6 +329,24 @@ DSA-Journey-/
 - BST Traversal
 - Time and Space Complexity Analysis
 
+### Advanced Binary Search Trees
+- Kth Largest Element in BST
+- Recover Binary Search Tree
+- Two Sum in BST
+- Convert Sorted Array to BST
+- Balance Binary Search Tree
+- BST Iterator
+- Merge Two BSTs
+- Largest BST in Binary Tree
+- Construct BST from Preorder
+- BST to Greater Sum Tree
+- Trim Binary Search Tree
+- Range Sum of BST
+- Reverse Inorder Traversal
+- BST Construction and Balancing
+- Inorder Traversal with Stack
+- Time and Space Complexity Analysis
+
 ### Other Practiced Concepts
 - Priority Queue and Min Heap
 - Merge K Sorted Lists
@@ -345,9 +379,9 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**27 Days of DSA Practice Completed! 🎯**
+**28 Days of DSA Practice Completed! 🎯**
 
-Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, Queue Basics, Queue Advanced Problems, Binary Tree Basics, Advanced Binary Tree Problems, and Binary Search Tree Basics.
+Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, Queue Basics, Queue Advanced Problems, Binary Tree Basics, Advanced Binary Tree Problems, Binary Search Tree Basics, and Advanced Binary Search Tree problems.
 
 - Day 18: Solved 12 Linked List Basics problems.
 - Day 19: Solved 12 Advanced Singly Linked List problems.
@@ -359,8 +393,9 @@ Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, M
 - Day 25: Solved 12 Binary Tree Basics problems.
 - Day 26: Solved 12 Binary Tree Advanced problems.
 - Day 27: Solved 12 Binary Search Tree Basics problems.
+- Day 28: Solved 12 Advanced Binary Search Tree problems.
 
-Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, monotonic stack patterns, queue operations, circular queue, deque, BFS, shortest path problems, binary tree creation, tree traversals, tree views, recursive tree operations, advanced binary tree algorithms, BST searching, insertion, deletion, validation, floor and ceil, inorder successor and predecessor, and Kth smallest element.
+Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, monotonic stack patterns, queue operations, circular queue, deque, BFS, shortest path problems, binary tree creation, tree traversals, tree views, recursive tree operations, advanced binary tree algorithms, BST searching, insertion, deletion, validation, floor and ceil, inorder successor and predecessor, Kth smallest and largest elements, BST recovery, balancing, BST iterator, merging BSTs, greater sum tree, trimming BST, and range sum queries.
 
 Currently strengthening problem-solving skills and preparing for more advanced DSA concepts.
 
@@ -402,6 +437,7 @@ Happy Coding! 🚀
 - [x] Binary Tree Basics
 - [x] Advanced Binary Trees
 - [x] Binary Search Trees (BST)
+- [x] Advanced Binary Search Trees
 - [ ] Graphs
 - [ ] Dynamic Programming
 
@@ -770,6 +806,44 @@ Additional learning materials created:
 - Time and Space Complexity Analysis
 
 **Status:** Day 27 Completed ✅
+
+---
+
+## 📚 Day 28 – Binary Search Tree Advanced Problems
+
+**Folder:** `10-Trees-BST/04-Binary-Search-Tree-Advanced/`
+
+**Problems completed:** 12
+
+**Problems solved:**
+1. Kth Largest Element in BST
+2. Recover Binary Search Tree
+3. Two Sum in BST
+4. Convert Sorted Array to BST
+5. Balance Binary Search Tree
+6. BST Iterator
+7. Merge Two BSTs
+8. Largest BST in Binary Tree
+9. Construct BST from Preorder
+10. BST to Greater Sum Tree
+11. Trim BST
+12. Range Sum of BST
+
+**Key concepts:**
+- Kth Largest Element Using Reverse Inorder Traversal
+- Recovering an Incorrect BST
+- Two Pointer Technique in BST
+- Balanced BST Construction
+- BST Iterator Using Stack
+- Merging Two BSTs
+- Largest BST Subtree
+- Constructing BST from Preorder Traversal
+- Greater Sum Tree
+- Trimming a Binary Search Tree
+- Range Sum Queries
+- Time and Space Complexity Analysis
+
+**Status:** Day 28 Completed ✅
 
 ---
 
