@@ -51,6 +51,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | **Day 26** | **Binary Tree Advanced Problems** | **Binary Tree Diameter, Balanced Binary Tree, Identical Trees, Symmetric Tree, Boundary Traversal, Vertical Order Traversal, Top View, Bottom View, Right View, Left View, Root to Node Path, Lowest Common Ancestor** |
 | **Day 27** | **Binary Search Tree (BST) Basics** | **BST Node Creation, Search, Insertion, Minimum, Maximum, Deletion, BST Validation, Floor, Ceil, Inorder Successor, Inorder Predecessor, Kth Smallest Element** |
 | **Day 28** | **Binary Search Tree Advanced Problems** | **Kth Largest Element, Recover BST, Two Sum in BST, Convert Sorted Array to BST, Balance BST, BST Iterator, Merge Two BSTs, Largest BST, Construct BST from Preorder, Greater Sum Tree, Trim BST, Range Sum of BST** |
+| **Day 29** | **Heap & Priority Queue Basics** | **Min Heap, Max Heap, Heap Insertion, Heap Deletion, Heapify, Build Heap, Kth Largest, Kth Smallest, Kth Largest in Stream, Heap Sort, Connect Ropes, Top K Frequent Elements** |
 
 ---
 
@@ -155,6 +156,21 @@ DSA-Journey-/
 │       └── README.md
 │
 ├── 11-Heap-PriorityQueue/
+│   └── 01-Heap-Basics/
+│       ├── MinHeapImplementation.java
+│       ├── MaxHeapImplementation.java
+│       ├── InsertIntoMinHeap.java
+│       ├── DeleteFromMinHeap.java
+│       ├── HeapifyArray.java
+│       ├── BuildHeap.java
+│       ├── KthLargestElementInArray.java
+│       ├── KthSmallestElementInArray.java
+│       ├── KthLargestElementInStream.java
+│       ├── SortArrayUsingHeap.java
+│       ├── ConnectRopesWithMinimumCost.java
+│       ├── TopKFrequentElements.java
+│       └── README.md
+│
 ├── 12-Greedy/
 ├── 13-Dynamic-Programming/
 ├── 14-Graphs/
@@ -347,6 +363,22 @@ DSA-Journey-/
 - Inorder Traversal with Stack
 - Time and Space Complexity Analysis
 
+### Heap & Priority Queue
+- Heap Data Structure
+- Min Heap and Max Heap
+- Heap Insertion and Deletion
+- Heapify Up and Heapify Down
+- Building a Heap
+- Java PriorityQueue
+- Kth Largest and Kth Smallest Elements
+- Kth Largest Element in a Stream
+- Heap Sort
+- Connect Ropes with Minimum Cost
+- Top K Frequent Elements
+- HashMap with Priority Queue
+- Greedy Applications of Heap
+- Time and Space Complexity Analysis
+
 ### Other Practiced Concepts
 - Priority Queue and Min Heap
 - Merge K Sorted Lists
@@ -379,9 +411,9 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**28 Days of DSA Practice Completed! 🎯**
+**29 Days of DSA Practice Completed! 🎯**
 
-Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, Queue Basics, Queue Advanced Problems, Binary Tree Basics, Advanced Binary Tree Problems, Binary Search Tree Basics, and Advanced Binary Search Tree problems.
+Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, Queue Basics, Queue Advanced Problems, Binary Tree Basics, Advanced Binary Tree Problems, Binary Search Tree Basics, Advanced Binary Search Tree problems, and Heap & Priority Queue Basics.
 
 - Day 18: Solved 12 Linked List Basics problems.
 - Day 19: Solved 12 Advanced Singly Linked List problems.
@@ -394,8 +426,9 @@ Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, M
 - Day 26: Solved 12 Binary Tree Advanced problems.
 - Day 27: Solved 12 Binary Search Tree Basics problems.
 - Day 28: Solved 12 Advanced Binary Search Tree problems.
+- Day 29: Solved 12 Heap & Priority Queue Basics problems.
 
-Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, monotonic stack patterns, queue operations, circular queue, deque, BFS, shortest path problems, binary tree creation, tree traversals, tree views, recursive tree operations, advanced binary tree algorithms, BST searching, insertion, deletion, validation, floor and ceil, inorder successor and predecessor, Kth smallest and largest elements, BST recovery, balancing, BST iterator, merging BSTs, greater sum tree, trimming BST, and range sum queries.
+Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, monotonic stack patterns, queue operations, circular queue, deque, BFS, shortest path problems, binary tree creation, tree traversals, tree views, recursive tree operations, advanced binary tree algorithms, BST searching, insertion, deletion, validation, floor and ceil, inorder successor and predecessor, Kth smallest and largest elements, BST recovery, balancing, BST iterator, merging BSTs, greater sum tree, trimming BST, range sum queries, Min Heap, Max Heap, heap insertion and deletion, heapify, building heaps, Kth largest and smallest elements, heap sort, and Top K Frequent Elements.
 
 Currently strengthening problem-solving skills and preparing for more advanced DSA concepts.
 
@@ -438,6 +471,7 @@ Happy Coding! 🚀
 - [x] Advanced Binary Trees
 - [x] Binary Search Trees (BST)
 - [x] Advanced Binary Search Trees
+- [x] Heap & Priority Queue Basics
 - [ ] Graphs
 - [ ] Dynamic Programming
 
@@ -844,6 +878,42 @@ Additional learning materials created:
 - Time and Space Complexity Analysis
 
 **Status:** Day 28 Completed ✅
+
+---
+
+## 📚 Day 29 – Heap & Priority Queue Basics
+
+**Folder:** `11-Heap-PriorityQueue/01-Heap-Basics/`
+
+**Problems completed:** 12
+
+**Problems solved:**
+1. Min Heap Implementation
+2. Max Heap Implementation
+3. Insert into Min Heap
+4. Delete from Min Heap
+5. Heapify Array
+6. Build Heap
+7. Kth Largest Element in Array
+8. Kth Smallest Element in Array
+9. Kth Largest Element in Stream
+10. Sort Array Using Heap
+11. Connect Ropes with Minimum Cost
+12. Top K Frequent Elements
+
+**Key concepts:**
+- Min Heap and Max Heap
+- Heap Insertion and Deletion
+- Heapify Up and Heapify Down
+- Building a Heap
+- Priority Queue
+- Kth Largest and Kth Smallest Elements
+- Heap Sort
+- Greedy Algorithms
+- HashMap and Min Heap
+- Time and Space Complexity Analysis
+
+**Status:** Day 29 Completed ✅
 
 ---
 
