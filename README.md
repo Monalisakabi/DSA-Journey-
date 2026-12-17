@@ -52,6 +52,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | **Day 27** | **Binary Search Tree (BST) Basics** | **BST Node Creation, Search, Insertion, Minimum, Maximum, Deletion, BST Validation, Floor, Ceil, Inorder Successor, Inorder Predecessor, Kth Smallest Element** |
 | **Day 28** | **Binary Search Tree Advanced Problems** | **Kth Largest Element, Recover BST, Two Sum in BST, Convert Sorted Array to BST, Balance BST, BST Iterator, Merge Two BSTs, Largest BST, Construct BST from Preorder, Greater Sum Tree, Trim BST, Range Sum of BST** |
 | **Day 29** | **Heap & Priority Queue Basics** | **Min Heap, Max Heap, Heap Insertion, Heap Deletion, Heapify, Build Heap, Kth Largest, Kth Smallest, Kth Largest in Stream, Heap Sort, Connect Ropes, Top K Frequent Elements** |
+| **Day 30** | **Heap & Priority Queue Advanced Problems** | **Merge K Sorted Arrays, Find Median From Data Stream, Kth Largest in Sorted Matrix, Smallest Range Covering K Lists, Reorganize String, Task Scheduler, Hand of Straights, Minimum Cost to Hire K Workers, IPO, K Pairs with Smallest Sums, Maximum Performance of a Team, Sliding Window Median** |
 
 ---
 
@@ -156,19 +157,34 @@ DSA-Journey-/
 │       └── README.md
 │
 ├── 11-Heap-PriorityQueue/
-│   └── 01-Heap-Basics/
-│       ├── MinHeapImplementation.java
-│       ├── MaxHeapImplementation.java
-│       ├── InsertIntoMinHeap.java
-│       ├── DeleteFromMinHeap.java
-│       ├── HeapifyArray.java
-│       ├── BuildHeap.java
-│       ├── KthLargestElementInArray.java
-│       ├── KthSmallestElementInArray.java
-│       ├── KthLargestElementInStream.java
-│       ├── SortArrayUsingHeap.java
-│       ├── ConnectRopesWithMinimumCost.java
-│       ├── TopKFrequentElements.java
+│   ├── 01-Heap-Basics/
+│   │   ├── MinHeapImplementation.java
+│   │   ├── MaxHeapImplementation.java
+│   │   ├── InsertIntoMinHeap.java
+│   │   ├── DeleteFromMinHeap.java
+│   │   ├── HeapifyArray.java
+│   │   ├── BuildHeap.java
+│   │   ├── KthLargestElementInArray.java
+│   │   ├── KthSmallestElementInArray.java
+│   │   ├── KthLargestElementInStream.java
+│   │   ├── SortArrayUsingHeap.java
+│   │   ├── ConnectRopesWithMinimumCost.java
+│   │   ├── TopKFrequentElements.java
+│   │   └── README.md
+│   │
+│   └── 02-Heap-Advanced/
+│       ├── MergeKSortedArrays.java
+│       ├── FindMedianFromDataStream.java
+│       ├── KthLargestElementInSortedMatrix.java
+│       ├── SmallestRangeCoveringElementsFromKLists.java
+│       ├── ReorganizeString.java
+│       ├── TaskScheduler.java
+│       ├── HandOfStraights.java
+│       ├── MinimumCostToHireKWorkers.java
+│       ├── IPO.java
+│       ├── FindKPairsWithSmallestSums.java
+│       ├── MaximumPerformanceOfATeam.java
+│       ├── SlidingWindowMedian.java
 │       └── README.md
 │
 ├── 12-Greedy/
@@ -375,8 +391,23 @@ DSA-Journey-/
 - Heap Sort
 - Connect Ropes with Minimum Cost
 - Top K Frequent Elements
+- Merge K Sorted Arrays
+- Find Median From Data Stream
+- Kth Largest Element in Sorted Matrix
+- Smallest Range Covering Elements from K Lists
+- Reorganize String
+- Task Scheduler
+- Hand of Straights
+- Minimum Cost to Hire K Workers
+- IPO Problem
+- K Pairs with Smallest Sums
+- Maximum Performance of a Team
+- Sliding Window Median
+- Two Heap Technique
+- Lazy Deletion
 - HashMap with Priority Queue
 - Greedy Applications of Heap
+- Sliding Window with Two Heaps
 - Time and Space Complexity Analysis
 
 ### Other Practiced Concepts
@@ -411,9 +442,9 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**29 Days of DSA Practice Completed! 🎯**
+**30 Days of DSA Practice Completed! 🎯**
 
-Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, Queue Basics, Queue Advanced Problems, Binary Tree Basics, Advanced Binary Tree Problems, Binary Search Tree Basics, Advanced Binary Search Tree problems, and Heap & Priority Queue Basics.
+Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, Queue Basics, Queue Advanced Problems, Binary Tree Basics, Advanced Binary Tree Problems, Binary Search Tree Basics, Advanced Binary Search Tree problems, Heap & Priority Queue Basics, and Advanced Heap & Priority Queue problems.
 
 - Day 18: Solved 12 Linked List Basics problems.
 - Day 19: Solved 12 Advanced Singly Linked List problems.
@@ -427,8 +458,9 @@ Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, M
 - Day 27: Solved 12 Binary Search Tree Basics problems.
 - Day 28: Solved 12 Advanced Binary Search Tree problems.
 - Day 29: Solved 12 Heap & Priority Queue Basics problems.
+- Day 30: Solved 12 Advanced Heap & Priority Queue problems.
 
-Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, monotonic stack patterns, queue operations, circular queue, deque, BFS, shortest path problems, binary tree creation, tree traversals, tree views, recursive tree operations, advanced binary tree algorithms, BST searching, insertion, deletion, validation, floor and ceil, inorder successor and predecessor, Kth smallest and largest elements, BST recovery, balancing, BST iterator, merging BSTs, greater sum tree, trimming BST, range sum queries, Min Heap, Max Heap, heap insertion and deletion, heapify, building heaps, Kth largest and smallest elements, heap sort, and Top K Frequent Elements.
+Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, monotonic stack patterns, queue operations, circular queue, deque, BFS, shortest path problems, binary tree creation, tree traversals, tree views, recursive tree operations, advanced binary tree algorithms, BST searching, insertion, deletion, validation, floor and ceil, inorder successor and predecessor, Kth smallest and largest elements, BST recovery, balancing, BST iterator, merging BSTs, greater sum tree, trimming BST, range sum queries, Min Heap, Max Heap, heap insertion and deletion, heapify, building heaps, Kth largest and smallest elements, heap sort, Top K Frequent Elements, merging K sorted arrays, median from data stream, Kth largest in sorted matrix, smallest range covering K lists, string reorganization, task scheduling, consecutive card grouping, minimum cost to hire workers, IPO, K pairs with smallest sums, maximum team performance, sliding window median, two heap technique, lazy deletion, and advanced greedy algorithms.
 
 Currently strengthening problem-solving skills and preparing for more advanced DSA concepts.
 
@@ -472,6 +504,7 @@ Happy Coding! 🚀
 - [x] Binary Search Trees (BST)
 - [x] Advanced Binary Search Trees
 - [x] Heap & Priority Queue Basics
+- [x] Advanced Heap & Priority Queue Problems
 - [ ] Graphs
 - [ ] Dynamic Programming
 
@@ -908,12 +941,55 @@ Additional learning materials created:
 - Building a Heap
 - Priority Queue
 - Kth Largest and Kth Smallest Elements
-- Heap Sort
-- Greedy Algorithms
+- Kth Largest Element in a Stream
+- Heap Sorting
+- Greedy Algorithms with Min Heap
 - HashMap and Min Heap
 - Time and Space Complexity Analysis
 
 **Status:** Day 29 Completed ✅
+
+---
+
+## 📚 Day 30 – Heap & Priority Queue Advanced Problems
+
+**Folder:** `11-Heap-PriorityQueue/02-Heap-Advanced/`
+
+**Problems completed:** 12
+
+**Problems solved:**
+1. Merge K Sorted Arrays
+2. Find Median From Data Stream
+3. Kth Largest Element in Sorted Matrix
+4. Smallest Range Covering Elements from K Lists
+5. Reorganize String
+6. Task Scheduler
+7. Hand of Straights
+8. Minimum Cost to Hire K Workers
+9. IPO
+10. Find K Pairs with Smallest Sums
+11. Maximum Performance of a Team
+12. Sliding Window Median
+
+**Key concepts:**
+- Advanced Min Heap and Max Heap
+- Priority Queue
+- Two Heap Technique
+- Kth Largest and Smallest Elements
+- Merge K Sorted Arrays
+- Median from Data Stream
+- Smallest Range Covering K Lists
+- HashMap with Priority Queue
+- TreeMap and Greedy Algorithms
+- Task Scheduling
+- Sorting with Heap
+- Sliding Window Median
+- Lazy Deletion
+- Time and Space Complexity Analysis
+
+**GitHub Progress:** 12 problem solutions and Day 30 documentation completed.
+
+**Status:** Day 30 Completed ✅
 
 ---
 
