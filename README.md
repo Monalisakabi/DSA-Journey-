@@ -43,16 +43,17 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | Day 18 | Linked List Basics | Traversal, Insertion, Deletion, Searching, Length, Reversal, Middle Element, Cycle Detection |
 | Day 19 | Advanced Singly Linked List | Remove Nth Node From End, Intersection, Cycle Operations, Palindrome, Add Two Numbers, Odd-Even List, Merge Sort, Merge Lists, Rotation, Flatten List, Swap Nodes in Pairs |
 | Day 20 | Advanced Linked List Interview Problems | Remove Duplicates, Reverse Linked List II, Reorder List, Partition List, Copy Random Pointer, Reverse K-Group, Merge K Lists, Split List, Delete Node, Zero Sum Nodes, Next Greater Node |
-| **Day 21** | **Stack Basics** | **Stack Using Array, Stack Using Linked List, Java Collections, Push, Pop, Peek, Empty Check, Full Check, Reverse Stack, Sort Stack, Balanced Parentheses, Infix to Postfix** |
-| **Day 22** | **Stack Advanced Problems** | **Next Greater Element, Next Smaller Element, Previous Greater Element, Previous Smaller Element, Stock Span, Daily Temperatures, Largest Rectangle in Histogram, Maximal Rectangle, Trapping Rain Water, Asteroid Collision, Sum of Subarray Minimums, Online Stock Span** |
-| **Day 23** | **Queue Basics** | **Queue Using Array, Queue Using Linked List, Java Collections, Enqueue, Dequeue, Peek, Empty Check, Full Check, Circular Queue, Deque, Reverse Queue, Generate Binary Numbers** |
-| **Day 24** | **Queue Advanced Problems** | **Stack Using Queue, Queue Using Stack, First Non-Repeating Character in a Stream, Sliding Window Maximum, Rotten Oranges, Number of Islands, Binary Tree Traversals, Minimum Knight Moves, Shortest Path in Binary Matrix, LRU Cache, Circular Deque** |
-| **Day 25** | **Binary Tree Basics** | **Node Creation, Preorder, Inorder, Postorder, Level Order Traversal, Count Nodes, Sum of Nodes, Maximum, Minimum, Height, Count Leaf Nodes, Search in Binary Tree** |
-| **Day 26** | **Binary Tree Advanced Problems** | **Binary Tree Diameter, Balanced Binary Tree, Identical Trees, Symmetric Tree, Boundary Traversal, Vertical Order Traversal, Top View, Bottom View, Right View, Left View, Root to Node Path, Lowest Common Ancestor** |
-| **Day 27** | **Binary Search Tree (BST) Basics** | **BST Node Creation, Search, Insertion, Minimum, Maximum, Deletion, BST Validation, Floor, Ceil, Inorder Successor, Inorder Predecessor, Kth Smallest Element** |
-| **Day 28** | **Binary Search Tree Advanced Problems** | **Kth Largest Element, Recover BST, Two Sum in BST, Convert Sorted Array to BST, Balance BST, BST Iterator, Merge Two BSTs, Largest BST, Construct BST from Preorder, Greater Sum Tree, Trim BST, Range Sum of BST** |
-| **Day 29** | **Heap & Priority Queue Basics** | **Min Heap, Max Heap, Heap Insertion, Heap Deletion, Heapify, Build Heap, Kth Largest, Kth Smallest, Kth Largest in Stream, Heap Sort, Connect Ropes, Top K Frequent Elements** |
-| **Day 30** | **Heap & Priority Queue Advanced Problems** | **Merge K Sorted Arrays, Find Median From Data Stream, Kth Largest in Sorted Matrix, Smallest Range Covering K Lists, Reorganize String, Task Scheduler, Hand of Straights, Minimum Cost to Hire K Workers, IPO, K Pairs with Smallest Sums, Maximum Performance of a Team, Sliding Window Median** |
+| Day 21 | Stack Basics | Stack Using Array, Stack Using Linked List, Java Collections, Push, Pop, Peek, Empty Check, Full Check, Reverse Stack, Sort Stack, Balanced Parentheses, Infix to Postfix |
+| Day 22 | Stack Advanced Problems | Next Greater Element, Next Smaller Element, Previous Greater Element, Previous Smaller Element, Stock Span, Daily Temperatures, Largest Rectangle in Histogram, Maximal Rectangle, Trapping Rain Water, Asteroid Collision, Sum of Subarray Minimums, Online Stock Span |
+| Day 23 | Queue Basics | Queue Using Array, Queue Using Linked List, Java Collections, Enqueue, Dequeue, Peek, Empty Check, Full Check, Circular Queue, Deque, Reverse Queue, Generate Binary Numbers |
+| Day 24 | Queue Advanced Problems | Stack Using Queue, Queue Using Stack, First Non-Repeating Character in a Stream, Sliding Window Maximum, Rotten Oranges, Number of Islands, Binary Tree Traversals, Minimum Knight Moves, Shortest Path in Binary Matrix, LRU Cache, Circular Deque |
+| Day 25 | Binary Tree Basics | Node Creation, Preorder, Inorder, Postorder, Level Order Traversal, Count Nodes, Sum of Nodes, Maximum, Minimum, Height, Count Leaf Nodes, Search in Binary Tree |
+| Day 26 | Binary Tree Advanced Problems | Binary Tree Diameter, Balanced Binary Tree, Identical Trees, Symmetric Tree, Boundary Traversal, Vertical Order Traversal, Top View, Bottom View, Right View, Left View, Root to Node Path, Lowest Common Ancestor |
+| Day 27 | Binary Search Tree (BST) Basics | BST Node Creation, Search, Insertion, Minimum, Maximum, Deletion, BST Validation, Floor, Ceil, Inorder Successor, Inorder Predecessor, Kth Smallest Element |
+| Day 28 | Binary Search Tree Advanced Problems | Kth Largest Element, Recover BST, Two Sum in BST, Convert Sorted Array to BST, Balance BST, BST Iterator, Merge Two BSTs, Largest BST, Construct BST from Preorder, Greater Sum Tree, Trim BST, Range Sum of BST |
+| Day 29 | Heap & Priority Queue Basics | Min Heap, Max Heap, Heap Insertion, Heap Deletion, Heapify, Build Heap, Kth Largest, Kth Smallest, Kth Largest in Stream, Heap Sort, Connect Ropes, Top K Frequent Elements |
+| Day 30 | Heap & Priority Queue Advanced Problems | Merge K Sorted Arrays, Find Median From Data Stream, Kth Largest in Sorted Matrix, Smallest Range Covering K Lists, Reorganize String, Task Scheduler, Hand of Straights, Minimum Cost to Hire K Workers, IPO, K Pairs with Smallest Sums, Maximum Performance of a Team, Sliding Window Median |
+| **Day 31** | **Greedy Algorithms Basics** | **Assign Cookies, Lemonade Change, N Meetings in One Room, Maximum Number of Activities, Jump Game, Jump Game II, Fractional Knapsack, Minimum Coins, Valid Parenthesis String, Job Sequencing, Candy Distribution, Non-overlapping Intervals** |
 
 ---
 
@@ -97,97 +98,30 @@ DSA-Journey-/
 │
 ├── 10-Trees-BST/
 │   ├── 01-Binary-Tree-Basics/
-│   │   ├── BinaryTreeNodeCreation.java
-│   │   ├── PreorderTraversal.java
-│   │   ├── InorderTraversal.java
-│   │   ├── PostorderTraversal.java
-│   │   ├── LevelOrderTraversal.java
-│   │   ├── CountNodes.java
-│   │   ├── SumOfNodes.java
-│   │   ├── FindMaximumInBinaryTree.java
-│   │   ├── FindMinimumInBinaryTree.java
-│   │   ├── HeightOfBinaryTree.java
-│   │   ├── CountLeafNodes.java
-│   │   ├── SearchInBinaryTree.java
-│   │   └── README.md
-│   │
 │   ├── 02-Binary-Tree-Advanced/
-│   │   ├── BinaryTreeDiameter.java
-│   │   ├── CheckBalancedBinaryTree.java
-│   │   ├── CheckIdenticalTrees.java
-│   │   ├── SymmetricBinaryTree.java
-│   │   ├── BoundaryTraversal.java
-│   │   ├── VerticalOrderTraversal.java
-│   │   ├── TopViewOfBinaryTree.java
-│   │   ├── BottomViewOfBinaryTree.java
-│   │   ├── RightViewOfBinaryTree.java
-│   │   ├── LeftViewOfBinaryTree.java
-│   │   ├── RootToNodePath.java
-│   │   ├── LowestCommonAncestor.java
-│   │   └── README.md
-│   │
 │   ├── 03-Binary-Search-Tree-Basics/
-│   │   ├── BSTNodeCreation.java
-│   │   ├── SearchInBST.java
-│   │   ├── InsertIntoBST.java
-│   │   ├── FindMinimumInBST.java
-│   │   ├── FindMaximumInBST.java
-│   │   ├── DeleteNodeInBST.java
-│   │   ├── ValidateBinarySearchTree.java
-│   │   ├── FindFloorInBST.java
-│   │   ├── FindCeilInBST.java
-│   │   ├── InorderSuccessorInBST.java
-│   │   ├── InorderPredecessorInBST.java
-│   │   ├── KthSmallestElementInBST.java
-│   │   └── README.md
-│   │
 │   └── 04-Binary-Search-Tree-Advanced/
-│       ├── KthLargestElementInBST.java
-│       ├── RecoverBinarySearchTree.java
-│       ├── TwoSumInBST.java
-│       ├── ConvertSortedArrayToBST.java
-│       ├── BalanceBinarySearchTree.java
-│       ├── BSTIterator.java
-│       ├── MergeTwoBSTs.java
-│       ├── LargestBSTInBinaryTree.java
-│       ├── ConstructBSTFromPreorder.java
-│       ├── BSTToGreaterSumTree.java
-│       ├── TrimBST.java
-│       ├── RangeSumOfBST.java
-│       └── README.md
 │
 ├── 11-Heap-PriorityQueue/
 │   ├── 01-Heap-Basics/
-│   │   ├── MinHeapImplementation.java
-│   │   ├── MaxHeapImplementation.java
-│   │   ├── InsertIntoMinHeap.java
-│   │   ├── DeleteFromMinHeap.java
-│   │   ├── HeapifyArray.java
-│   │   ├── BuildHeap.java
-│   │   ├── KthLargestElementInArray.java
-│   │   ├── KthSmallestElementInArray.java
-│   │   ├── KthLargestElementInStream.java
-│   │   ├── SortArrayUsingHeap.java
-│   │   ├── ConnectRopesWithMinimumCost.java
-│   │   ├── TopKFrequentElements.java
-│   │   └── README.md
-│   │
 │   └── 02-Heap-Advanced/
-│       ├── MergeKSortedArrays.java
-│       ├── FindMedianFromDataStream.java
-│       ├── KthLargestElementInSortedMatrix.java
-│       ├── SmallestRangeCoveringElementsFromKLists.java
-│       ├── ReorganizeString.java
-│       ├── TaskScheduler.java
-│       ├── HandOfStraights.java
-│       ├── MinimumCostToHireKWorkers.java
-│       ├── IPO.java
-│       ├── FindKPairsWithSmallestSums.java
-│       ├── MaximumPerformanceOfATeam.java
-│       ├── SlidingWindowMedian.java
-│       └── README.md
 │
 ├── 12-Greedy/
+│   └── 01-Greedy-Basics/
+│       ├── AssignCookies.java
+│       ├── LemonadeChange.java
+│       ├── NMeetingsInOneRoom.java
+│       ├── MaximumNumberOfActivities.java
+│       ├── JumpGame.java
+│       ├── JumpGameII.java
+│       ├── FractionalKnapsack.java
+│       ├── MinimumCoins.java
+│       ├── ValidParenthesisString.java
+│       ├── JobSequencingProblem.java
+│       ├── CandyDistribution.java
+│       ├── NonOverlappingIntervals.java
+│       └── README.md
+│
 ├── 13-Dynamic-Programming/
 ├── 14-Graphs/
 ├── 15-Bit-Manipulation/
@@ -410,6 +344,27 @@ DSA-Journey-/
 - Sliding Window with Two Heaps
 - Time and Space Complexity Analysis
 
+### Greedy Algorithms
+- Introduction to Greedy Algorithms
+- Greedy Strategy
+- Local Optimal Choices
+- Sorting-Based Greedy Approach
+- Assign Cookies
+- Lemonade Change
+- Activity Selection
+- Meeting Scheduling
+- Jump Game
+- Jump Game II
+- Fractional Knapsack
+- Minimum Coins
+- Valid Parenthesis String
+- Job Sequencing
+- Candy Distribution
+- Non-overlapping Intervals
+- Interval Scheduling
+- Two-Pass Greedy
+- Time and Space Complexity Analysis
+
 ### Other Practiced Concepts
 - Priority Queue and Min Heap
 - Merge K Sorted Lists
@@ -442,9 +397,9 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**30 Days of DSA Practice Completed! 🎯**
+**31 Days of DSA Practice Completed! 🎯**
 
-Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, Queue Basics, Queue Advanced Problems, Binary Tree Basics, Advanced Binary Tree Problems, Binary Search Tree Basics, Advanced Binary Search Tree problems, Heap & Priority Queue Basics, and Advanced Heap & Priority Queue problems.
+Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, Queue Basics, Queue Advanced Problems, Binary Tree Basics, Advanced Binary Tree Problems, Binary Search Tree Basics, Advanced Binary Search Tree problems, Heap & Priority Queue Basics, Advanced Heap & Priority Queue problems, and Greedy Algorithms Basics.
 
 - Day 18: Solved 12 Linked List Basics problems.
 - Day 19: Solved 12 Advanced Singly Linked List problems.
@@ -459,8 +414,9 @@ Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, M
 - Day 28: Solved 12 Advanced Binary Search Tree problems.
 - Day 29: Solved 12 Heap & Priority Queue Basics problems.
 - Day 30: Solved 12 Advanced Heap & Priority Queue problems.
+- Day 31: Solved 12 Greedy Algorithms Basics problems.
 
-Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, monotonic stack patterns, queue operations, circular queue, deque, BFS, shortest path problems, binary tree creation, tree traversals, tree views, recursive tree operations, advanced binary tree algorithms, BST searching, insertion, deletion, validation, floor and ceil, inorder successor and predecessor, Kth smallest and largest elements, BST recovery, balancing, BST iterator, merging BSTs, greater sum tree, trimming BST, range sum queries, Min Heap, Max Heap, heap insertion and deletion, heapify, building heaps, Kth largest and smallest elements, heap sort, Top K Frequent Elements, merging K sorted arrays, median from data stream, Kth largest in sorted matrix, smallest range covering K lists, string reorganization, task scheduling, consecutive card grouping, minimum cost to hire workers, IPO, K pairs with smallest sums, maximum team performance, sliding window median, two heap technique, lazy deletion, and advanced greedy algorithms.
+Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, monotonic stack patterns, queue operations, circular queue, deque, BFS, shortest path problems, binary tree creation, tree traversals, tree views, recursive tree operations, advanced binary tree algorithms, BST searching, insertion, deletion, validation, floor and ceil, inorder successor and predecessor, Kth smallest and largest elements, BST recovery, balancing, BST iterator, merging BSTs, greater sum tree, trimming BST, range sum queries, Min Heap, Max Heap, heap insertion and deletion, heapify, building heaps, Kth largest and smallest elements, heap sort, Top K Frequent Elements, merging K sorted arrays, median from data stream, Kth largest in sorted matrix, smallest range covering K lists, string reorganization, task scheduling, consecutive card grouping, minimum cost to hire workers, IPO, K pairs with smallest sums, maximum team performance, sliding window median, two heap technique, lazy deletion, Greedy Algorithms, activity selection, meeting scheduling, Jump Game, Fractional Knapsack, Job Sequencing, Candy Distribution, interval scheduling, and greedy optimization techniques.
 
 Currently strengthening problem-solving skills and preparing for more advanced DSA concepts.
 
@@ -505,6 +461,8 @@ Happy Coding! 🚀
 - [x] Advanced Binary Search Trees
 - [x] Heap & Priority Queue Basics
 - [x] Advanced Heap & Priority Queue Problems
+- [x] Greedy Algorithms Basics
+- [ ] Advanced Greedy Algorithms
 - [ ] Graphs
 - [ ] Dynamic Programming
 
@@ -990,6 +948,50 @@ Additional learning materials created:
 **GitHub Progress:** 12 problem solutions and Day 30 documentation completed.
 
 **Status:** Day 30 Completed ✅
+
+---
+
+## 📚 Day 31 – Greedy Algorithms Basics
+
+**Folder:** `12-Greedy/01-Greedy-Basics/`
+
+**Problems completed:** 12
+
+**Problems solved:**
+1. Assign Cookies
+2. Lemonade Change
+3. N Meetings in One Room
+4. Maximum Number of Activities
+5. Jump Game
+6. Jump Game II
+7. Fractional Knapsack
+8. Minimum Coins
+9. Valid Parenthesis String
+10. Job Sequencing Problem
+11. Candy Distribution
+12. Non-overlapping Intervals
+
+**Key concepts:**
+- Introduction to Greedy Algorithms
+- Greedy Strategy
+- Sorting-Based Greedy Approach
+- Assigning Resources Using Greedy
+- Lemonade Change
+- Activity Selection
+- Meeting Scheduling
+- Jump Game and Jump Game II
+- Fractional Knapsack
+- Minimum Coins
+- Valid Parenthesis String
+- Job Sequencing
+- Candy Distribution
+- Interval Scheduling
+- Two-Pass Greedy
+- Time and Space Complexity Analysis
+
+**GitHub Progress:** 12 problem solutions and Day 31 documentation completed.
+
+**Status:** Day 31 Completed ✅
 
 ---
 
