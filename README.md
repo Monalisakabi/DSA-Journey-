@@ -53,7 +53,8 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | Day 28 | Binary Search Tree Advanced Problems | Kth Largest Element, Recover BST, Two Sum in BST, Convert Sorted Array to BST, Balance BST, BST Iterator, Merge Two BSTs, Largest BST, Construct BST from Preorder, Greater Sum Tree, Trim BST, Range Sum of BST |
 | Day 29 | Heap & Priority Queue Basics | Min Heap, Max Heap, Heap Insertion, Heap Deletion, Heapify, Build Heap, Kth Largest, Kth Smallest, Kth Largest in Stream, Heap Sort, Connect Ropes, Top K Frequent Elements |
 | Day 30 | Heap & Priority Queue Advanced Problems | Merge K Sorted Arrays, Find Median From Data Stream, Kth Largest in Sorted Matrix, Smallest Range Covering K Lists, Reorganize String, Task Scheduler, Hand of Straights, Minimum Cost to Hire K Workers, IPO, K Pairs with Smallest Sums, Maximum Performance of a Team, Sliding Window Median |
-| **Day 31** | **Greedy Algorithms Basics** | **Assign Cookies, Lemonade Change, N Meetings in One Room, Maximum Number of Activities, Jump Game, Jump Game II, Fractional Knapsack, Minimum Coins, Valid Parenthesis String, Job Sequencing, Candy Distribution, Non-overlapping Intervals** |
+| Day 31 | Greedy Algorithms Basics | Assign Cookies, Lemonade Change, N Meetings in One Room, Maximum Number of Activities, Jump Game, Jump Game II, Fractional Knapsack, Minimum Coins, Valid Parenthesis String, Job Sequencing, Candy Distribution, Non-overlapping Intervals |
+| **Day 32** | **Advanced Greedy Algorithms** | **Minimum Platforms, Gas Station, Partition Labels, Remove K Digits, Minimum Number of Arrows, Queue Reconstruction by Height, Huffman Coding, Minimum Cost to Cut Boards, Maximum Units on a Truck, Boats to Save People, Minimum Refueling Stops, Job Scheduling with Deadlines** |
 
 ---
 
@@ -107,19 +108,34 @@ DSA-Journey-/
 │   └── 02-Heap-Advanced/
 │
 ├── 12-Greedy/
-│   └── 01-Greedy-Basics/
-│       ├── AssignCookies.java
-│       ├── LemonadeChange.java
-│       ├── NMeetingsInOneRoom.java
-│       ├── MaximumNumberOfActivities.java
-│       ├── JumpGame.java
-│       ├── JumpGameII.java
-│       ├── FractionalKnapsack.java
-│       ├── MinimumCoins.java
-│       ├── ValidParenthesisString.java
-│       ├── JobSequencingProblem.java
-│       ├── CandyDistribution.java
-│       ├── NonOverlappingIntervals.java
+│   ├── 01-Greedy-Basics/
+│   │   ├── AssignCookies.java
+│   │   ├── LemonadeChange.java
+│   │   ├── NMeetingsInOneRoom.java
+│   │   ├── MaximumNumberOfActivities.java
+│   │   ├── JumpGame.java
+│   │   ├── JumpGameII.java
+│   │   ├── FractionalKnapsack.java
+│   │   ├── MinimumCoins.java
+│   │   ├── ValidParenthesisString.java
+│   │   ├── JobSequencingProblem.java
+│   │   ├── CandyDistribution.java
+│   │   ├── NonOverlappingIntervals.java
+│   │   └── README.md
+│   │
+│   └── 02-Greedy-Advanced/
+│       ├── MinimumPlatforms.java
+│       ├── GasStation.java
+│       ├── PartitionLabels.java
+│       ├── RemoveKDigits.java
+│       ├── MinimumNumberOfArrows.java
+│       ├── QueueReconstructionByHeight.java
+│       ├── HuffmanCoding.java
+│       ├── MinimumCostToCutBoards.java
+│       ├── MaximumUnitsOnATruck.java
+│       ├── BoatsToSavePeople.java
+│       ├── MinimumRefuelingStops.java
+│       ├── JobSchedulingWithDeadlines.java
 │       └── README.md
 │
 ├── 13-Dynamic-Programming/
@@ -363,6 +379,22 @@ DSA-Journey-/
 - Non-overlapping Intervals
 - Interval Scheduling
 - Two-Pass Greedy
+- Minimum Platforms
+- Gas Station Problem
+- Partition Labels
+- Remove K Digits
+- Minimum Number of Arrows to Burst Balloons
+- Queue Reconstruction by Height
+- Huffman Coding
+- Minimum Cost to Cut Boards
+- Maximum Units on a Truck
+- Boats to Save People
+- Minimum Refueling Stops
+- Job Scheduling with Deadlines
+- Monotonic Stack
+- Priority Queue and Max Heap
+- Advanced Interval Scheduling
+- Greedy Optimization Techniques
 - Time and Space Complexity Analysis
 
 ### Other Practiced Concepts
@@ -397,9 +429,9 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**31 Days of DSA Practice Completed! 🎯**
+**32 Days of DSA Practice Completed! 🎯**
 
-Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, Queue Basics, Queue Advanced Problems, Binary Tree Basics, Advanced Binary Tree Problems, Binary Search Tree Basics, Advanced Binary Search Tree problems, Heap & Priority Queue Basics, Advanced Heap & Priority Queue problems, and Greedy Algorithms Basics.
+Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, Queue Basics, Queue Advanced Problems, Binary Tree Basics, Advanced Binary Tree Problems, Binary Search Tree Basics, Advanced Binary Search Tree problems, Heap & Priority Queue Basics, Advanced Heap & Priority Queue problems, Greedy Algorithms Basics, and Advanced Greedy Algorithms.
 
 - Day 18: Solved 12 Linked List Basics problems.
 - Day 19: Solved 12 Advanced Singly Linked List problems.
@@ -415,8 +447,9 @@ Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, M
 - Day 29: Solved 12 Heap & Priority Queue Basics problems.
 - Day 30: Solved 12 Advanced Heap & Priority Queue problems.
 - Day 31: Solved 12 Greedy Algorithms Basics problems.
+- Day 32: Solved 12 Advanced Greedy Algorithms problems.
 
-Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, monotonic stack patterns, queue operations, circular queue, deque, BFS, shortest path problems, binary tree creation, tree traversals, tree views, recursive tree operations, advanced binary tree algorithms, BST searching, insertion, deletion, validation, floor and ceil, inorder successor and predecessor, Kth smallest and largest elements, BST recovery, balancing, BST iterator, merging BSTs, greater sum tree, trimming BST, range sum queries, Min Heap, Max Heap, heap insertion and deletion, heapify, building heaps, Kth largest and smallest elements, heap sort, Top K Frequent Elements, merging K sorted arrays, median from data stream, Kth largest in sorted matrix, smallest range covering K lists, string reorganization, task scheduling, consecutive card grouping, minimum cost to hire workers, IPO, K pairs with smallest sums, maximum team performance, sliding window median, two heap technique, lazy deletion, Greedy Algorithms, activity selection, meeting scheduling, Jump Game, Fractional Knapsack, Job Sequencing, Candy Distribution, interval scheduling, and greedy optimization techniques.
+Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, monotonic stack patterns, queue operations, circular queue, deque, BFS, shortest path problems, binary tree creation, tree traversals, tree views, recursive tree operations, advanced binary tree algorithms, BST searching, insertion, deletion, validation, floor and ceil, inorder successor and predecessor, Kth smallest and largest elements, BST recovery, balancing, BST iterator, merging BSTs, greater sum tree, trimming BST, range sum queries, Min Heap, Max Heap, heap insertion and deletion, heapify, building heaps, Kth largest and smallest elements, heap sort, Top K Frequent Elements, merging K sorted arrays, median from data stream, Kth largest in sorted matrix, smallest range covering K lists, string reorganization, task scheduling, consecutive card grouping, minimum cost to hire workers, IPO, K pairs with smallest sums, maximum team performance, sliding window median, two heap technique, lazy deletion, Greedy Algorithms, activity selection, meeting scheduling, Jump Game, Fractional Knapsack, Job Sequencing, Candy Distribution, interval scheduling, Minimum Platforms, Gas Station, Partition Labels, Remove K Digits, Queue Reconstruction by Height, Huffman Coding, Minimum Cost to Cut Boards, Maximum Units on a Truck, Boats to Save People, Minimum Refueling Stops, Job Scheduling with Deadlines, and greedy optimization techniques.
 
 Currently strengthening problem-solving skills and preparing for more advanced DSA concepts.
 
@@ -462,7 +495,7 @@ Happy Coding! 🚀
 - [x] Heap & Priority Queue Basics
 - [x] Advanced Heap & Priority Queue Problems
 - [x] Greedy Algorithms Basics
-- [ ] Advanced Greedy Algorithms
+- [x] Advanced Greedy Algorithms
 - [ ] Graphs
 - [ ] Dynamic Programming
 
@@ -992,6 +1025,46 @@ Additional learning materials created:
 **GitHub Progress:** 12 problem solutions and Day 31 documentation completed.
 
 **Status:** Day 31 Completed ✅
+
+---
+
+## 📚 Day 32 – Advanced Greedy Algorithms
+
+**Folder:** `12-Greedy/02-Greedy-Advanced/`
+
+**Problems completed:** 12
+
+**Problems solved:**
+1. Minimum Platforms
+2. Gas Station
+3. Partition Labels
+4. Remove K Digits
+5. Minimum Number of Arrows to Burst Balloons
+6. Queue Reconstruction by Height
+7. Huffman Coding
+8. Minimum Cost to Cut Boards
+9. Maximum Units on a Truck
+10. Boats to Save People
+11. Minimum Refueling Stops
+12. Job Scheduling with Deadlines
+
+**Key concepts:**
+- Advanced Greedy Algorithms
+- Sorting-Based Greedy Approach
+- Two Pointer Technique
+- Interval Scheduling
+- Gas Station Problem
+- Monotonic Stack
+- Priority Queue and Max Heap
+- Huffman Coding
+- Job Scheduling
+- Refueling Optimization
+- Minimum Cost Optimization
+- Time and Space Complexity Analysis
+
+**GitHub Progress:** 12 problem solutions and Day 32 documentation completed.
+
+**Status:** Day 32 Completed ✅
 
 ---
 
