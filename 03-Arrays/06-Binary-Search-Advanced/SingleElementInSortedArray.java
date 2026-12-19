@@ -18,7 +18,7 @@ public class SingleElementInSortedArray {
                 high = mid;
             }
         }
-
+        
         return arr[low];
     }
 
