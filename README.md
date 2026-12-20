@@ -55,6 +55,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 | Day 30 | Heap & Priority Queue Advanced Problems | Merge K Sorted Arrays, Find Median From Data Stream, Kth Largest in Sorted Matrix, Smallest Range Covering K Lists, Reorganize String, Task Scheduler, Hand of Straights, Minimum Cost to Hire K Workers, IPO, K Pairs with Smallest Sums, Maximum Performance of a Team, Sliding Window Median |
 | Day 31 | Greedy Algorithms Basics | Assign Cookies, Lemonade Change, N Meetings in One Room, Maximum Number of Activities, Jump Game, Jump Game II, Fractional Knapsack, Minimum Coins, Valid Parenthesis String, Job Sequencing, Candy Distribution, Non-overlapping Intervals |
 | **Day 32** | **Advanced Greedy Algorithms** | **Minimum Platforms, Gas Station, Partition Labels, Remove K Digits, Minimum Number of Arrows, Queue Reconstruction by Height, Huffman Coding, Minimum Cost to Cut Boards, Maximum Units on a Truck, Boats to Save People, Minimum Refueling Stops, Job Scheduling with Deadlines** |
+| **Day 33** | **Graph Algorithms Basics** | **Graph Representation, BFS, DFS, Number of Provinces, Flood Fill, Cycle Detection in Undirected and Directed Graphs, Topological Sort, Course Schedule, Bipartite Graph, Shortest Path in Unweighted Graph, Connected Components** |
 
 ---
 
@@ -139,7 +140,23 @@ DSA-Journey-/
 │       └── README.md
 │
 ├── 13-Dynamic-Programming/
+│
 ├── 14-Graphs/
+│   └── 01-Graph-Basics/
+│       ├── GraphRepresentation.java
+│       ├── BreadthFirstSearch.java
+│       ├── DepthFirstSearch.java
+│       ├── NumberOfProvinces.java
+│       ├── FloodFill.java
+│       ├── DetectCycleInUndirectedGraph.java
+│       ├── DetectCycleInDirectedGraph.java
+│       ├── TopologicalSort.java
+│       ├── CourseSchedule.java
+│       ├── BipartiteGraph.java
+│       ├── ShortestPathInUnweightedGraph.java
+│       ├── ConnectedComponents.java
+│       └── README.md
+│
 ├── 15-Bit-Manipulation/
 │
 ├── 16-Two-Pointers-Sliding-Window/
@@ -397,6 +414,30 @@ DSA-Journey-/
 - Greedy Optimization Techniques
 - Time and Space Complexity Analysis
 
+### Graph Algorithms
+- Graph Data Structure
+- Vertices and Edges
+- Adjacency Matrix
+- Adjacency List
+- Breadth First Search (BFS)
+- Depth First Search (DFS)
+- Graph Traversal
+- Number of Provinces
+- Flood Fill Algorithm
+- Cycle Detection in Undirected Graph
+- Cycle Detection in Directed Graph
+- Parent Tracking
+- Recursion Stack
+- Topological Sorting
+- Kahn's Algorithm
+- Course Schedule
+- Indegree Calculation
+- Bipartite Graph
+- Graph Coloring
+- Shortest Path in Unweighted Graph
+- Connected Components
+- Time and Space Complexity Analysis
+
 ### Other Practiced Concepts
 - Priority Queue and Min Heap
 - Merge K Sorted Lists
@@ -429,9 +470,9 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**32 Days of DSA Practice Completed! 🎯**
+**33 Days of DSA Practice Completed! 🎯**
 
-Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, Queue Basics, Queue Advanced Problems, Binary Tree Basics, Advanced Binary Tree Problems, Binary Search Tree Basics, Advanced Binary Search Tree problems, Heap & Priority Queue Basics, Advanced Heap & Priority Queue problems, Greedy Algorithms Basics, and Advanced Greedy Algorithms.
+Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, Queue Basics, Queue Advanced Problems, Binary Tree Basics, Advanced Binary Tree Problems, Binary Search Tree Basics, Advanced Binary Search Tree problems, Heap & Priority Queue Basics, Advanced Heap & Priority Queue problems, Greedy Algorithms Basics, Advanced Greedy Algorithms, and Graph Algorithms Basics.
 
 - Day 18: Solved 12 Linked List Basics problems.
 - Day 19: Solved 12 Advanced Singly Linked List problems.
@@ -448,8 +489,9 @@ Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, M
 - Day 30: Solved 12 Advanced Heap & Priority Queue problems.
 - Day 31: Solved 12 Greedy Algorithms Basics problems.
 - Day 32: Solved 12 Advanced Greedy Algorithms problems.
+- Day 33: Solved 12 Graph Algorithms Basics problems.
 
-Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, monotonic stack patterns, queue operations, circular queue, deque, BFS, shortest path problems, binary tree creation, tree traversals, tree views, recursive tree operations, advanced binary tree algorithms, BST searching, insertion, deletion, validation, floor and ceil, inorder successor and predecessor, Kth smallest and largest elements, BST recovery, balancing, BST iterator, merging BSTs, greater sum tree, trimming BST, range sum queries, Min Heap, Max Heap, heap insertion and deletion, heapify, building heaps, Kth largest and smallest elements, heap sort, Top K Frequent Elements, merging K sorted arrays, median from data stream, Kth largest in sorted matrix, smallest range covering K lists, string reorganization, task scheduling, consecutive card grouping, minimum cost to hire workers, IPO, K pairs with smallest sums, maximum team performance, sliding window median, two heap technique, lazy deletion, Greedy Algorithms, activity selection, meeting scheduling, Jump Game, Fractional Knapsack, Job Sequencing, Candy Distribution, interval scheduling, Minimum Platforms, Gas Station, Partition Labels, Remove K Digits, Queue Reconstruction by Height, Huffman Coding, Minimum Cost to Cut Boards, Maximum Units on a Truck, Boats to Save People, Minimum Refueling Stops, Job Scheduling with Deadlines, and greedy optimization techniques.
+Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, monotonic stack patterns, queue operations, circular queue, deque, BFS, shortest path problems, binary tree creation, tree traversals, tree views, recursive tree operations, advanced binary tree algorithms, BST searching, insertion, deletion, validation, floor and ceil, inorder successor and predecessor, Kth smallest and largest elements, BST recovery, balancing, BST iterator, merging BSTs, greater sum tree, trimming BST, range sum queries, Min Heap, Max Heap, heap insertion and deletion, heapify, building heaps, Kth largest and smallest elements, heap sort, Top K Frequent Elements, merging K sorted arrays, median from data stream, Kth largest in sorted matrix, smallest range covering K lists, string reorganization, task scheduling, consecutive card grouping, minimum cost to hire workers, IPO, K pairs with smallest sums, maximum team performance, sliding window median, two heap technique, lazy deletion, Greedy Algorithms, activity selection, meeting scheduling, Jump Game, Fractional Knapsack, Job Sequencing, Candy Distribution, interval scheduling, Minimum Platforms, Gas Station, Partition Labels, Remove K Digits, Queue Reconstruction by Height, Huffman Coding, Minimum Cost to Cut Boards, Maximum Units on a Truck, Boats to Save People, Minimum Refueling Stops, Job Scheduling with Deadlines, graph representation, adjacency matrix, adjacency list, BFS, DFS, number of provinces, flood fill, cycle detection in directed and undirected graphs, topological sorting, Kahn's algorithm, course scheduling, indegree calculation, bipartite graph, graph coloring, shortest path in unweighted graphs, connected components, and graph traversal techniques.
 
 Currently strengthening problem-solving skills and preparing for more advanced DSA concepts.
 
@@ -496,7 +538,8 @@ Happy Coding! 🚀
 - [x] Advanced Heap & Priority Queue Problems
 - [x] Greedy Algorithms Basics
 - [x] Advanced Greedy Algorithms
-- [ ] Graphs
+- [x] Graph Algorithms Basics
+- [ ] Advanced Graph Algorithms
 - [ ] Dynamic Programming
 
 ---
@@ -1065,6 +1108,49 @@ Additional learning materials created:
 **GitHub Progress:** 12 problem solutions and Day 32 documentation completed.
 
 **Status:** Day 32 Completed ✅
+
+---
+
+## 📚 Day 33 – Graph Algorithms Basics
+
+**Folder:** `14-Graphs/01-Graph-Basics/`
+
+**Problems completed:** 12
+
+**Problems solved:**
+1. Graph Representation
+2. Breadth First Search (BFS)
+3. Depth First Search (DFS)
+4. Number of Provinces
+5. Flood Fill
+6. Detect Cycle in Undirected Graph
+7. Detect Cycle in Directed Graph
+8. Topological Sort
+9. Course Schedule
+10. Bipartite Graph
+11. Shortest Path in Unweighted Graph
+12. Connected Components
+
+**Key concepts:**
+- Graph Data Structure
+- Vertices and Edges
+- Adjacency Matrix and Adjacency List
+- Breadth First Search (BFS)
+- Depth First Search (DFS)
+- Graph Traversal
+- Number of Provinces and Connected Components
+- Flood Fill Algorithm
+- Cycle Detection in Undirected Graph using Parent Tracking
+- Cycle Detection in Directed Graph using Recursion Stack
+- Topological Sorting using Kahn's Algorithm
+- Course Schedule and Indegree Calculation
+- Bipartite Graph and Graph Coloring
+- Shortest Path in Unweighted Graph
+- Time and Space Complexity Analysis
+
+**GitHub Progress:** 12 problem solutions and Day 33 documentation completed.
+
+**Status:** Day 33 Completed ✅
 
 ---
 
