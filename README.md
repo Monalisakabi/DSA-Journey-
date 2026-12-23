@@ -48,6 +48,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
   Day 33	Graph Algorithms Basics	Graph Representation, BFS, DFS, Number of Provinces, Flood Fill, Cycle Detection in Undirected and Directed Graphs, Topological Sort, Course Schedule, Bipartite Graph, Shortest Path in Unweighted Graph, Connected Components
   Day 34	Advanced Graph Algorithms	Dijkstra's Algorithm, Bellman-Ford, Floyd-Warshall, Shortest Path in DAG, Prim's Algorithm, Kruskal's Algorithm, Disjoint Set Union, Cycle Detection using DSU, Network Connectivity, Cheapest Flights Within K Stops, Network Delay Time, Word Ladder
   Day 35	Dynamic Programming Basics	Fibonacci Number, Climbing Stairs, Frog Jump, Frog Jump with K Distance, Maximum Sum of Non-Adjacent Elements, House Robber, Ninja Training, Grid Unique Paths, Unique Paths with Obstacles, Minimum Path Sum, Triangle Minimum Path Sum, Minimum Falling Path Sum
+  Day 36	Dynamic Programming Advanced	Subset Sum Equals Target, Partition Equal Subset Sum, Minimum Subset Sum Difference, Count Subsets With Sum K, Count Partitions With Given Difference, 0/1 Knapsack, Target Sum, Coin Change, Coin Change II, Longest Common Subsequence, Longest Palindromic Subsequence, Edit Distance
   📂 Repository Structure
   DSA-Journey-/
   │
@@ -113,7 +114,7 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
   │   │
   │   └── 02-Greedy-Advanced/
   │       ├── MinimumPlatforms.java
-│       ├── GasStation.java
+  │       ├── GasStation.java
 │       ├── PartitionLabels.java
 │       ├── RemoveKDigits.java
 │       ├── MinimumNumberOfArrows.java
@@ -160,19 +161,34 @@ I am solving DSA problems step-by-step, focusing on understanding concepts, writ
 │       └── README.md
 │
 ├── 15-Dynamic-Programming/
-│   └── 01-DP-Basics/
-│       ├── FibonacciNumber.java
-│       ├── ClimbingStairs.java
-│       ├── FrogJump.java
-│       ├── FrogJumpWithKDistance.java
-│       ├── MaximumSumOfNonAdjacentElements.java
-│       ├── HouseRobber.java
-│       ├── NinjaTraining.java
-│       ├── GridUniquePaths.java
-│       ├── UniquePathsWithObstacles.java
-│       ├── MinimumPathSum.java
-│       ├── TriangleMinimumPathSum.java
-│       ├── MinimumFallingPathSum.java
+│   ├── 01-DP-Basics/
+│   │   ├── FibonacciNumber.java
+│   │   ├── ClimbingStairs.java
+│   │   ├── FrogJump.java
+│   │   ├── FrogJumpWithKDistance.java
+│   │   ├── MaximumSumOfNonAdjacentElements.java
+│   │   ├── HouseRobber.java
+│   │   ├── NinjaTraining.java
+│   │   ├── GridUniquePaths.java
+│   │   ├── UniquePathsWithObstacles.java
+│   │   ├── MinimumPathSum.java
+│   │   ├── TriangleMinimumPathSum.java
+│   │   ├── MinimumFallingPathSum.java
+│   │   └── README.md
+│   │
+│   └── 02-DP-Advanced/
+│       ├── SubsetSumEqualsTarget.java
+│       ├── PartitionEqualSubsetSum.java
+│       ├── MinimumSubsetSumDifference.java
+│       ├── CountSubsetsWithSumK.java
+│       ├── CountPartitionsWithGivenDifference.java
+│       ├── Knapsack01.java
+│       ├── TargetSum.java
+│       ├── CoinChange.java
+│       ├── CoinChangeII.java
+│       ├── LongestCommonSubsequence.java
+│       ├── LongestPalindromicSubsequence.java
+│       ├── EditDistance.java
 │       └── README.md
 │
 ├── 15-Bit-Manipulation/
@@ -478,6 +494,18 @@ Java Fundamentals
 - One-Dimensional Dynamic Programming
 - Two-Dimensional Dynamic Programming
 - Grid-Based Dynamic Programming
+- Subset Sum and Partition DP
+- Count Subsets With a Given Sum
+- Count Partitions With a Given Difference
+- 0/1 Knapsack
+- Target Sum Transformation
+- Unbounded Knapsack
+- Coin Change – Minimum Coins
+- Coin Change II – Count Combinations
+- Longest Common Subsequence (LCS)
+- Longest Palindromic Subsequence (LPS)
+- Edit Distance
+- Space-Optimized Dynamic Programming
   Other Practiced Concepts
 - Priority Queue and Min Heap
 - Merge K Sorted Lists
@@ -498,8 +526,8 @@ Java Fundamentals
 - Analyze Time and Space Complexity.
 - Commit my progress regularly to GitHub.
   🔥 Daily Progress
-  35 Days of DSA Practice Completed! 🎯
-Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, Queue Basics, Queue Advanced Problems, Binary Tree Basics, Advanced Binary Tree Problems, Binary Search Tree Basics, Advanced Binary Search Tree problems, Heap & Priority Queue Basics, Advanced Heap & Priority Queue problems, Greedy Algorithms Basics, Advanced Greedy Algorithms, Graph Algorithms Basics, Advanced Graph Algorithms, and Dynamic Programming Basics.
+  36 Days of DSA Practice Completed! 🎯
+  Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, Matrix problems, Advanced Array Interview Problems, Two Pointers & Sliding Window, Linked List problems, Stack Basics, Advanced Stack problems, Queue Basics, Queue Advanced Problems, Binary Tree Basics, Advanced Binary Tree Problems, Binary Search Tree Basics, Advanced Binary Search Tree problems, Heap & Priority Queue Basics, Advanced Heap & Priority Queue problems, Greedy Algorithms Basics, Advanced Greedy Algorithms, Graph Algorithms Basics, Advanced Graph Algorithms, Dynamic Programming Basics, and Advanced Dynamic Programming.
 - Day 18: Solved 12 Linked List Basics problems.
 - Day 19: Solved 12 Advanced Singly Linked List problems.
 - Day 20: Solved 12 Advanced Linked List Interview Problems.
@@ -518,11 +546,12 @@ Completed Java fundamentals, Strings basics, Arrays, Binary Search variations, M
 - Day 33: Solved 12 Graph Algorithms Basics problems.
 - Day 34: Solved 12 Advanced Graph Algorithms problems.
 - Day 35: Solved 12 Dynamic Programming Basics problems.
-  Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, monotonic stack patterns, queue operations, circular queue, deque, BFS, shortest path problems, binary tree creation, tree traversals, tree views, recursive tree operations, advanced binary tree algorithms, BST searching, insertion, deletion, validation, floor and ceil, inorder successor and predecessor, Kth smallest and largest elements, BST recovery, balancing, BST iterator, merging BSTs, greater sum tree, trimming BST, range sum queries, Min Heap, Max Heap, heap insertion and deletion, heapify, building heaps, Kth largest and smallest elements, heap sort, Top K Frequent Elements, merging K sorted arrays, median from data stream, Kth largest in sorted matrix, smallest range covering K lists, string reorganization, task scheduling, consecutive card grouping, minimum cost to hire workers, IPO, K pairs with smallest sums, maximum team performance, sliding window median, two heap technique, lazy deletion, Greedy Algorithms, activity selection, meeting scheduling, Jump Game, Fractional Knapsack, Job Sequencing, Candy Distribution, interval scheduling, Minimum Platforms, Gas Station, Partition Labels, Remove K Digits, Queue Reconstruction by Height, Huffman Coding, Minimum Cost to Cut Boards, Maximum Units on a Truck, Boats to Save People, Minimum Refueling Stops, Job Scheduling with Deadlines, graph representation, adjacency matrix, adjacency list, BFS, DFS, number of provinces, flood fill, cycle detection in directed and undirected graphs, topological sorting, Kahn's algorithm, course scheduling, indegree calculation, bipartite graph, graph coloring, shortest path in unweighted graphs, connected components, graph traversal techniques, Dijkstra's algorithm, Bellman-Ford, Floyd-Warshall, shortest path in DAG, minimum spanning trees, Prim's algorithm, Kruskal's algorithm, Disjoint Set Union, union by rank, path compression, network connectivity, cheapest flights within K stops, network delay time, Word Ladder, Fibonacci, Climbing Stairs, Frog Jump, Frog Jump with K Distance, maximum sum of non-adjacent elements, House Robber, Ninja Training, grid unique paths, unique paths with obstacles, minimum path sum, triangle minimum path sum, and minimum falling path sum.
-Currently strengthening problem-solving skills and preparing for more advanced DSA concepts.
-🌟 Keep Learning. Keep Coding. Keep Growing.
-⭐ If you're following a similar journey, let's learn together!
-🤝 Contribution Guidelines
+- Day 36: Solved 12 Advanced Dynamic Programming problems.
+  Practiced arrays, strings, binary search, matrix traversal, sliding window, linked list operations, pointer manipulation, cycle detection, HashMap, Priority Queue, stack operations, expression conversion, monotonic stack patterns, queue operations, circular queue, deque, BFS, shortest path problems, binary tree creation, tree traversals, tree views, recursive tree operations, advanced binary tree algorithms, BST searching, insertion, deletion, validation, floor and ceil, inorder successor and predecessor, Kth smallest and largest elements, BST recovery, balancing, BST iterator, merging BSTs, greater sum tree, trimming BST, range sum queries, Min Heap, Max Heap, heap insertion and deletion, heapify, building heaps, Kth largest and smallest elements, heap sort, Top K Frequent Elements, merging K sorted arrays, median from data stream, Kth largest in sorted matrix, smallest range covering K lists, string reorganization, task scheduling, consecutive card grouping, minimum cost to hire workers, IPO, K pairs with smallest sums, maximum team performance, sliding window median, two heap technique, lazy deletion, Greedy Algorithms, activity selection, meeting scheduling, Jump Game, Fractional Knapsack, Job Sequencing, Candy Distribution, interval scheduling, Minimum Platforms, Gas Station, Partition Labels, Remove K Digits, Queue Reconstruction by Height, Huffman Coding, Minimum Cost to Cut Boards, Maximum Units on a Truck, Boats to Save People, Minimum Refueling Stops, Job Scheduling with Deadlines, graph representation, adjacency matrix, adjacency list, BFS, DFS, number of provinces, flood fill, cycle detection in directed and undirected graphs, topological sorting, Kahn's algorithm, course scheduling, indegree calculation, bipartite graph, graph coloring, shortest path in unweighted graphs, connected components, graph traversal techniques, Dijkstra's algorithm, Bellman-Ford, Floyd-Warshall, shortest path in DAG, minimum spanning trees, Prim's algorithm, Kruskal's algorithm, Disjoint Set Union, union by rank, path compression, network connectivity, cheapest flights within K stops, network delay time, Word Ladder, Fibonacci, Climbing Stairs, Frog Jump, Frog Jump with K Distance, maximum sum of non-adjacent elements, House Robber, Ninja Training, grid unique paths, unique paths with obstacles, minimum path sum, triangle minimum path sum, and minimum falling path sum, subset sum, equal partition, minimum subset sum difference, counting subsets and partitions, 0/1 Knapsack, Target Sum, Coin Change, Coin Change II, Longest Common Subsequence, Longest Palindromic Subsequence, and Edit Distance.
+  Currently strengthening problem-solving skills and preparing for more advanced DSA concepts.
+  🌟 Keep Learning. Keep Coding. Keep Growing.
+  ⭐ If you're following a similar journey, let's learn together!
+  🤝 Contribution Guidelines
 - Practice problems regularly.
 - Write clean and readable Java code.
 - Include optimized solutions wherever possible.
@@ -554,16 +583,16 @@ Currently strengthening problem-solving skills and preparing for more advanced D
 - [x] Graph Algorithms Basics
 - [x] Advanced Graph Algorithms
 - [x] Dynamic Programming Basics
+- [x] Advanced Dynamic Programming
   📚 Day 17 – Revision Resources
   Additional learning materials created:
 - SlidingWindowRevisionNotes.md – Two Pointers and Sliding Window concepts.
 - SlidingWindowPatternCheatSheet.md – Common patterns and interview tips.
 - Day17PracticeChecklist.md – Day 17 practice checklist.
   Problems completed: 5
-Key concepts: Two Pointers, Fixed-Size Sliding Window, Variable-Size Sliding Window, HashSet, HashMap and Frequency Array.
-📚 Day 18 – Linked List Resources
-Folder: 07-LinkedList/01-LinkedList-Basics/
-
+  Key concepts: Two Pointers, Fixed-Size Sliding Window, Variable-Size Sliding Window, HashSet, HashMap and Frequency Array.
+  📚 Day 18 – Linked List Resources
+  Folder: 07-LinkedList/01-LinkedList-Basics/
 Problems completed: 12
 
 Topics covered:
@@ -576,10 +605,9 @@ Topics covered:
 - Finding Middle Element
 - Cycle Detection
   Key concepts: Nodes, Pointers, Head Reference, Traversal, Slow and Fast Pointers, Floyd's Cycle Detection Algorithm.
-Status: Day 18 Completed ✅
-📚 Day 19 – Advanced Singly Linked List Resources
-Folder: 07-LinkedList/02-LinkedList-Advanced/
-
+  Status: Day 18 Completed ✅
+  📚 Day 19 – Advanced Singly Linked List Resources
+  Folder: 07-LinkedList/02-LinkedList-Advanced/
 Problems completed: 12
 
 Problems solved:
@@ -596,8 +624,7 @@ Problems solved:
 11. Flatten Linked List
 12. Swap Nodes in Pairs
     Key concepts: Two Pointers, Floyd's Cycle Detection, Merge Sort, Recursion, Dummy Node Technique, Pointer Manipulation and Linked List Reversal.
-GitHub Progress: 14 commits and pushes completed.
-
+    GitHub Progress: 14 commits and pushes completed.
 Status: Day 19 Completed ✅
 📚 Day 20 – Advanced Linked List Interview Problems
 Folder: 07-LinkedList/03-LinkedList-Interview-Problems/
@@ -630,8 +657,7 @@ Problems solved:
       Status: Day 20 Completed ✅
       📚 Day 21 – Stack Basics
       Folder: 08-Stack-Queue/01-Stack-Basics/
-Problems completed: 12
-
+      Problems completed: 12
 Problems solved:
 1. Stack Using Array
 2. Stack Using Linked List
@@ -659,8 +685,7 @@ Problems solved:
       Status: Day 21 Completed ✅
       📚 Day 22 – Stack Advanced Problems
       Folder: 08-Stack-Queue/02-Stack-Advanced/
-Problems completed: 12
-
+      Problems completed: 12
 Problems solved:
 1. Next Greater Element
 2. Next Smaller Element
@@ -685,10 +710,9 @@ Problems solved:
     - Previous/Next Smaller Element Contribution Technique
     - Time and Space Complexity Analysis
       GitHub Progress: 12 problem solutions and Day 22 documentation completed.
-Status: Day 22 Completed ✅
-📚 Day 23 – Queue Basics
-Folder: 08-Stack-Queue/03-Queue-Basics/
-
+      Status: Day 22 Completed ✅
+      📚 Day 23 – Queue Basics
+      Folder: 08-Stack-Queue/03-Queue-Basics/
 Problems completed: 12
 
 Problems solved:
@@ -718,10 +742,9 @@ Problems solved:
     - Binary Number Generation Using Queue
     - Time and Space Complexity Analysis
       GitHub Progress: 14 commits and pushes completed.
-Status: Day 23 Completed ✅
-📚 Day 24 – Queue Advanced Problems
-Folder: 08-Stack-Queue/04-Queue-Advanced/
-
+      Status: Day 23 Completed ✅
+      📚 Day 24 – Queue Advanced Problems
+      Folder: 08-Stack-Queue/04-Queue-Advanced/
 Problems completed: 12
 
 Problems solved:
@@ -751,10 +774,9 @@ Problems solved:
     - Circular Deque Operations
     - Time and Space Complexity Analysis
       GitHub Progress: 12 problem solutions completed, along with the Day 24 folder structure and documentation.
-Status: Day 24 Completed ✅
-📚 Day 25 – Binary Tree Basics
-Folder: 10-Trees-BST/01-Binary-Tree-Basics/
-
+      Status: Day 24 Completed ✅
+      📚 Day 25 – Binary Tree Basics
+      Folder: 10-Trees-BST/01-Binary-Tree-Basics/
 Problems completed: 12
 
 Problems solved:
@@ -787,8 +809,7 @@ Problems solved:
       Status: Day 25 Completed ✅
       📚 Day 26 – Binary Tree Advanced Problems
       Folder: 10-Trees-BST/02-Binary-Tree-Advanced/
-Problems completed: 12
-
+      Problems completed: 12
 Problems solved:
 1. Binary Tree Diameter
 2. Check Balanced Binary Tree
@@ -819,8 +840,7 @@ Problems solved:
       Status: Day 26 Completed ✅
       📚 Day 27 – Binary Search Tree (BST) Basics
       Folder: 10-Trees-BST/03-Binary-Search-Tree-Basics/
-Problems completed: 12
-
+      Problems completed: 12
 Problems solved:
 1. BST Node Creation
 2. Search in BST
@@ -848,8 +868,7 @@ Problems solved:
       Status: Day 27 Completed ✅
       📚 Day 28 – Binary Search Tree Advanced Problems
       Folder: 10-Trees-BST/04-Binary-Search-Tree-Advanced/
-Problems completed: 12
-
+      Problems completed: 12
 Problems solved:
 1. Kth Largest Element in BST
 2. Recover Binary Search Tree
@@ -879,8 +898,7 @@ Problems solved:
       Status: Day 28 Completed ✅
       📚 Day 29 – Heap & Priority Queue Basics
       Folder: 11-Heap-PriorityQueue/01-Heap-Basics/
-Problems completed: 12
-
+      Problems completed: 12
 Problems solved:
 1. Min Heap Implementation
 2. Max Heap Implementation
@@ -909,8 +927,7 @@ Problems solved:
       Status: Day 29 Completed ✅
       📚 Day 30 – Heap & Priority Queue Advanced Problems
       Folder: 11-Heap-PriorityQueue/02-Heap-Advanced/
-Problems completed: 12
-
+      Problems completed: 12
 Problems solved:
 1. Merge K Sorted Arrays
 2. Find Median From Data Stream
@@ -940,10 +957,9 @@ Problems solved:
     - Lazy Deletion
     - Time and Space Complexity Analysis
       GitHub Progress: 12 problem solutions and Day 30 documentation completed.
-Status: Day 30 Completed ✅
-📚 Day 31 – Greedy Algorithms Basics
-Folder: 12-Greedy/01-Greedy-Basics/
-
+      Status: Day 30 Completed ✅
+      📚 Day 31 – Greedy Algorithms Basics
+      Folder: 12-Greedy/01-Greedy-Basics/
 Problems completed: 12
 
 Problems solved:
@@ -977,10 +993,9 @@ Problems solved:
     - Two-Pass Greedy
     - Time and Space Complexity Analysis
       GitHub Progress: 12 problem solutions and Day 31 documentation completed.
-Status: Day 31 Completed ✅
-📚 Day 32 – Advanced Greedy Algorithms
-Folder: 12-Greedy/02-Greedy-Advanced/
-
+      Status: Day 31 Completed ✅
+      📚 Day 32 – Advanced Greedy Algorithms
+      Folder: 12-Greedy/02-Greedy-Advanced/
 Problems completed: 12
 
 Problems solved:
@@ -1010,10 +1025,9 @@ Problems solved:
     - Minimum Cost Optimization
     - Time and Space Complexity Analysis
       GitHub Progress: 12 problem solutions and Day 32 documentation completed.
-Status: Day 32 Completed ✅
-📚 Day 33 – Graph Algorithms Basics
-Folder: 14-Graphs/01-Graph-Basics/
-
+      Status: Day 32 Completed ✅
+      📚 Day 33 – Graph Algorithms Basics
+      Folder: 14-Graphs/01-Graph-Basics/
 Problems completed: 12
 
 Problems solved:
@@ -1046,10 +1060,9 @@ Problems solved:
     - Shortest Path in Unweighted Graph
     - Time and Space Complexity Analysis
       GitHub Progress: 12 problem solutions and Day 33 documentation completed.
-Status: Day 33 Completed ✅
-📚 Day 34 – Advanced Graph Algorithms
-Folder: 14-Graphs/02-Graph-Advanced/
-
+      Status: Day 33 Completed ✅
+      📚 Day 34 – Advanced Graph Algorithms
+      Folder: 14-Graphs/02-Graph-Advanced/
 Problems completed: 12
 
 Problems solved:
@@ -1083,9 +1096,8 @@ Problems solved:
     - Word Ladder using BFS
     - Time and Space Complexity Analysis
       GitHub Progress: 12 problem solutions and Day 34 documentation completed.
-Status: Day 34 Completed ✅
-More topics coming soon! 🚀
-
+      Status: Day 34 Completed ✅
+      More topics coming soon! 🚀
 📚 Day 35 – Dynamic Programming Basics
 Folder: 15-Dynamic-Programming/01-DP-Basics/
 
@@ -1104,20 +1116,57 @@ Problems solved:
 10. Minimum Path Sum
 11. Triangle Minimum Path Sum
 12. Minimum Falling Path Sum
-Key concepts:
-- Introduction to Dynamic Programming
-- Recurrence Relations
-- Base Cases and State Transitions
-- Memoization and Tabulation
-- Space Optimization
-- One-Dimensional Dynamic Programming
-- Two-Dimensional Dynamic Programming
-- Grid-Based Dynamic Programming
-- Minimum and Maximum Path Problems
-- Non-Adjacent Selection Problems
-- Time and Space Complexity Analysis
-GitHub Progress: 12 problem solutions and Day 35 documentation completed.
-
+    Key concepts:
+    - Introduction to Dynamic Programming
+    - Recurrence Relations
+    - Base Cases and State Transitions
+    - Memoization and Tabulation
+    - Space Optimization
+    - One-Dimensional Dynamic Programming
+    - Two-Dimensional Dynamic Programming
+    - Grid-Based Dynamic Programming
+    - Minimum and Maximum Path Problems
+    - Non-Adjacent Selection Problems
+    - Time and Space Complexity Analysis
+      GitHub Progress: 12 problem solutions and Day 35 documentation completed.
 Status: Day 35 Completed ✅
+
+More topics coming soon! 🚀
+
+📚 Day 36 – Dynamic Programming Advanced
+Folder: 15-Dynamic-Programming/02-DP-Advanced/
+
+Problems completed: 12
+
+Problems solved:
+1. Subset Sum Equals Target
+2. Partition Equal Subset Sum
+3. Minimum Subset Sum Difference
+4. Count Subsets With Sum K
+5. Count Partitions With Given Difference
+6. 0/1 Knapsack
+7. Target Sum
+8. Coin Change
+9. Coin Change II
+10. Longest Common Subsequence
+11. Longest Palindromic Subsequence
+12. Edit Distance
+Key concepts:
+- Subset Sum and Partition-Based Dynamic Programming
+- Counting Subsets and Partitions
+- 0/1 Knapsack
+- Target Sum Transformation
+- Unbounded Knapsack
+- Coin Change – Minimum Coins
+- Coin Change II – Counting Combinations
+- Longest Common Subsequence (LCS)
+- Longest Palindromic Subsequence (LPS)
+- Edit Distance (Insertion, Deletion and Replacement)
+- One-Dimensional and Two-Dimensional DP
+- Space Optimization
+- Time and Space Complexity Analysis
+GitHub Progress: 12 problem solutions and Day 36 documentation completed.
+
+Status: Day 36 Completed ✅
 
 More topics coming soon! 🚀
