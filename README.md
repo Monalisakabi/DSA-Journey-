@@ -1,51 +1,61 @@
-🚀 DSA Journey
+# 🚀 DSA Journey
+
 Consistency is the key to mastering Data Structures and Algorithms! This repository documents my daily Java practice, from fundamentals to advanced interview problems.
-🎯 Goals
+
+## 🎯 Goals
+
 - Learn DSA systematically and strengthen problem-solving skills.
 - Understand time and space complexity.
 - Write clean, optimized Java solutions.
 - Prepare for technical interviews and placements.
 - Maintain daily practice and GitHub contributions.
-📅 Learning Progress
-Day	Topic	Problems / concepts
-1	Java Basics	Variables, data types, basic programs
-2	Conditions & Loops	Conditional statements, loops, number problems
-3	Patterns	Pattern printing
-4	Methods	Methods, overloading, recursion basics
-5	Arrays Basics	Sum, average, min, max, reverse, search
-6	Strings	Length, reverse, palindrome, vowel count
-7	Array Basics	Second largest, sorted check, reverse
-8	Array Problems	Move zeros, rotation, duplicates, missing number, Kadane
-9	Array Interview	Two sum, sort colors, majority, stock, leaders
-10	Advanced Arrays	3Sum, container, permutation, product, subarray sum
-11	Binary Search	Occurrences, insertion, floor and ceil
-12	Advanced Binary Search	Rotated arrays, peak, single element
-13	Binary Search on Answer	Roots, Koko, bouquets, aggressive cows
-14	2D Binary Search	Matrix search, peak, median
-15	Matrices	Zeroes, rotation, spiral, wave, search
-16	Advanced Arrays	Consecutive sequence, intervals, inversions, reverse pairs
-17	Sliding Window	Longest substring, cards, replacement, minimum window, product
-18	Linked List Basics	Traversal, insertion, deletion, reverse, cycle
-19	Advanced Linked List	Intersection, palindrome, merge, rotation, flatten
-20	Linked List Interview	K-group reverse, random pointer, reorder, merge K
-21	Stack Basics	Implementation, operations, reverse, sort, parentheses, postfix
-22	Advanced Stack	Greater/smaller elements, span, temperatures, histogram, rain water
-23	Queue Basics	Implementation, circular queue, deque, reversal
-24	Advanced Queue	Stack using queue, sliding maximum, BFS, LRU
-25	Binary Tree Basics	Traversals, height, count, sum, search
-26	Advanced Binary Trees	Diameter, balance, views, LCA
-27	BST Basics	Search, insert, delete, validate, floor, ceil
-28	Advanced BST	Iterator, recovery, merge, balance, trim
-29	Heap Basics	Min/max heap, heapify, kth elements, ropes
-30	Advanced Heap	Median, scheduling, ranges, two heaps
-31	Greedy Basics	Cookies, meetings, jump game, knapsack, intervals
-32	Advanced Greedy	Platforms, gas station, Huffman, refueling, scheduling
-33	Graph Basics	BFS, DFS, cycles, topological sort, bipartite
-34	Advanced Graphs	Dijkstra, Bellman-Ford, Floyd-Warshall, MST, DSU
-35	DP Basics	Fibonacci, stairs, frog jump, robber, grid paths
-36	Advanced DP	Subset sum, knapsack, coins, LCS, edit distance
-37	DP Stocks & Intervals	Stock variants, matrix chain, stick cutting, balloons, boolean parenthesization, palindrome partitioning, distinct subsequences
-📂 Repository Structure
+
+## 📅 Learning Progress
+
+| Day | Topic | Problems / concepts |
+|---|---|---|
+| 1 | Java Basics | Variables, data types, basic programs |
+| 2 | Conditions & Loops | Conditional statements, loops, number problems |
+| 3 | Patterns | Pattern printing |
+| 4 | Methods | Methods, overloading, recursion basics |
+| 5 | Arrays Basics | Sum, average, min, max, reverse, search |
+| 6 | Strings | Length, reverse, palindrome, vowel count |
+| 7 | Array Basics | Second largest, sorted check, reverse |
+| 8 | Array Problems | Move zeros, rotation, duplicates, missing number, Kadane |
+| 9 | Array Interview | Two sum, sort colors, majority, stock, leaders |
+| 10 | Advanced Arrays | 3Sum, container, permutation, product, subarray sum |
+| 11 | Binary Search | Occurrences, insertion, floor and ceil |
+| 12 | Advanced Binary Search | Rotated arrays, peak, single element |
+| 13 | Binary Search on Answer | Roots, Koko, bouquets, aggressive cows |
+| 14 | 2D Binary Search | Matrix search, peak, median |
+| 15 | Matrices | Zeroes, rotation, spiral, wave, search |
+| 16 | Advanced Arrays | Consecutive sequence, intervals, inversions, reverse pairs |
+| 17 | Sliding Window | Longest substring, cards, replacement, minimum window, product |
+| 18 | Linked List Basics | Traversal, insertion, deletion, reverse, cycle |
+| 19 | Advanced Linked List | Intersection, palindrome, merge, rotation, flatten |
+| 20 | Linked List Interview | K-group reverse, random pointer, reorder, merge K |
+| 21 | Stack Basics | Implementation, operations, reverse, sort, parentheses, postfix |
+| 22 | Advanced Stack | Greater/smaller elements, span, temperatures, histogram, rain water |
+| 23 | Queue Basics | Implementation, circular queue, deque, reversal |
+| 24 | Advanced Queue | Stack using queue, sliding maximum, BFS, LRU |
+| 25 | Binary Tree Basics | Traversals, height, count, sum, search |
+| 26 | Advanced Binary Trees | Diameter, balance, views, LCA |
+| 27 | BST Basics | Search, insert, delete, validate, floor, ceil |
+| 28 | Advanced BST | Iterator, recovery, merge, balance, trim |
+| 29 | Heap Basics | Min/max heap, heapify, kth elements, ropes |
+| 30 | Advanced Heap | Median, scheduling, ranges, two heaps |
+| 31 | Greedy Basics | Cookies, meetings, jump game, knapsack, intervals |
+| 32 | Advanced Greedy | Platforms, gas station, Huffman, refueling, scheduling |
+| 33 | Graph Basics | BFS, DFS, cycles, topological sort, bipartite |
+| 34 | Advanced Graphs | Dijkstra, Bellman-Ford, Floyd-Warshall, MST, DSU |
+| 35 | DP Basics | Fibonacci, stairs, frog jump, robber, grid paths |
+| 36 | Advanced DP | Subset sum, knapsack, coins, LCS, edit distance |
+| 37 | DP Stocks & Intervals | Stock variants, matrix chain, stick cutting, balloons, boolean parenthesization, palindrome partitioning, distinct subsequences |
+| 38 | DP Grid Problems | Grid paths, path sums, triangle and falling paths, cherry pickup, square and rectangle counting, dungeon game |
+
+## 📂 Repository Structure
+
+```text
 DSA-Journey-/
 ├── 01-Java-Basics/
 ├── 02-Time-Space-Complexity/
@@ -64,46 +74,82 @@ DSA-Journey-/
 ├── 15-Dynamic-Programming/
 │   ├── 01-DP-Basics/
 │   ├── 02-DP-Advanced/
-│   └── 03-DP-Stocks-Intervals/
+│   ├── 03-DP-Stocks-Intervals/
+│   └── 04-DP-Grid-Problems/
 ├── 15-Bit-Manipulation/
 ├── 16-Two-Pointers-Sliding-Window/
 └── README.md
-🔥 Day 37: DP Stocks & Intervals
-No.	Java file
-1	BestTimeToBuyAndSellStock.java
-2	BestTimeToBuyAndSellStockII.java
-3	BestTimeToBuyAndSellStockIII.java
-4	BestTimeToBuyAndSellStockIV.java
-5	BestTimeToBuyAndSellStockWithCooldown.java
-6	BestTimeToBuyAndSellStockWithTransactionFee.java
-7	MatrixChainMultiplication.java
-8	MinimumCostToCutStick.java
-9	BurstBalloons.java
-10	BooleanParenthesization.java
-11	PalindromePartitioningII.java
-12	DistinctSubsequences.java
-🧠 Topics Practiced
+```
+
+## 🔥 Day 38: DP Grid Problems
+
+[Open Day 38 folder](15-Dynamic-Programming/04-DP-Grid-Problems/)
+
+| No. | Java file |
+|---|---|
+| 1 | [UniquePaths.java](15-Dynamic-Programming/04-DP-Grid-Problems/UniquePaths.java) |
+| 2 | [UniquePathsWithObstacles.java](15-Dynamic-Programming/04-DP-Grid-Problems/UniquePathsWithObstacles.java) |
+| 3 | [MinimumPathSum.java](15-Dynamic-Programming/04-DP-Grid-Problems/MinimumPathSum.java) |
+| 4 | [MaximumPathSum.java](15-Dynamic-Programming/04-DP-Grid-Problems/MaximumPathSum.java) |
+| 5 | [TriangleMinimumPathSum.java](15-Dynamic-Programming/04-DP-Grid-Problems/TriangleMinimumPathSum.java) |
+| 6 | [MinimumFallingPathSum.java](15-Dynamic-Programming/04-DP-Grid-Problems/MinimumFallingPathSum.java) |
+| 7 | [CherryPickup.java](15-Dynamic-Programming/04-DP-Grid-Problems/CherryPickup.java) |
+| 8 | [CherryPickupII.java](15-Dynamic-Programming/04-DP-Grid-Problems/CherryPickupII.java) |
+| 9 | [CountSquareSubmatrices.java](15-Dynamic-Programming/04-DP-Grid-Problems/CountSquareSubmatrices.java) |
+| 10 | [MaximalSquare.java](15-Dynamic-Programming/04-DP-Grid-Problems/MaximalSquare.java) |
+| 11 | [CountAllOnesSubmatrices.java](15-Dynamic-Programming/04-DP-Grid-Problems/CountAllOnesSubmatrices.java) |
+| 12 | [DungeonGame.java](15-Dynamic-Programming/04-DP-Grid-Problems/DungeonGame.java) |
+
+## 🔥 Day 37: DP Stocks & Intervals
+
+[Open Day 37 folder](15-Dynamic-Programming/03-DP-Stocks-Intervals/)
+
+| No. | Java file |
+|---|---|
+| 1 | [BestTimeToBuyAndSellStock.java](15-Dynamic-Programming/03-DP-Stocks-Intervals/BestTimeToBuyAndSellStock.java) |
+| 2 | [BestTimeToBuyAndSellStockII.java](15-Dynamic-Programming/03-DP-Stocks-Intervals/BestTimeToBuyAndSellStockII.java) |
+| 3 | [BestTimeToBuyAndSellStockIII.java](15-Dynamic-Programming/03-DP-Stocks-Intervals/BestTimeToBuyAndSellStockIII.java) |
+| 4 | [BestTimeToBuyAndSellStockIV.java](15-Dynamic-Programming/03-DP-Stocks-Intervals/BestTimeToBuyAndSellStockIV.java) |
+| 5 | [BestTimeToBuyAndSellStockWithCooldown.java](15-Dynamic-Programming/03-DP-Stocks-Intervals/BestTimeToBuyAndSellStockWithCooldown.java) |
+| 6 | [BestTimeToBuyAndSellStockWithTransactionFee.java](15-Dynamic-Programming/03-DP-Stocks-Intervals/BestTimeToBuyAndSellStockWithTransactionFee.java) |
+| 7 | [MatrixChainMultiplication.java](15-Dynamic-Programming/03-DP-Stocks-Intervals/MatrixChainMultiplication.java) |
+| 8 | [MinimumCostToCutStick.java](15-Dynamic-Programming/03-DP-Stocks-Intervals/MinimumCostToCutStick.java) |
+| 9 | [BurstBalloons.java](15-Dynamic-Programming/03-DP-Stocks-Intervals/BurstBalloons.java) |
+| 10 | [BooleanParenthesization.java](15-Dynamic-Programming/03-DP-Stocks-Intervals/BooleanParenthesization.java) |
+| 11 | [PalindromePartitioningII.java](15-Dynamic-Programming/03-DP-Stocks-Intervals/PalindromePartitioningII.java) |
+| 12 | [DistinctSubsequences.java](15-Dynamic-Programming/03-DP-Stocks-Intervals/DistinctSubsequences.java) |
+
+## 🧠 Topics Practiced
+
 - Java fundamentals, methods, recursion and complexity analysis
 - Arrays, strings, hashing, binary search and matrices
 - Two pointers, sliding window and prefix sums
 - Linked lists, stacks, queues and monotonic structures
 - Binary trees, BST, heaps and priority queues
 - Greedy algorithms, graph traversal, shortest paths and MST
-- Dynamic programming: memoization, tabulation, knapsack, subsequences, stocks and interval DP
-💻 Technologies
+- Dynamic programming: memoization, tabulation, knapsack, subsequences, stocks, interval DP and grid DP
+
+## 💻 Technologies
+
 - Java
 - Git
 - GitHub
-📈 My Approach
+
+## 📈 My Approach
+
 - Understand the problem and logic before coding.
 - Test solutions with examples and edge cases.
 - Analyze time and space complexity.
 - Optimize solutions and commit meaningful changes regularly.
-🔥 Daily Progress
-37 days of DSA practice completed! Day 37 includes 12 stock and interval dynamic programming problems.
+
+## 🔥 Daily Progress
+
+38 days of DSA practice completed! Day 38 includes 12 dynamic programming problems covering grid paths, cherry pickup, square and rectangle counting, and dungeon game.
 
 🌟 Keep Learning. Keep Coding. Keep Growing.
-🤝 Contribution Guidelines
+
+## 🤝 Contribution Guidelines
+
 - Practice regularly and write readable Java code.
 - Include optimized solutions and complexity analysis where possible.
 - Follow the existing folder structure.
