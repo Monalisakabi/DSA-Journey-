@@ -52,6 +52,7 @@ Consistency is the key to mastering Data Structures and Algorithms! This reposit
 | 36 | Advanced DP | Subset sum, knapsack, coins, LCS, edit distance |
 | 37 | DP Stocks & Intervals | Stock variants, matrix chain, stick cutting, balloons, boolean parenthesization, palindrome partitioning, distinct subsequences |
 | 38 | DP Grid Problems | Grid paths, path sums, triangle and falling paths, cherry pickup, square and rectangle counting, dungeon game |
+| 39 | String Dynamic Programming | Common substrings and subsequences, palindromes, edit distance, supersequence reconstruction, wildcard matching, pattern matching |
 
 ## 📂 Repository Structure
 
@@ -75,11 +76,31 @@ DSA-Journey-/
 │   ├── 01-DP-Basics/
 │   ├── 02-DP-Advanced/
 │   ├── 03-DP-Stocks-Intervals/
-│   └── 04-DP-Grid-Problems/
+│   ├── 04-DP-Grid-Problems/
+│   └── 05-DP-Strings/
 ├── 15-Bit-Manipulation/
 ├── 16-Two-Pointers-Sliding-Window/
 └── README.md
 ```
+
+## 🔥 Day 39: String Dynamic Programming
+
+[Open Day 39 folder](15-Dynamic-Programming/05-DP-Strings/)
+
+| No. | Java file |
+|---|---|
+| 1 | [LongestCommonSubstring.java](15-Dynamic-Programming/05-DP-Strings/LongestCommonSubstring.java) |
+| 2 | [LongestPalindromicSubsequence.java](15-Dynamic-Programming/05-DP-Strings/LongestPalindromicSubsequence.java) |
+| 3 | [MinimumInsertionsToPalindrome.java](15-Dynamic-Programming/05-DP-Strings/MinimumInsertionsToPalindrome.java) |
+| 4 | [MinimumDeletionsToPalindrome.java](15-Dynamic-Programming/05-DP-Strings/MinimumDeletionsToPalindrome.java) |
+| 5 | [EditDistance.java](15-Dynamic-Programming/05-DP-Strings/EditDistance.java) |
+| 6 | [ShortestCommonSupersequence.java](15-Dynamic-Programming/05-DP-Strings/ShortestCommonSupersequence.java) |
+| 7 | [DistinctSubsequences.java](15-Dynamic-Programming/05-DP-Strings/DistinctSubsequences.java) |
+| 8 | [WildcardMatching.java](15-Dynamic-Programming/05-DP-Strings/WildcardMatching.java) |
+| 9 | [LongestRepeatingSubsequence.java](15-Dynamic-Programming/05-DP-Strings/LongestRepeatingSubsequence.java) |
+| 10 | [SequencePatternMatching.java](15-Dynamic-Programming/05-DP-Strings/SequencePatternMatching.java) |
+| 11 | [MinimumInsertionsAndDeletions.java](15-Dynamic-Programming/05-DP-Strings/MinimumInsertionsAndDeletions.java) |
+| 12 | [CountPalindromicSubsequences.java](15-Dynamic-Programming/05-DP-Strings/CountPalindromicSubsequences.java) |
 
 ## 🔥 Day 38: DP Grid Problems
 
@@ -127,7 +148,7 @@ DSA-Journey-/
 - Linked lists, stacks, queues and monotonic structures
 - Binary trees, BST, heaps and priority queues
 - Greedy algorithms, graph traversal, shortest paths and MST
-- Dynamic programming: memoization, tabulation, knapsack, subsequences, stocks, interval DP and grid DP
+- Dynamic programming: memoization, tabulation, knapsack, subsequences, stocks, interval DP, grid DP and string DP
 
 ## 💻 Technologies
 
@@ -144,7 +165,7 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-38 days of DSA practice completed! Day 38 includes 12 dynamic programming problems covering grid paths, cherry pickup, square and rectangle counting, and dungeon game.
+**39 days of DSA practice completed!** Day 39 includes 12 string dynamic programming problems covering palindrome operations, edit distance, subsequence counting, wildcard matching, and sequence reconstruction.
 
 🌟 Keep Learning. Keep Coding. Keep Growing.
 
