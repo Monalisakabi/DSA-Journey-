@@ -53,6 +53,7 @@ Consistency is the key to mastering Data Structures and Algorithms! This reposit
 | 37 | DP Stocks & Intervals | Stock variants, matrix chain, stick cutting, balloons, boolean parenthesization, palindrome partitioning, distinct subsequences |
 | 38 | DP Grid Problems | Grid paths, path sums, triangle and falling paths, cherry pickup, square and rectangle counting, dungeon game |
 | 39 | String Dynamic Programming | Common substrings and subsequences, palindromes, edit distance, supersequence reconstruction, wildcard matching, pattern matching |
+| 40 | Advanced DP: Bitmask & State Compression | Subsets, assignment, traveling salesman, game states, team selection, superstrings, hat assignments, XOR and AND optimization, BFS with visited masks |
 
 ## 📂 Repository Structure
 
@@ -77,11 +78,31 @@ DSA-Journey-/
 │   ├── 02-DP-Advanced/
 │   ├── 03-DP-Stocks-Intervals/
 │   ├── 04-DP-Grid-Problems/
-│   └── 05-DP-Strings/
+│   ├── 05-DP-Strings/
+│   └── 06-DP-Bitmask/
 ├── 15-Bit-Manipulation/
 ├── 16-Two-Pointers-Sliding-Window/
 └── README.md
 ```
+
+## 🔥 Day 40: Advanced DP — Bitmask & State Compression
+
+[Open Day 40 folder](15-Dynamic-Programming/06-DP-Bitmask/)
+
+| No. | Java file |
+|---|---|
+| 1 | [CountSetBits.java](15-Dynamic-Programming/06-DP-Bitmask/CountSetBits.java) |
+| 2 | [SubsetSumWithBitmask.java](15-Dynamic-Programming/06-DP-Bitmask/SubsetSumWithBitmask.java) |
+| 3 | [TravelingSalesman.java](15-Dynamic-Programming/06-DP-Bitmask/TravelingSalesman.java) |
+| 4 | [MinimumCostAssignment.java](15-Dynamic-Programming/06-DP-Bitmask/MinimumCostAssignment.java) |
+| 5 | [PartitionKEqualSumSubsets.java](15-Dynamic-Programming/06-DP-Bitmask/PartitionKEqualSumSubsets.java) |
+| 6 | [CanIWin.java](15-Dynamic-Programming/06-DP-Bitmask/CanIWin.java) |
+| 7 | [SmallestSufficientTeam.java](15-Dynamic-Programming/06-DP-Bitmask/SmallestSufficientTeam.java) |
+| 8 | [ShortestSuperstring.java](15-Dynamic-Programming/06-DP-Bitmask/ShortestSuperstring.java) |
+| 9 | [NumberOfWaysToWearDifferentHats.java](15-Dynamic-Programming/06-DP-Bitmask/NumberOfWaysToWearDifferentHats.java) |
+| 10 | [MinimumXORSumOfTwoArrays.java](15-Dynamic-Programming/06-DP-Bitmask/MinimumXORSumOfTwoArrays.java) |
+| 11 | [MaximizeANDSum.java](15-Dynamic-Programming/06-DP-Bitmask/MaximizeANDSum.java) |
+| 12 | [ShortestPathVisitingAllNodes.java](15-Dynamic-Programming/06-DP-Bitmask/ShortestPathVisitingAllNodes.java) |
 
 ## 🔥 Day 39: String Dynamic Programming
 
@@ -148,7 +169,7 @@ DSA-Journey-/
 - Linked lists, stacks, queues and monotonic structures
 - Binary trees, BST, heaps and priority queues
 - Greedy algorithms, graph traversal, shortest paths and MST
-- Dynamic programming: memoization, tabulation, knapsack, subsequences, stocks, interval DP, grid DP and string DP
+- Dynamic programming: memoization, tabulation, knapsack, subsequences, stocks, interval DP, grid DP, string DP and bitmask DP
 
 ## 💻 Technologies
 
@@ -165,7 +186,7 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**39 days of DSA practice completed!** Day 39 includes 12 string dynamic programming problems covering palindrome operations, edit distance, subsequence counting, wildcard matching, and sequence reconstruction.
+**40 days of DSA practice completed!** Day 40 includes 12 problems covering bitmask DP, state compression, and BFS over visited-node sets.
 
 🌟 Keep Learning. Keep Coding. Keep Growing.
 
