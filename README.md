@@ -54,6 +54,7 @@ Consistency is the key to mastering Data Structures and Algorithms! This reposit
 | 38 | DP Grid Problems | Grid paths, path sums, triangle and falling paths, cherry pickup, square and rectangle counting, dungeon game |
 | 39 | String Dynamic Programming | Common substrings and subsequences, palindromes, edit distance, supersequence reconstruction, wildcard matching, pattern matching |
 | 40 | Advanced DP: Bitmask & State Compression | Subsets, assignment, traveling salesman, game states, team selection, superstrings, hat assignments, XOR and AND optimization, BFS with visited masks |
+| 41 | DP on Digit DP | Unique digits, digit occurrences, repeated digits, stepping numbers, digit sum, range counting |
 
 ## 📂 Repository Structure
 
@@ -79,11 +80,33 @@ DSA-Journey-/
 │   ├── 03-DP-Stocks-Intervals/
 │   ├── 04-DP-Grid-Problems/
 │   ├── 05-DP-Strings/
-│   └── 06-DP-Bitmask/
+│   ├── 06-DP-Bitmask/
+│   └── 07-DP-Digit-DP/
 ├── 15-Bit-Manipulation/
 ├── 16-Two-Pointers-Sliding-Window/
 └── README.md
 ```
+
+## 🔥 Day 41: DP on Digit DP
+
+[Open Day 41 folder](15-Dynamic-Programming/07-DP-Digit-DP/)
+
+| No. | Java file |
+|---|---|
+| 1 | [CountNumbersWithUniqueDigits.java](15-Dynamic-Programming/07-DP-Digit-DP/CountNumbersWithUniqueDigits.java) |
+| 2 | [CountDigitOne.java](15-Dynamic-Programming/07-DP-Digit-DP/CountDigitOne.java) |
+| 3 | [CountDigitOccurrences.java](15-Dynamic-Programming/07-DP-Digit-DP/CountDigitOccurrences.java) |
+| 4 | [CountNumbersWithoutConsecutiveOnes.java](15-Dynamic-Programming/07-DP-Digit-DP/CountNumbersWithoutConsecutiveOnes.java) |
+| 5 | [CountNumbersWithRepeatedDigits.java](15-Dynamic-Programming/07-DP-Digit-DP/CountNumbersWithRepeatedDigits.java) |
+| 6 | [CountNumbersWithDigitSum.java](15-Dynamic-Programming/07-DP-Digit-DP/CountNumbersWithDigitSum.java) |
+| 7 | [CountNumbersWithAllowedDigits.java](15-Dynamic-Programming/07-DP-Digit-DP/CountNumbersWithAllowedDigits.java) |
+| 8 | [CountSteppingNumbers.java](15-Dynamic-Programming/07-DP-Digit-DP/CountSteppingNumbers.java) |
+| 9 | [CountNumbersWithEvenDigitSum.java](15-Dynamic-Programming/07-DP-Digit-DP/CountNumbersWithEvenDigitSum.java) |
+| 10 | [CountNumbersDivisibleByDigitSum.java](15-Dynamic-Programming/07-DP-Digit-DP/CountNumbersDivisibleByDigitSum.java) |
+| 11 | [CountNumbersWithNoAdjacentEqualDigits.java](15-Dynamic-Programming/07-DP-Digit-DP/CountNumbersWithNoAdjacentEqualDigits.java) |
+| 12 | [CountNumbersInRange.java](15-Dynamic-Programming/07-DP-Digit-DP/CountNumbersInRange.java) |
+
+**Problems Solved: 12/12 ✅**
 
 ## 🔥 Day 40: Advanced DP — Bitmask & State Compression
 
@@ -169,7 +192,8 @@ DSA-Journey-/
 - Linked lists, stacks, queues and monotonic structures
 - Binary trees, BST, heaps and priority queues
 - Greedy algorithms, graph traversal, shortest paths and MST
-- Dynamic programming: memoization, tabulation, knapsack, subsequences, stocks, interval DP, grid DP, string DP and bitmask DP
+- Dynamic programming: memoization, tabulation, knapsack, subsequences, stocks, interval DP, grid DP, string DP, bitmask DP and digit DP
+- Digit DP: tight and non-tight states, digit frequency, digit sum and range counting
 
 ## 💻 Technologies
 
@@ -186,7 +210,9 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**40 days of DSA practice completed!** Day 40 includes 12 problems covering bitmask DP, state compression, and BFS over visited-node sets.
+**41 days of DSA practice completed!** 🎯
+
+Day 41 includes 12 problems covering Digit Dynamic Programming, digit counting, digit constraints, stepping numbers and range-based counting.
 
 🌟 Keep Learning. Keep Coding. Keep Growing.
 
