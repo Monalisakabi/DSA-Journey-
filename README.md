@@ -55,6 +55,7 @@ Consistency is the key to mastering Data Structures and Algorithms! This reposit
 | 39 | String Dynamic Programming | Common substrings and subsequences, palindromes, edit distance, supersequence reconstruction, wildcard matching, pattern matching |
 | 40 | Advanced DP: Bitmask & State Compression | Subsets, assignment, traveling salesman, game states, team selection, superstrings, hat assignments, XOR and AND optimization, BFS with visited masks |
 | 41 | DP on Digit DP | Unique digits, digit occurrences, repeated digits, stepping numbers, digit sum, range counting |
+| 42 | DP on Trees | Maximum path sum, diameter, tree robbery, cameras, subtree calculations, independent set, maximum matching |
 
 ## 📂 Repository Structure
 
@@ -81,11 +82,33 @@ DSA-Journey-/
 │   ├── 04-DP-Grid-Problems/
 │   ├── 05-DP-Strings/
 │   ├── 06-DP-Bitmask/
-│   └── 07-DP-Digit-DP/
+│   ├── 07-DP-Digit-DP/
+│   └── 08-DP-on-Trees/
 ├── 15-Bit-Manipulation/
 ├── 16-Two-Pointers-Sliding-Window/
 └── README.md
 ```
+
+## 🔥 Day 42: DP on Trees
+
+[Open Day 42 folder](15-Dynamic-Programming/08-DP-on-Trees/)
+
+| No. | Java file |
+|---|---|
+| 1 | [TreeMaximumPathSum.java](15-Dynamic-Programming/08-DP-on-Trees/TreeMaximumPathSum.java) |
+| 2 | [DiameterOfBinaryTree.java](15-Dynamic-Programming/08-DP-on-Trees/DiameterOfBinaryTree.java) |
+| 3 | [HouseRobberIII.java](15-Dynamic-Programming/08-DP-on-Trees/HouseRobberIII.java) |
+| 4 | [BinaryTreeCameras.java](15-Dynamic-Programming/08-DP-on-Trees/BinaryTreeCameras.java) |
+| 5 | [CountGoodNodesInBinaryTree.java](15-Dynamic-Programming/08-DP-on-Trees/CountGoodNodesInBinaryTree.java) |
+| 6 | [LongestZigZagPath.java](15-Dynamic-Programming/08-DP-on-Trees/LongestZigZagPath.java) |
+| 7 | [MaximumSumBSTInBinaryTree.java](15-Dynamic-Programming/08-DP-on-Trees/MaximumSumBSTInBinaryTree.java) |
+| 8 | [DistributeCoinsInBinaryTree.java](15-Dynamic-Programming/08-DP-on-Trees/DistributeCoinsInBinaryTree.java) |
+| 9 | [MinimumTimeToCollectAllApples.java](15-Dynamic-Programming/08-DP-on-Trees/MinimumTimeToCollectAllApples.java) |
+| 10 | [TreeIndependentSet.java](15-Dynamic-Programming/08-DP-on-Trees/TreeIndependentSet.java) |
+| 11 | [SubtreeSizeAndSum.java](15-Dynamic-Programming/08-DP-on-Trees/SubtreeSizeAndSum.java) |
+| 12 | [MaximumMatchingInTree.java](15-Dynamic-Programming/08-DP-on-Trees/MaximumMatchingInTree.java) |
+
+**Problems Solved: 12/12 ✅**
 
 ## 🔥 Day 41: DP on Digit DP
 
@@ -192,8 +215,9 @@ DSA-Journey-/
 - Linked lists, stacks, queues and monotonic structures
 - Binary trees, BST, heaps and priority queues
 - Greedy algorithms, graph traversal, shortest paths and MST
-- Dynamic programming: memoization, tabulation, knapsack, subsequences, stocks, interval DP, grid DP, string DP, bitmask DP and digit DP
+- Dynamic programming: memoization, tabulation, knapsack, subsequences, stocks, interval DP, grid DP, string DP, bitmask DP, digit DP and tree DP
 - Digit DP: tight and non-tight states, digit frequency, digit sum and range counting
+- Tree DP: DFS, postorder traversal, subtree aggregation, independent sets and tree matching
 
 ## 💻 Technologies
 
@@ -210,9 +234,9 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**41 days of DSA practice completed!** 🎯
+**42 days of DSA practice completed!** 🎯
 
-Day 41 includes 12 problems covering Digit Dynamic Programming, digit counting, digit constraints, stepping numbers and range-based counting.
+Day 42 includes 12 problems covering Dynamic Programming on Trees, maximum path sum, tree diameter, tree robbery, binary tree cameras, subtree calculations, independent sets and maximum matching.
 
 🌟 Keep Learning. Keep Coding. Keep Growing.
 
