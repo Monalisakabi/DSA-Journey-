@@ -12,7 +12,7 @@ Consistency is the key to mastering Data Structures and Algorithms! This reposit
 
 ## 📅 Learning Progress
 
-| Day | Topic | Problems / concepts |
+| Day | Topic | Problems / Concepts |
 |---|---|---|
 | 1 | Java Basics | Variables, data types, basic programs |
 | 2 | Conditions & Loops | Conditional statements, loops, number problems |
@@ -56,6 +56,7 @@ Consistency is the key to mastering Data Structures and Algorithms! This reposit
 | 40 | Advanced DP: Bitmask & State Compression | Subsets, assignment, traveling salesman, game states, team selection, superstrings, hat assignments, XOR and AND optimization, BFS with visited masks |
 | 41 | DP on Digit DP | Unique digits, digit occurrences, repeated digits, stepping numbers, digit sum, range counting |
 | 42 | DP on Trees | Maximum path sum, diameter, tree robbery, cameras, subtree calculations, independent set, maximum matching |
+| 43 | Advanced Tree DP & Rerooting DP | Tree distances, fuel cost, profitable paths, rerooting, subtree queries, tree optimization |
 
 ## 📂 Repository Structure
 
@@ -83,11 +84,46 @@ DSA-Journey-/
 │   ├── 05-DP-Strings/
 │   ├── 06-DP-Bitmask/
 │   ├── 07-DP-Digit-DP/
-│   └── 08-DP-on-Trees/
+│   ├── 08-DP-on-Trees/
+│   └── 09-DP-Tree-Rerooting/
 ├── 15-Bit-Manipulation/
 ├── 16-Two-Pointers-Sliding-Window/
 └── README.md
 ```
+
+## 🔥 Day 43: Advanced Tree DP & Rerooting DP
+
+[Open Day 43 folder](15-Dynamic-Programming/09-DP-Tree-Rerooting/)
+
+| No. | Java file |
+|---|---|
+| 1 | [SumOfDistancesInTree.java](15-Dynamic-Programming/09-DP-Tree-Rerooting/SumOfDistancesInTree.java) |
+| 2 | [MinimumFuelCostToReportToCapital.java](15-Dynamic-Programming/09-DP-Tree-Rerooting/MinimumFuelCostToReportToCapital.java) |
+| 3 | [MostProfitablePathInTree.java](15-Dynamic-Programming/09-DP-Tree-Rerooting/MostProfitablePathInTree.java) |
+| 4 | [LongestPathWithDifferentAdjacentCharacters.java](15-Dynamic-Programming/09-DP-Tree-Rerooting/LongestPathWithDifferentAdjacentCharacters.java) |
+| 5 | [MaximumScoreAfterApplyingOperationsOnTree.java](15-Dynamic-Programming/09-DP-Tree-Rerooting/MaximumScoreAfterApplyingOperationsOnTree.java) |
+| 6 | [CountNumberOfPossibleRootNodes.java](15-Dynamic-Programming/09-DP-Tree-Rerooting/CountNumberOfPossibleRootNodes.java) |
+| 7 | [HeightAfterSubtreeRemovalQueries.java](15-Dynamic-Programming/09-DP-Tree-Rerooting/HeightAfterSubtreeRemovalQueries.java) |
+| 8 | [LongestUnivaluePath.java](15-Dynamic-Programming/09-DP-Tree-Rerooting/LongestUnivaluePath.java) |
+| 9 | [MaximumDifferenceBetweenNodeAndAncestor.java](15-Dynamic-Programming/09-DP-Tree-Rerooting/MaximumDifferenceBetweenNodeAndAncestor.java) |
+| 10 | [MaximumProductOfSplittedBinaryTree.java](15-Dynamic-Programming/09-DP-Tree-Rerooting/MaximumProductOfSplittedBinaryTree.java) |
+| 11 | [MaximumAverageSubtree.java](15-Dynamic-Programming/09-DP-Tree-Rerooting/MaximumAverageSubtree.java) |
+| 12 | [SumOfRootToLeafBinaryNumbers.java](15-Dynamic-Programming/09-DP-Tree-Rerooting/SumOfRootToLeafBinaryNumbers.java) |
+
+**Problems Solved: 12/12 ✅**
+
+### Concepts Practiced
+
+- Advanced Tree Dynamic Programming
+- Rerooting DP
+- DFS and recursive traversal
+- Subtree size and sum calculations
+- Euler Tour technique
+- Prefix and suffix maximum
+- Tree path optimization
+- Binary tree problems
+- Greedy algorithms on trees
+- Binary number representation
 
 ## 🔥 Day 42: DP on Trees
 
@@ -218,6 +254,7 @@ DSA-Journey-/
 - Dynamic programming: memoization, tabulation, knapsack, subsequences, stocks, interval DP, grid DP, string DP, bitmask DP, digit DP and tree DP
 - Digit DP: tight and non-tight states, digit frequency, digit sum and range counting
 - Tree DP: DFS, postorder traversal, subtree aggregation, independent sets and tree matching
+- Rerooting DP: subtree contributions, root transformations and distance optimization
 
 ## 💻 Technologies
 
@@ -234,9 +271,9 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**42 days of DSA practice completed!** 🎯
+**43 days of DSA practice completed!** 🎯
 
-Day 42 includes 12 problems covering Dynamic Programming on Trees, maximum path sum, tree diameter, tree robbery, binary tree cameras, subtree calculations, independent sets and maximum matching.
+Day 43 includes 12 problems covering advanced tree algorithms, rerooting DP, subtree calculations, tree path optimization, Euler Tour, and binary tree DFS.
 
 🌟 Keep Learning. Keep Coding. Keep Growing.
 
