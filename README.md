@@ -57,6 +57,7 @@ Consistency is the key to mastering Data Structures and Algorithms! This reposit
 | 41 | DP on Digit DP | Unique digits, digit occurrences, repeated digits, stepping numbers, digit sum, range counting |
 | 42 | DP on Trees | Maximum path sum, diameter, tree robbery, cameras, subtree calculations, independent set, maximum matching |
 | 43 | Advanced Tree DP & Rerooting DP | Tree distances, fuel cost, profitable paths, rerooting, subtree queries, tree optimization |
+| 44 | Interval & Advanced Dynamic Programming | Minimum cost cutting, burst balloons, matrix chain multiplication, palindrome partitioning, merge stones, strange printer, remove boxes, triangulation, scramble string, stickers DP |
 
 ## 📂 Repository Structure
 
@@ -85,11 +86,46 @@ DSA-Journey-/
 │   ├── 06-DP-Bitmask/
 │   ├── 07-DP-Digit-DP/
 │   ├── 08-DP-on-Trees/
-│   └── 09-DP-Tree-Rerooting/
+│   ├── 09-DP-Tree-Rerooting/
+│   └── 10-DP-Interval-Optimization/
 ├── 15-Bit-Manipulation/
 ├── 16-Two-Pointers-Sliding-Window/
 └── README.md
 ```
+
+## 🔥 Day 44: Interval & Advanced Dynamic Programming
+
+[Open Day 44 folder](15-Dynamic-Programming/10-DP-Interval-Optimization/)
+
+| No. | Java file |
+|---|---|
+| 1 | [MinimumCostToCutAStick.java](15-Dynamic-Programming/10-DP-Interval-Optimization/MinimumCostToCutAStick.java) |
+| 2 | [BurstBalloons.java](15-Dynamic-Programming/10-DP-Interval-Optimization/BurstBalloons.java) |
+| 3 | [MatrixChainMultiplication.java](15-Dynamic-Programming/10-DP-Interval-Optimization/MatrixChainMultiplication.java) |
+| 4 | [PalindromePartitioningII.java](15-Dynamic-Programming/10-DP-Interval-Optimization/PalindromePartitioningII.java) |
+| 5 | [MinimumCostToMergeStones.java](15-Dynamic-Programming/10-DP-Interval-Optimization/MinimumCostToMergeStones.java) |
+| 6 | [StrangePrinter.java](15-Dynamic-Programming/10-DP-Interval-Optimization/StrangePrinter.java) |
+| 7 | [RemoveBoxes.java](15-Dynamic-Programming/10-DP-Interval-Optimization/RemoveBoxes.java) |
+| 8 | [MinimumScoreTriangulationOfPolygon.java](15-Dynamic-Programming/10-DP-Interval-Optimization/MinimumScoreTriangulationOfPolygon.java) |
+| 9 | [ParsingABooleanExpression.java](15-Dynamic-Programming/10-DP-Interval-Optimization/ParsingABooleanExpression.java) |
+| 10 | [ScrambleString.java](15-Dynamic-Programming/10-DP-Interval-Optimization/ScrambleString.java) |
+| 11 | [StickersToSpellWord.java](15-Dynamic-Programming/10-DP-Interval-Optimization/StickersToSpellWord.java) |
+| 12 | [NumberOfWaysToPaintNBy3Grid.java](15-Dynamic-Programming/10-DP-Interval-Optimization/NumberOfWaysToPaintNBy3Grid.java) |
+
+**Problems Solved: 12/12 ✅**
+
+### Concepts Practiced
+
+- Interval Dynamic Programming
+- Partition Dynamic Programming
+- String Dynamic Programming
+- 3D Dynamic Programming
+- Memoization and Recursion
+- Bottom-Up Tabulation
+- Prefix Sum Optimization
+- State Transition DP
+- Boolean Expression Parsing
+- Advanced DP Optimization
 
 ## 🔥 Day 43: Advanced Tree DP & Rerooting DP
 
@@ -255,6 +291,7 @@ DSA-Journey-/
 - Digit DP: tight and non-tight states, digit frequency, digit sum and range counting
 - Tree DP: DFS, postorder traversal, subtree aggregation, independent sets and tree matching
 - Rerooting DP: subtree contributions, root transformations and distance optimization
+- Interval DP: partitioning, range optimization, string intervals and 3D state transitions
 
 ## 💻 Technologies
 
@@ -271,9 +308,9 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**43 days of DSA practice completed!** 🎯
+**44 days of DSA practice completed!** 🎯
 
-Day 43 includes 12 problems covering advanced tree algorithms, rerooting DP, subtree calculations, tree path optimization, Euler Tour, and binary tree DFS.
+Day 44 includes 12 problems covering interval dynamic programming, partition optimization, string DP, 3D DP, memoization, and state transitions.
 
 🌟 Keep Learning. Keep Coding. Keep Growing.
 
