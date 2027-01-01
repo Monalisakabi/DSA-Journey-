@@ -58,6 +58,7 @@ Consistency is the key to mastering Data Structures and Algorithms! This reposit
 | 42 | DP on Trees | Maximum path sum, diameter, tree robbery, cameras, subtree calculations, independent set, maximum matching |
 | 43 | Advanced Tree DP & Rerooting DP | Tree distances, fuel cost, profitable paths, rerooting, subtree queries, tree optimization |
 | 44 | Interval & Advanced Dynamic Programming | Minimum cost cutting, burst balloons, matrix chain multiplication, palindrome partitioning, merge stones, strange printer, remove boxes, triangulation, scramble string, stickers DP |
+| 45 | Digit Dynamic Programming | Unique digits, special integers, repeated digits, digit one, stepping numbers, beautiful integers, digit sum DP, divisibility and range counting |
 
 ## 📂 Repository Structure
 
@@ -87,11 +88,48 @@ DSA-Journey-/
 │   ├── 07-DP-Digit-DP/
 │   ├── 08-DP-on-Trees/
 │   ├── 09-DP-Tree-Rerooting/
-│   └── 10-DP-Interval-Optimization/
+│   ├── 10-DP-Interval-Optimization/
+│   └── 11-DP-Digit-DP/
 ├── 15-Bit-Manipulation/
 ├── 16-Two-Pointers-Sliding-Window/
 └── README.md
 ```
+
+## 🔥 Day 45: Digit Dynamic Programming
+
+[Open Day 45 folder](15-Dynamic-Programming/11-DP-Digit-DP/)
+
+| No. | Java file |
+|---|---|
+| 1 | [CountNumbersWithUniqueDigits.java](15-Dynamic-Programming/11-DP-Digit-DP/CountNumbersWithUniqueDigits.java) |
+| 2 | [NumbersAtMostNGivenDigitSet.java](15-Dynamic-Programming/11-DP-Digit-DP/NumbersAtMostNGivenDigitSet.java) |
+| 3 | [CountSpecialIntegers.java](15-Dynamic-Programming/11-DP-Digit-DP/CountSpecialIntegers.java) |
+| 4 | [NumbersWithRepeatedDigits.java](15-Dynamic-Programming/11-DP-Digit-DP/NumbersWithRepeatedDigits.java) |
+| 5 | [CountDigitOne.java](15-Dynamic-Programming/11-DP-Digit-DP/CountDigitOne.java) |
+| 6 | [NonNegativeIntegersWithoutConsecutiveOnes.java](15-Dynamic-Programming/11-DP-Digit-DP/NonNegativeIntegersWithoutConsecutiveOnes.java) |
+| 7 | [NumberOfBeautifulIntegersInRange.java](15-Dynamic-Programming/11-DP-Digit-DP/NumberOfBeautifulIntegersInRange.java) |
+| 8 | [CountSteppingNumbersInRange.java](15-Dynamic-Programming/11-DP-Digit-DP/CountSteppingNumbersInRange.java) |
+| 9 | [CountOfIntegersWithDigitSumInRange.java](15-Dynamic-Programming/11-DP-Digit-DP/CountOfIntegersWithDigitSumInRange.java) |
+| 10 | [SumOfDigitsFrom1ToN.java](15-Dynamic-Programming/11-DP-Digit-DP/SumOfDigitsFrom1ToN.java) |
+| 11 | [CountNumbersWithDigitSum.java](15-Dynamic-Programming/11-DP-Digit-DP/CountNumbersWithDigitSum.java) |
+| 12 | [CountNumbersDivisibleByDigitSum.java](15-Dynamic-Programming/11-DP-Digit-DP/CountNumbersDivisibleByDigitSum.java) |
+
+**Problems Solved: 12/12 ✅**
+
+### Concepts Practiced
+
+- Digit Dynamic Programming
+- Tight and non-tight states
+- Leading zero handling
+- Memoization and recursion
+- Digit frequency and uniqueness
+- Bit manipulation
+- Digit sum calculation
+- Remainder-based DP
+- Modular arithmetic
+- Range-based counting
+- State transitions
+- Number divisibility by digit sum
 
 ## 🔥 Day 44: Interval & Advanced Dynamic Programming
 
@@ -288,7 +326,7 @@ DSA-Journey-/
 - Binary trees, BST, heaps and priority queues
 - Greedy algorithms, graph traversal, shortest paths and MST
 - Dynamic programming: memoization, tabulation, knapsack, subsequences, stocks, interval DP, grid DP, string DP, bitmask DP, digit DP and tree DP
-- Digit DP: tight and non-tight states, digit frequency, digit sum and range counting
+- Digit DP: tight and non-tight states, leading zeros, digit frequency, digit sum, divisibility and range counting
 - Tree DP: DFS, postorder traversal, subtree aggregation, independent sets and tree matching
 - Rerooting DP: subtree contributions, root transformations and distance optimization
 - Interval DP: partitioning, range optimization, string intervals and 3D state transitions
@@ -308,9 +346,9 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**44 days of DSA practice completed!** 🎯
+**45 days of DSA practice completed!** 🎯
 
-Day 44 includes 12 problems covering interval dynamic programming, partition optimization, string DP, 3D DP, memoization, and state transitions.
+Day 45 includes 12 problems covering Digit Dynamic Programming, unique and repeated digits, digit occurrences, stepping numbers, digit sums, divisibility, memoization and range-based counting.
 
 🌟 Keep Learning. Keep Coding. Keep Growing.
 
