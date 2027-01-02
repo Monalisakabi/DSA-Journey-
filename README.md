@@ -59,6 +59,7 @@ Consistency is the key to mastering Data Structures and Algorithms! This reposit
 | 43 | Advanced Tree DP & Rerooting DP | Tree distances, fuel cost, profitable paths, rerooting, subtree queries, tree optimization |
 | 44 | Interval & Advanced Dynamic Programming | Minimum cost cutting, burst balloons, matrix chain multiplication, palindrome partitioning, merge stones, strange printer, remove boxes, triangulation, scramble string, stickers DP |
 | 45 | Digit Dynamic Programming | Unique digits, special integers, repeated digits, digit one, stepping numbers, beautiful integers, digit sum DP, divisibility and range counting |
+| 46 | Advanced Graph Algorithms | Kosaraju, Tarjan, bridges, articulation points, biconnected components, Bellman-Ford, Floyd-Warshall, Dijkstra, Eulerian paths, MST and DSU |
 
 ## 📂 Repository Structure
 
@@ -91,9 +92,48 @@ DSA-Journey-/
 │   ├── 10-DP-Interval-Optimization/
 │   └── 11-DP-Digit-DP/
 ├── 15-Bit-Manipulation/
-├── 16-Two-Pointers-Sliding-Window/
-└── README.md
+├── 16-Advanced-Graph-Algorithms/
+└── 16-Two-Pointers-Sliding-Window/
 ```
+
+## 🔥 Day 46: Advanced Graph Algorithms
+
+[Open Day 46 folder](16-Advanced-Graph-Algorithms/)
+
+| No. | Java file |
+|---|---|
+| 1 | [StronglyConnectedComponentsKosaraju.java](16-Advanced-Graph-Algorithms/StronglyConnectedComponentsKosaraju.java) |
+| 2 | [StronglyConnectedComponentsTarjan.java](16-Advanced-Graph-Algorithms/StronglyConnectedComponentsTarjan.java) |
+| 3 | [BridgesInGraph.java](16-Advanced-Graph-Algorithms/BridgesInGraph.java) |
+| 4 | [ArticulationPoints.java](16-Advanced-Graph-Algorithms/ArticulationPoints.java) |
+| 5 | [BiconnectedComponents.java](16-Advanced-Graph-Algorithms/BiconnectedComponents.java) |
+| 6 | [BellmanFordAlgorithm.java](16-Advanced-Graph-Algorithms/BellmanFordAlgorithm.java) |
+| 7 | [FloydWarshallAlgorithm.java](16-Advanced-Graph-Algorithms/FloydWarshallAlgorithm.java) |
+| 8 | [NetworkDelayTime.java](16-Advanced-Graph-Algorithms/NetworkDelayTime.java) |
+| 9 | [CheapestFlightsWithinKStops.java](16-Advanced-Graph-Algorithms/CheapestFlightsWithinKStops.java) |
+| 10 | [ReconstructItinerary.java](16-Advanced-Graph-Algorithms/ReconstructItinerary.java) |
+| 11 | [MinCostToConnectAllPoints.java](16-Advanced-Graph-Algorithms/MinCostToConnectAllPoints.java) |
+| 12 | [CriticalAndPseudoCriticalEdgesInMST.java](16-Advanced-Graph-Algorithms/CriticalAndPseudoCriticalEdgesInMST.java) |
+
+**Problems Solved: 12/12 ✅**
+
+### Concepts Practiced
+
+- Strongly Connected Components (SCC)
+- Kosaraju's Algorithm
+- Tarjan's Algorithm
+- Bridges and Articulation Points
+- Biconnected Components
+- Discovery Time and Low Link Values
+- Bellman-Ford Algorithm
+- Floyd-Warshall Algorithm
+- Dijkstra's Algorithm
+- Modified Shortest Path Algorithms
+- Eulerian Path and Hierholzer's Algorithm
+- Minimum Spanning Tree (MST)
+- Prim's and Kruskal's Algorithms
+- Disjoint Set Union (DSU)
+- Path Compression and Union by Rank
 
 ## 🔥 Day 45: Digit Dynamic Programming
 
@@ -325,6 +365,7 @@ DSA-Journey-/
 - Linked lists, stacks, queues and monotonic structures
 - Binary trees, BST, heaps and priority queues
 - Greedy algorithms, graph traversal, shortest paths and MST
+- Advanced graph algorithms: SCC, bridges, articulation points, biconnected components, Eulerian paths and DSU
 - Dynamic programming: memoization, tabulation, knapsack, subsequences, stocks, interval DP, grid DP, string DP, bitmask DP, digit DP and tree DP
 - Digit DP: tight and non-tight states, leading zeros, digit frequency, digit sum, divisibility and range counting
 - Tree DP: DFS, postorder traversal, subtree aggregation, independent sets and tree matching
@@ -346,9 +387,9 @@ DSA-Journey-/
 
 ## 🔥 Daily Progress
 
-**45 days of DSA practice completed!** 🎯
+**46 days of DSA practice completed!** 🎯
 
-Day 45 includes 12 problems covering Digit Dynamic Programming, unique and repeated digits, digit occurrences, stepping numbers, digit sums, divisibility, memoization and range-based counting.
+Day 46 includes 12 problems covering advanced graph connectivity, shortest path algorithms, Eulerian paths, minimum spanning trees and Disjoint Set Union.
 
 🌟 Keep Learning. Keep Coding. Keep Growing.
 
